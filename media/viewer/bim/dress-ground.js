@@ -65,9 +65,13 @@
         parts.forEach(function (p) { if (r.finish && p[2] - p[0] > 1e-3 && p[3] - p[1] > 1e-3) regs.push({ finish: r.finish, rect: p, lift: r.lift || 0 }); }); done.push(clip(r.rect)); });
       if (Q) { var rg = Q.ask('ground_finish', { given: { has_ground: regs.length * 2, has_light: !!lm }, all: true }, {});
         if (!rg.ok) { Q.refuse('the generated ground', 'ground_finish', 'the site', 1, {}, rg); out.refused = rg.failed; return out; } Q.record('the generated ground', 'the site', rg, [0, gy, 0]); }
-      var byF = {}; regs.forEach(function (R) { var b = byF[R.finish] || (byF[R.finish] = { P: [], U0: [], U1: [] }), p = R.rect, yy = gy + R.lift;
+      // A SLOPED STREET (2026-11-30, Snowdon Towers: one storey stepping -1.80 / -1.05 / 0.00): plane.slope = [per m along x,
+      // per m along z] about plane.at = [x, z] - the reader fits it to the street-door sills. A plane stays a plane, so two
+      // triangles per rect are still exact. No slope = flat at y, as before.
+      var SL = GP.slope || [0, 0], AT = GP.at || [0, 0], hAt = function (x, z) { return gy + SL[0] * (x - AT[0]) + SL[1] * (z - AT[1]); };
+      var byF = {}; regs.forEach(function (R) { var b = byF[R.finish] || (byF[R.finish] = { P: [], U0: [], U1: [] }), p = R.rect;
         [[p[0], p[1]], [p[0], p[3]], [p[2], p[3]], [p[0], p[1]], [p[2], p[3]], [p[2], p[1]]].forEach(function (c, ci) {
-          b.P.push(c[0], yy, c[1]); b.U0.push(c[0] / 2, c[1] / 2); if (lm) b.U1.push((c[0] - lm.box[0]) / (lm.box[2] - lm.box[0]), (c[1] - lm.box[1]) / (lm.box[3] - lm.box[1])); else b.U1.push(0.5, 0.5);
+          b.P.push(c[0], hAt(c[0], c[1]) + R.lift, c[1]); b.U0.push(c[0] / 2, c[1] / 2); if (lm) b.U1.push((c[0] - lm.box[0]) / (lm.box[2] - lm.box[0]), (c[1] - lm.box[1]) / (lm.box[3] - lm.box[1])); else b.U1.push(0.5, 0.5);
           if (ci % 3 === 2) { var o9 = b.P.length - 9; for (var k = 0; k < 9; k++) H.push(b.P[o9 + k]); HF.push(R.finish); } }); });
       Object.keys(byF).forEach(function (id) { var b = byF[id], pm = (PLAN.materials || []).filter(function (m) { return m.id === id; })[0] || {}, ge = new T.BufferGeometry();
         ge.setAttribute('position', new T.BufferAttribute(new Float32Array(b.P), 3)); ge.setAttribute('uv', new T.BufferAttribute(new Float32Array(b.U0), 2)); ge.setAttribute('uv1', new T.BufferAttribute(new Float32Array(b.U1), 2)); ge.computeVertexNormals();
@@ -81,11 +85,16 @@
     // the ground a plant can stand on.
     if (G.site && G.site.length) { var fmesh = WM.pack.meshes.get('Floors'), fpos = fmesh && fmesh.geometry.getAttribute('position'), fidx = fmesh && fmesh.geometry.getIndex(), groups = {}; out.site = {};
       if (fpos) WM.pack.elements.forEach(function (el) { if (el.mesh !== 'Floors') return; var key = (el.type || '') + ' | ' + (el.mats || []).map(function (r) { return (MATS[r[1]] || {}).name || ''; }).join(' | '), rule = null;
-        for (var i = 0; i < G.site.length && !rule; i++) if (new RegExp(G.site[i].match, 'i').test(key)) rule = G.site[i]; if (!rule) return;
+        // a rule may name the very ELEMENTS (ids - the reader's outdoor judgement, 2026-11-30 Snowdon: a type name also caught the
+        // parking slab) or a pattern on 'type | material names'
+        for (var i = 0; i < G.site.length && !rule; i++) if (G.site[i].ids ? G.site[i].ids.indexOf(el.id) >= 0 : new RegExp(G.site[i].match, 'i').test(key)) rule = G.site[i]; if (!rule) return;
         (groups[rule.finish] = groups[rule.finish] || []).push(el.id); out.site[rule.finish] = (out.site[rule.finish] || 0) + 1;
         for (var t = el.triStart; t < el.triStart + el.triCount; t++) { var v = [0, 1, 2].map(function (k) { var vi = fidx ? fidx.getX(t * 3 + k) : t * 3 + k; return [fpos.getX(vi), fpos.getY(vi), fpos.getZ(vi)]; });
           var n0 = (v[1][1] - v[0][1]) * (v[2][2] - v[0][2]) - (v[1][2] - v[0][2]) * (v[2][1] - v[0][1]), n1 = (v[1][2] - v[0][2]) * (v[2][0] - v[0][0]) - (v[1][0] - v[0][0]) * (v[2][2] - v[0][2]), n2 = (v[1][0] - v[0][0]) * (v[2][1] - v[0][1]) - (v[1][1] - v[0][1]) * (v[2][0] - v[0][0]);
-          if (n1 / (Math.hypot(n0, n1, n2) || 1) < 0.7) continue;                               // its top faces only
+          // its flat faces, EITHER WINDING (2026-11-30, Snowdon: the lawns and roof turf are mirrored - their tops face 'down' by
+          // vertex order, so no lawn joined the ground and the lawn became an obstacle round every tree). The bottom faces come
+          // too; the ground under a point is the HIGHEST face there, so they never win.
+          if (Math.abs(n1) / (Math.hypot(n0, n1, n2) || 1) < 0.7) continue;
           H.push(v[0][0], v[0][1], v[0][2], v[1][0], v[1][1], v[1][2], v[2][0], v[2][1], v[2][2]); HF.push(rule.finish); } });
       // a finish with a 'tint' (2026-11-24, the WS house's lawn): the paint system draws a detail picture on WHITE - the lawn read
       // grey (measured: colour ffffff under the grass picture); the tint is the colour under the picture
@@ -103,7 +112,7 @@
       return { y: y, slope: Math.acos(Math.min(1, Math.abs(n1) / ln)) * 180 / Math.PI, tri: ti, finish: HF[ti] }; }
     window.__dressGroundAt = function (x, z) { var best = null, list = cells[Math.floor(x / CS) + ',' + Math.floor(z / CS)], i;
       if (list) for (i = 0; i < list.length; i++) best = tryTri(list[i], x, z, best); for (i = 0; i < big.length; i++) best = tryTri(big[i], x, z, best); return best; };
-    window.__dressGroundBox = lm ? lm.box : null; window.__dressGroundTris = HB;
+    window.__dressGroundBox = lm ? lm.box : null; window.__dressGroundTris = HB; window.__dressGroundFins = HF.slice();
     // where one finish lies (the box of its triangles): a plant that grows on that finish only is tried there
     window.__dressGroundFinishBox = function (fins) { var b = null; for (var t = 0; t < nT; t++) { if (fins.indexOf(HF[t]) < 0) continue; for (var k = 0; k < 3; k++) { var px = HB[t * 9 + k * 3], pz = HB[t * 9 + k * 3 + 2];
       if (!b) b = [px, pz, px, pz]; else { if (px < b[0]) b[0] = px; if (pz < b[1]) b[1] = pz; if (px > b[2]) b[2] = px; if (pz > b[3]) b[3] = pz; } } } return b; };
@@ -119,15 +128,27 @@
     var site = A.box; if (!site) { var fm = WM.pack.meshes.get(A.cat), fp = fm && fm.geometry.getAttribute('position'); if (!fp) return null; site = [1e9, 1e9, -1e9, -1e9];
       for (var i = 0; i < fp.count; i++) { var fx = fp.getX(i), fz = fp.getZ(i); if (fx < site[0]) site[0] = fx; if (fx > site[2]) site[2] = fx; if (fz < site[1]) site[1] = fz; if (fz > site[3]) site[3] = fz; }
       site = [site[0] - A.pad, site[1] - A.pad, site[2] + A.pad, site[3] + A.pad]; }
+    // THE ARCHITECT'S OWN POINTS (o.at) are always inside the map (2026-11-30, Snowdon: 11 street lamps on the street fronts stood
+    // outside the site box, so 'clear' had no cell to read and every try failed); 3 m of margin for the nudges and the footprint
+    site = site.slice(); list.forEach(function (o) { (o.at || []).forEach(function (p) { site[0] = Math.min(site[0], p[0] - 3); site[1] = Math.min(site[1], p[1] - 3); site[2] = Math.max(site[2], p[0] + 3); site[3] = Math.max(site[3], p[1] + 3); }); });
     // THE OBSTACLE MAP: every model triangle that is above the ground (not the terrain itself, not what lies under it) marks the
     // 0.5 m cells it stands over; then the distance of every cell to the nearest marked one.
     var C = 0.5, nx = Math.ceil((site[2] - site[0]) / C), nz = Math.ceil((site[3] - site[1]) / C), occ = new Uint8Array(nx * nz), t0 = performance.now(), nMark = 0;
-    function mark(x, z) { var ci = Math.floor((x - site[0]) / C), ck = Math.floor((z - site[1]) / C); if (ci >= 0 && ck >= 0 && ci < nx && ck < nz) occ[ck * nx + ci] = 1; }
+    // EACH CELL AGAINST ITS OWN GROUND (2026-11-30, Snowdon): a triangle blocks a cell when it rises above THAT cell's ground and
+    // starts less than 3 m over it. Judged at the triangle's own centre, the street under it made the furniture of every floor an
+    // obstacle on the roof garden 17 m higher, and a canopy two floors up an obstacle in the park. No ground at the cell = blocked.
+    var GCY = new Float32Array(nx * nz); for (var gk2 = 0; gk2 < nz; gk2++) for (var gi2 = 0; gi2 < nx; gi2++) { var gg = GA(site[0] + (gi2 + 0.5) * C, site[1] + (gk2 + 0.5) * C); GCY[gk2 * nx + gi2] = gg ? gg.y : NaN; }
+    var mTop = 0, mBot = 0;
+    function mark(x, z) { var ci = Math.floor((x - site[0]) / C), ck = Math.floor((z - site[1]) / C); if (ci < 0 || ck < 0 || ci >= nx || ck >= nz) return; var c = ck * nx + ci, gy = GCY[c];
+      if (gy !== gy || (mTop > gy + 0.08 && mBot < gy + 3.0)) occ[c] = 1; }
+    // A FLAT THIN PIECE (an element at most 10 cm thick: a tree grate, a drain cover, a mat) is in nobody's way (2026-11-30, Snowdon:
+    // every honey-locust stands in a grate that is a hole in the lawn - the grate read 0.6 m above the slab under the hole)
+    var thin = {}; WM.pack.elements.forEach(function (el) { var b = el.bbox; if (!b || b.max[1] - b.min[1] > 0.1 || !el.triCount) return; var a = thin[el.mesh] || (thin[el.mesh] = []); a.push([el.triStart, el.triStart + el.triCount]); });
     WM.pack.meshes.forEach(function (mesh, cat) { if (GC.indexOf(cat) >= 0 || !mesh.geometry) return; var pos = mesh.geometry.getAttribute('position'), idx = mesh.geometry.getIndex(); if (!pos) return;
-      var n = idx ? idx.count / 3 : pos.count / 3, v = [0, 0, 0, 0, 0, 0, 0, 0, 0];
-      for (var t = 0; t < n; t++) { for (var k = 0; k < 3; k++) { var vi = idx ? idx.getX(t * 3 + k) : t * 3 + k; v[k * 3] = pos.getX(vi); v[k * 3 + 1] = pos.getY(vi); v[k * 3 + 2] = pos.getZ(vi); }
+      var n = idx ? idx.count / 3 : pos.count / 3, v = [0, 0, 0, 0, 0, 0, 0, 0, 0], skip = new Uint8Array(n); (thin[cat] || []).forEach(function (r) { for (var q = r[0]; q < Math.min(n, r[1]); q++) skip[q] = 1; });
+      for (var t = 0; t < n; t++) { if (skip[t]) continue; for (var k = 0; k < 3; k++) { var vi = idx ? idx.getX(t * 3 + k) : t * 3 + k; v[k * 3] = pos.getX(vi); v[k * 3 + 1] = pos.getY(vi); v[k * 3 + 2] = pos.getZ(vi); }
         var x0 = Math.min(v[0], v[3], v[6]), x1 = Math.max(v[0], v[3], v[6]), z0 = Math.min(v[2], v[5], v[8]), z1 = Math.max(v[2], v[5], v[8]); if (x1 < site[0] || x0 > site[2] || z1 < site[1] || z0 > site[3]) continue;
-        var g = GA((v[0] + v[3] + v[6]) / 3, (v[2] + v[5] + v[8]) / 3), top = Math.max(v[1], v[4], v[7]); if (g && top < g.y + 0.08) continue;      // under the ground (a basement) or lying on it: not in a plant's way
+        mTop = Math.max(v[1], v[4], v[7]); mBot = Math.min(v[1], v[4], v[7]);       // under the ground, lying on it or high over it: judged per cell (mark)
         nMark++;
         for (var e = 0; e < 3; e++) { var a = e * 3, b = ((e + 1) % 3) * 3, len = Math.hypot(v[b] - v[a], v[b + 2] - v[a + 2]), st = Math.max(1, Math.ceil(len / (C * 0.5)));
           for (var s = 0; s <= st; s++) mark(v[a] + (v[b] - v[a]) * s / st, v[a + 2] + (v[b + 2] - v[a + 2]) * s / st); }
@@ -140,22 +161,64 @@
     for (z = 0; z < nz; z++) for (x = 0; x < nx; x++) { i = z * nx + x; d = D[i]; if (x > 0) d = Math.min(d, D[i - 1] + 1); if (z > 0) { d = Math.min(d, D[i - nx] + 1); if (x > 0) d = Math.min(d, D[i - nx - 1] + 1.414); if (x < nx - 1) d = Math.min(d, D[i - nx + 1] + 1.414); } D[i] = d; }
     for (z = nz - 1; z >= 0; z--) for (x = nx - 1; x >= 0; x--) { i = z * nx + x; d = D[i]; if (x < nx - 1) d = Math.min(d, D[i + 1] + 1); if (z < nz - 1) { d = Math.min(d, D[i + nx] + 1); if (x < nx - 1) d = Math.min(d, D[i + nx + 1] + 1.414); if (x > 0) d = Math.min(d, D[i + nx - 1] + 1.414); } D[i] = d; }
     function clearAt(px, pz) { var ci = Math.floor((px - site[0]) / C), ck = Math.floor((pz - site[1]) / C); return ci >= 0 && ck >= 0 && ci < nx && ck < nz ? D[ck * nx + ci] * C : null; }
+    // the UP-facing triangles of some finishes, with their running area (a plant is drawn ON its own ground - see 'ON ITS OWN GROUND')
+    var HB = window.__dressGroundTris, HFS = window.__dressGroundFins || [], OTC = {};
+    function onTris(fins) { var key = fins.join('|'); if (OTC[key] !== undefined) return OTC[key]; var tri = [], cum = [], tot = 0;
+      for (var q = 0; q < HFS.length; q++) { if (fins.indexOf(HFS[q]) < 0) continue; var o9 = q * 9, ux = HB[o9 + 3] - HB[o9], uz = HB[o9 + 5] - HB[o9 + 2], vx = HB[o9 + 6] - HB[o9], vz = HB[o9 + 8] - HB[o9 + 2], ar = Math.abs(ux * vz - uz * vx) / 2;
+        if (ar < 1e-4) continue; tot += ar; tri.push(q); cum.push(tot); }
+      return (OTC[key] = tri.length ? { tri: tri, cum: cum, total: tot } : null); }
     var mapMs = Math.round(performance.now() - t0), placed = [], grows = (G.finishes || []).length ? G.finishes[G.finishes.length - 1].finish : null;
     function ok(it) { log.placed[it] = (log.placed[it] || 0) + 1; } function no(it, why) { var k = it + ': ' + why; log.refused[k] = (log.refused[k] || 0) + 1; }
-    list.forEach(function (o, oi) { var s = SIZES[o.item], nodes = o.nodes || (o.node ? [o.node] : [null]), on = o.on || [grows], fb = o.on && window.__dressGroundFinishBox ? window.__dressGroundFinishBox(on) : null;
+    // PEOPLE ON THE STREET (2026-12-01, Snowdon - his words "make it much more vivid with many people"): the walking questions and
+    // the street_person list, measured on THIS ground (the walk map of a level knows only Revit floors - a sidewalk of the generated
+    // ground is not one). o.how 'walk': a route of the planner's, tried as given and moved sideways (0.4 m steps, up to 1.2 m); the
+    // walker follows the ground's height as it goes (dress-objects.js walk.onGround). o.how 'stand': at the planner's points (nudged
+    // up to 1.5 m) or in a box; o.face = the point the person looks at (a group facing its middle); o.who may be a list.
+    function streetPerson(o, oi) { var on = o.on || [grows], whoOf = function (i) { return Array.isArray(o.who) ? o.who[(i + (o.seed || 0)) % o.who.length] : o.who; };
+      if (o.how === 'walk') { var base = o.route, dx = base[1][0] - base[0][0], dz = base[1][1] - base[0][1], lr = Math.hypot(dx, dz) || 1, qx = -dz / lr, qz = dx / lr, got = null, lastW = null, triedW = 0, who = whoOf(0);
+        [0, 0.4, -0.4, 0.8, -0.8, 1.2, -1.2].forEach(function (off) { if (got) return; var pts = base.map(function (q) { return [+(q[0] + qx * off).toFixed(2), +(q[1] + qz * off).toFixed(2)]; }), len = 0, onG = 0, tot = 0, free = true, near = 99;
+          for (var k = 1; k < pts.length; k++) { var A = pts[k - 1], B = pts[k], l = Math.hypot(B[0] - A[0], B[1] - A[1]); len += l;
+            for (var d = 0; d <= l; d += 0.25) { var x = A[0] + (B[0] - A[0]) * d / l, z = A[1] + (B[1] - A[1]) * d / l, g = GA(x, z), cl = clearAt(x, z); tot++;
+              if (g && on.indexOf(g.finish) >= 0 && g.slope < 8) onG++; if (cl == null || cl < 0.35) free = false;
+              placed.forEach(function (q) { var dd = Math.hypot(q.x - x, q.z - z) - q.r - 0.25; if (dd < near) near = dd; }); } }
+          var rw = Q.ask('walking_person', { given: { route_long: +len.toFixed(1), route_on_floor: +(onG / Math.max(1, tot)).toFixed(3), route_free: free, apart: +near.toFixed(2) }, all: true }, {});
+          triedW++; lastW = rw; if (rw.ok) got = { pts: pts, res: rw, off: off }; });
+        if (!got) { Q.refuse(who, 'walking_person', 'street route ' + JSON.stringify(base), triedW, {}, lastW); return no(who, 'no lane of the street route passes'); }
+        var g0 = GA(got.pts[0][0], got.pts[0][1]);
+        out.push({ file: '../people/' + who + '.glb', pos: [got.pts[0][0], g0.y, got.pts[0][1]], quat: S.yawQ(0), scale: [1, 1, 1], person: true, walk: { pts: got.pts, speed: o.speed || 0.8, onGround: true } });
+        Q.record(who, 'street route' + (got.off ? ' moved ' + got.off + ' m' : ''), got.res, [got.pts[0][0], g0.y, got.pts[0][1]]); return ok(who); }
+      for (var i = 0; i < (o.at ? o.at.length : (o.count || 1)); i++) { var done = false, last = null, tried = 0, tally = {}, w = whoOf(i);
+        for (var tr = 0; tr < 40 && !done; tr++) { var seed = (oi + 1) * 7919 + i * 97 + tr * 13 + (o.seed || 0) * 31, x, z;
+          if (o.at) { var rr = tr === 0 ? 0 : 0.3 + 1.2 * h01(seed, 5), aa = h01(seed, 6) * Math.PI * 2; x = o.at[i][0] + rr * Math.cos(aa); z = o.at[i][1] + rr * Math.sin(aa); }
+          else { var bb = o.box || site; x = bb[0] + h01(seed, 1) * (bb[2] - bb[0]); z = bb[1] + h01(seed, 2) * (bb[3] - bb[1]); }
+          var g = GA(x, z), cl = clearAt(x, z), gap = 99; placed.forEach(function (q) { var dd = Math.hypot(q.x - x, q.z - z) - q.r - 0.25; if (dd < gap) gap = dd; });
+          var r = Q.ask('street_person', { given: { on_ground: !!g, its_ground: !!g && on.indexOf(g.finish) >= 0, not_steep: g ? +g.slope.toFixed(1) : null, elbow_room: cl == null ? 0 : +cl.toFixed(2),
+            apart: +gap.toFixed(2), in_light: !LB || (x > LB[0] + 1 && x < LB[2] - 1 && z > LB[1] + 1 && z < LB[3] - 1) }, all: true }, {});
+          tried++; last = r; if (!r.ok) { tally[r.failed] = (tally[r.failed] || 0) + 1; continue; }
+          var yaw = o.face ? Math.atan2(o.face[0] - x, o.face[1] - z) : (o.yaw != null ? o.yaw * Math.PI / 180 : h01(seed, 4) * Math.PI * 2);
+          out.push({ file: '../people/' + w + '.glb', pos: [x, g.y, z], quat: S.yawQ(yaw), scale: [1, 1, 1], person: true }); placed.push({ x: x, z: z, r: 0.25 });
+          Q.record(w, 'the street', r, [x, g.y, z]); ok(w); done = true; }
+        if (!done) { Q.refuse(w, 'street_person', 'the street', tried, tally, last); no(w, 'no spot passes: ' + Object.keys(tally).sort(function (a, b) { return tally[b] - tally[a]; })[0]); } } }
+    list.forEach(function (o, oi) { if (o.how === 'walk' || o.how === 'stand') return streetPerson(o, oi); var s = SIZES[o.item], nodes = o.nodes || (o.node ? [o.node] : [null]), on = o.on || [grows], fb = o.on && window.__dressGroundFinishBox ? window.__dressGroundFinishBox(on) : null;
       var bx = o.box || (fb ? [Math.max(fb[0], site[0]), Math.max(fb[1], site[1]), Math.min(fb[2], site[2]), Math.min(fb[3], site[3])] : site);
       if (!s) { Q.refuse(o.item, 'ground_item', 'the site', 0, { no_model: 1 }); return no(o.item, 'no such model'); }
       // o.at (2026-11-24, helsinki 16): the architect's own points (his 2D tree symbols) - each point is tried where it is drawn, then
       // nudged up to 1.2 m by the same fixed rule; every try is asked the same list. No point = the scattered spots as before.
       for (var n = 0; n < (o.at ? o.at.length : (o.count || 1)); n++) { var done = false, tally = {}, last = null, tried = 0, node = nodes[(n + (o.seed || 0)) % nodes.length], ss = node && s.nodes && s.nodes[node] ? s.nodes[node] : s;
         for (var tr = 0; tr < 40 && !done; tr++) { var seed = (oi + 1) * 100003 + n * 61 + tr * 7 + (o.seed || 0) * 13, px = bx[0] + h01(seed, 1) * (bx[2] - bx[0]), pz = bx[1] + h01(seed, 2) * (bx[3] - bx[1]);
+          // ON ITS OWN GROUND (2026-11-30, Snowdon: the lawns and beds are ~5% of a box that spans the building, so 40 random tries
+          // missed them): with 'on' and no box, the spot is drawn on a triangle of that finish, chosen by area
+          if (!o.at && !o.box && onTris(on)) { var OT = onTris(on), r0 = h01(seed, 1) * OT.total, lo = 0, hi = OT.cum.length - 1;
+            while (lo < hi) { var mid = (lo + hi) >> 1; if (OT.cum[mid] < r0) lo = mid + 1; else hi = mid; }
+            var tb = OT.tri[lo] * 9, u1 = h01(seed, 2), u2 = h01(seed, 7); if (u1 + u2 > 1) { u1 = 1 - u1; u2 = 1 - u2; }
+            px = HB[tb] + u1 * (HB[tb + 3] - HB[tb]) + u2 * (HB[tb + 6] - HB[tb]); pz = HB[tb + 2] + u1 * (HB[tb + 5] - HB[tb + 2]) + u2 * (HB[tb + 8] - HB[tb + 2]); }
           if (o.at) { var rr = tr === 0 ? 0 : 0.25 + 0.95 * h01(seed, 5), aa = h01(seed, 6) * Math.PI * 2; px = o.at[n][0] + rr * Math.cos(aa); pz = o.at[n][1] + rr * Math.sin(aa); }
           var sc = (o.scaleMin || o.scale || 1) + h01(seed, 3) * ((o.scaleMax || o.scale || 1) - (o.scaleMin || o.scale || 1)), rad = Math.max(ss.max[0] - ss.min[0], ss.max[2] - ss.min[2]) / 2 * sc * (o.foot || 0.6), hgt = (ss.max[1] - ss.min[1]) * sc;
           var g = GA(px, pz), cl = clearAt(px, pz), gap = 99; placed.forEach(function (q) { var dd = Math.hypot(q.x - px, q.z - pz) - q.r - rad; if (dd < gap) gap = dd; });
           var res = Q.ask('ground_item', { given: { on_ground: !!g, its_ground: !!g && on.indexOf(g.finish) >= 0, not_steep: g ? +g.slope.toFixed(1) : null, clear: cl != null && cl - rad >= (o.keep || 0.5),
             near_enough: o.within == null ? true : (cl != null && cl <= o.within), apart: +(gap - (o.apart || 0)).toFixed(2), in_light: !LB || (px > LB[0] + 1 && px < LB[2] - 1 && pz > LB[1] + 1 && pz < LB[3] - 1) }, all: true }, {});
           tried++; last = res; if (!res.ok) { tally[res.failed] = (tally[res.failed] || 0) + 1; continue; }
-          var it = { file: o.item + '/' + o.item + '.gltf', pos: [px, g.y - (o.sink || 0) * hgt + 0.01, pz], quat: S.yawQ(o.yaw != null ? o.yaw * Math.PI / 180 : h01(seed, 4) * Math.PI * 2), scale: [sc, sc, sc], outdoor: true };   // o.yaw: a bench faces the street if (node) it.node = node;
+          var it = { file: o.item + '/' + o.item + '.gltf', pos: [px, g.y - (o.sink || 0) * hgt + 0.01, pz], quat: S.yawQ(o.yaw != null ? o.yaw * Math.PI / 180 : h01(seed, 4) * Math.PI * 2), scale: [sc, sc, sc], outdoor: true }; if (node) it.node = node;   // o.yaw: a bench faces the street. The node line sat INSIDE this comment until 2026-11-30 (Snowdon): every one-node item drew the whole model (a shrub = 4 shrubs)
           out.push(it); placed.push({ x: px, z: pz, r: rad }); Q.record(o.item, 'the site', res, [px, g.y, pz]); ok(o.item); done = true; }
         if (!done) { Q.refuse(o.item, 'ground_item', 'the site', tried, tally, last); no(o.item, 'no spot passes: ' + Object.keys(tally).sort(function (a, b) { return tally[b] - tally[a]; })[0]); } } });
     S.load(out); window.__dressOutdoorItems = out;      // what was planted (2026-11-24: the trees are baked into the ground's light from this list)

@@ -2,6 +2,13 @@
  "law": "D1 - nothing is placed before its questions are answered by measurement (signed by Omer, 2026-11-12)",
  "how": "Per KIND of item: the questions a person walking in would ask. 'measure' names the measurement in dress-questions.js; min / max / is = the answer that passes. A question with no answer fails and the item is refused. stage 'after' = a question for the eye, answered from a picture after placing (the automatic eye is not built yet). Every fault found later adds a question here.",
  "kinds": {
+  "street_person": [
+   {"id": "on_ground", "text": "Is there ground under the feet (the street, a plaza, a lawn - not a hole)?", "measure": "given", "is": true},
+   {"id": "its_ground", "text": "Is it ground a person stands on in town (paving, a sidewalk, a deck - not a flower bed, not the road)?", "measure": "given", "is": true},
+   {"id": "not_steep", "text": "Is the ground flat enough to stand at ease (degrees)?", "measure": "given", "max": 6},
+   {"id": "elbow_room", "text": "Is the nearest wall, tree, lamp or bench at least 0.45 m away?", "measure": "given", "min": 0.45},
+   {"id": "apart", "text": "Is every other person and placed thing at least 0.6 m away (the gap)?", "measure": "given", "min": 0.6},
+   {"id": "in_light", "text": "Is the spot inside the baked light of the ground (not out in the unlit edge)?", "measure": "given", "is": true}],
   "standing_person": [
    {"id": "room_fits", "text": "Does the room fit the person (a cook in a kitchen, a gardener outdoors)?", "measure": "room_fit", "is": true},
    {"id": "floor_under", "text": "Is there a floor under both feet, at this room's level?", "measure": "floor_cover", "min": 1},

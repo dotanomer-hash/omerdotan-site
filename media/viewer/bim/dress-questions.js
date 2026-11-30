@@ -96,8 +96,11 @@
         if (inn) g[k * nx + i] = 1; }
     }
     var lo1 = y0 + 0.05, mid = y0 + 1.0, hi1 = y0 + 2.0;
+    // THIS LEVEL'S OWN FLOOR IS NEVER AN OBSTACLE ON IT (2026-12-01, Snowdon: the lobby floor stands 15 cm over the level - taken
+    // as the floor by step 1, then marked a 'low' obstacle by the band that starts 5 cm over the level: no walk in the lobby)
+    var isFl = new Uint8Array(F.n); ft.forEach(function (t) { isFl[t] = 1; });
     T.forEach(function (m) { var bb = m.bb, V = m.V;
-      for (var t = 0; t < m.n; t++) { var b = t * 6; if (bb[b + 4] <= lo1 || bb[b + 1] >= hi1 || bb[b + 3] < x0 || bb[b] > x1 || bb[b + 5] < z0 || bb[b + 2] > z1) continue;
+      for (var t = 0; t < m.n; t++) { if (m === F && isFl[t]) continue; var b = t * 6; if (bb[b + 4] <= lo1 || bb[b + 1] >= hi1 || bb[b + 3] < x0 || bb[b] > x1 || bb[b + 5] < z0 || bb[b + 2] > z1) continue;
         var tri = triPoly(V, t * 9);
         if (bb[b + 1] < mid) raster(cut(cut(tri, 1, lo1, false), 1, mid, true), M.low);
         if (bb[b + 4] > mid) raster(cut(cut(tri, 1, mid, false), 1, hi1, true), M.high); } });

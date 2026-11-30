@@ -346,7 +346,7 @@
       for (var w = 0; w < WALKERS.length; w++) { var W = WALKERS[w], P = W.pts, L = 0, seg = []; for (var q = 1; q < P.length; q++) { var l = Math.hypot(P[q][0] - P[q - 1][0], P[q][1] - P[q - 1][1]); seg.push(l); L += l; }
         W.s += W.dir * W.speed * Math.min(dt, 0.1); if (W.s > L) { W.s = L; W.dir = -1; } if (W.s < 0) { W.s = 0; W.dir = 1; }
         var acc = 0; for (var q2 = 0; q2 < seg.length; q2++) { if (W.s <= acc + seg[q2] || q2 === seg.length - 1) { var t = seg[q2] ? (W.s - acc) / seg[q2] : 0, a = P[q2], b = P[q2 + 1];
-            W.root.position.set(a[0] + (b[0] - a[0]) * t, W.y, a[1] + (b[1] - a[1]) * t); var yw = Math.atan2((b[0] - a[0]) * W.dir, (b[1] - a[1]) * W.dir), cur = W.root.rotation.y, df = Math.atan2(Math.sin(yw - cur), Math.cos(yw - cur));
+            var wx = a[0] + (b[0] - a[0]) * t, wz = a[1] + (b[1] - a[1]) * t, wg = W.ground && window.__dressGroundAt ? window.__dressGroundAt(wx, wz) : null; W.root.position.set(wx, wg ? wg.y : W.y, wz);   // a street walker follows the ground (a sloped street) var yw = Math.atan2((b[0] - a[0]) * W.dir, (b[1] - a[1]) * W.dir), cur = W.root.rotation.y, df = Math.atan2(Math.sin(yw - cur), Math.cos(yw - cur));
             W.root.rotation.set(0, cur + df * Math.min(1, dt * 4), 0); break; } acc += seg[q2]; } } });
     function buildPainting(it) {
       var T = WM.THREE, g = new T.Group(), b = it.border, d = 0.035, fm = new T.MeshStandardMaterial({ color: it.frame, roughness: 0.6, metalness: 0 });
@@ -377,7 +377,7 @@
           ac.setLoop(it.walk ? WM.THREE.LoopRepeat : WM.THREE.LoopPingPong, Infinity); ac.play(); mx.setTime((MIXERS.length * 1.7) % clip.duration); MIXERS.push(mx); }
         // A PERSON WHO WALKS (his words 2026-11-13: "add 5 more peoples, 2 are walking"): along the points of a route the
         // free-floor map proved walkable, at the walk clip's own pace, turning round at each end.
-        if (it.person && it.walk) WALKERS.push({ root: root, pts: it.walk.pts, speed: it.walk.speed || 0.7, s: 0, dir: 1, y: it.pos[1] }); }
+        if (it.person && it.walk) WALKERS.push({ root: root, pts: it.walk.pts, speed: it.walk.speed || 0.7, s: 0, dir: 1, y: it.pos[1], ground: !!it.walk.onGround }); }
       var c = cache[it.file]; if (c && c.scene) return add(c.scene); if (c) return c.wait.push(add);
       c = cache[it.file] = { wait: [add] };
       new window.GLTFLoader().load('bakelib/dress/' + it.file, function (g) { c.scene = g.scene; c.anims = g.animations; c.wait.forEach(function (f) { f(g.scene); }); }, undefined, function (e) { console.error('[dress] model', it.file, e); });
