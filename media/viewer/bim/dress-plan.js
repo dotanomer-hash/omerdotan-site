@@ -10,7 +10,7 @@
 (function () {
   'use strict';
   if (!/[?&]dressplan=1/.test(location.search)) return;
-  function getJSON(u) { var x = new XMLHttpRequest(); x.open('GET', u + '?v=' + Date.now(), false); x.send(); return JSON.parse(x.responseText); }
+  function getJSON(u) { return JSON.parse(window.__dressGet(u).text); }
   var PLAN, lib = {};
   // ONE PLAN PER BUILDING (2026-11-18, the second building): ?dressfile=<name> reads bakelib/dress_plan_<name>.json
   var PF = (location.search.match(/[?&]dressfile=([\w-]+)/) || [])[1];
@@ -294,6 +294,12 @@
     if (FAST) { var ranAt = window.__dressRanAt; window.__dressWhenQuiet(function () { var wait = Math.max(0, ranAt + 6300 - performance.now());
       setTimeout(function () { window.__dressDoneAt = performance.now(); console.log('[dress] settled ' + Math.round(window.__dressDoneAt - ranAt) + ' ms after the run'); }, wait); }, 1800); }
   }
+  // THE SMALL FILES FIRST (2026-12-02, see dress-questions.js): every file the dressing reads is fetched before it starts.
+  function dressFiles() { var q = new URLSearchParams(location.search), set = (q.get('set') || '').replace(/[^a-z0-9_-]/gi, ''), L = ['bakelib/dress/_sizes.json', 'bakelib/dress_questions.json', 'bakelib/paintings/paintings.json', '../Packs/' + q.get('pack') + '/ground.' + set + '.json'];
+    (PLAN.objects || []).forEach(function (o) { if (o.how === 'laySettings' && o.item) L.push('bakelib/dress/' + o.item + '/' + o.item + '.gltf'); });
+    [PLAN.lightFill && PLAN.lightFill.lamps, PLAN.shine && PLAN.shine.lamps].forEach(function (u) { if (typeof u === 'string') L.push(u); });
+    return L; }
+  var fetched = null;
   var tries = 0, TM = /[?&]tmall=1/.test(location.search), readyAt = 0;
   (function wait() {
     var WM = window.WM, ok = WM && WM.pack && window.WMPaint && window.WMPaint.entries && window.WMPaint.entries().length;
@@ -301,7 +307,7 @@
     // night bake writes. A pack without it (the Soldiers Club: UE5 light on the shell only) never became 'ready'. The wait
     // is now 10 s at most; objects without baked light take the path made for the unlit casework.
     if (ok) { var F = WM.pack.meshes.get('Furniture'), lit = !!(F && F.geometry.getAttribute('color')); if (!lit) { readyAt = readyAt || Date.now(); lit = !F || Date.now() - readyAt > 10000; } ok = lit && (!TM || !!window.__tmLook); }
-    if (ok) return setTimeout(run, isFast() ? 300 : 2500);
+    if (ok) { if (!fetched) fetched = window.__dressPrefetch(dressFiles()).then(function () { setTimeout(run, isFast() ? 300 : 2500); }); return; }
     if (++tries < 600) setTimeout(wait, 250); else console.error('[dress] the viewer never got ready');
   })();
 })();

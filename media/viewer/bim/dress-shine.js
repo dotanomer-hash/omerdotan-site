@@ -19,7 +19,7 @@
   // only in the bake), so a metal mirrored soft white walls. While the room picture is taken, a bright disc hangs at every lamp
   // of the bake (plan.shine.lamps, or the light repair's lamp list); the discs are removed right after.
   window.__dressLampGlints = function (PLAN) { var WM = window.WM, T = WM.THREE, S = PLAN.shine || {}, src = S.lamps || (PLAN.lightFill && PLAN.lightFill.lamps), g = new T.Group(); if (!src || S.glint === 0) return null;
-    try { var x = new XMLHttpRequest(); x.open('GET', src + '?v=1', false); x.send(); var L = JSON.parse(x.responseText).lamps || [], pw = S.glint || 30, geo = new T.CircleGeometry(S.glintRadius || 0.16, 16), mat = new T.MeshBasicMaterial({ side: T.DoubleSide, toneMapped: false, fog: false });
+    try { var L = JSON.parse(window.__dressGet(src).text).lamps || [], pw = S.glint || 30, geo = new T.CircleGeometry(S.glintRadius || 0.16, 16), mat = new T.MeshBasicMaterial({ side: T.DoubleSide, toneMapped: false, fog: false });
       mat.color.setRGB(pw, pw * 0.95, pw * 0.86); L.forEach(function (l) { var m = new T.Mesh(geo, mat); m.position.set(l.pos[0], l.pos[1] - 0.01, l.pos[2]); m.rotation.x = Math.PI / 2; g.add(m); });
       g.userData.notPack = true; WM.scene.add(g); g.updateMatrixWorld(true); return { n: L.length, group: g, remove: function () { WM.scene.remove(g); geo.dispose(); mat.dispose(); } }; } catch (e) { console.error('[dress] lamp glints failed', e); return null; } };
   window.__dressShine = function (PLAN) {

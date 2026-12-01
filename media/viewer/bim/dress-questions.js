@@ -1,3 +1,19 @@
+// ⛔ NO PAGE MAY WAIT ON A FILE WHILE IT HOLDS THE PAGE (2026-12-02: the live Dir El Asad page froze at 88% - his words "the live
+// site is stuck"). The dressing read its small files (sizes, questions, a model's pieces, lamps) with a request that holds the
+// whole page until the answer comes. On the live site every file shares ONE connection, and at that moment the big pictures
+// were still coming in on it - the small answer never came and the page never moved again (the same files from this PC, one
+// connection each, never froze). Now dress-plan.js fetches every one of those files FIRST, without holding the page, and only
+// then starts the dressing; __dressGet answers from that store. A file nobody fetched first still falls back to the old way.
+window.__dressCache = window.__dressCache || {};
+window.__dressGet = function (url) {
+  var k = url.split('?')[0], c = window.__dressCache[k]; if (c) return c;
+  var x = new XMLHttpRequest(); x.open('GET', k + '?v=' + Date.now(), false); try { x.send(); } catch (e) { return { status: 0, text: '' }; }
+  return { status: x.status, text: x.responseText };
+};
+window.__dressPrefetch = function (urls) {
+  return Promise.all(urls.map(function (u) { var k = u.split('?')[0]; if (window.__dressCache[k]) return null;
+    return fetch(k + '?v=' + Date.now()).then(function (r) { return r.text().then(function (t) { window.__dressCache[k] = { status: r.status, text: t }; }); }).catch(function () {}); }));
+};
 // LOCAL ONLY (2026-11-12): LAW D1, signed by Omer - NOTHING IS PLACED BEFORE ITS QUESTIONS ARE ANSWERED BY MEASUREMENT.
 // His words: "you are intelligent! why cant you ask the same question i would ask? ask 100 questions before placing".
 // The QUESTIONS are text (bakelib/dress_questions.json): per KIND of item, what a person walking in would ask about it.
@@ -189,7 +205,7 @@
 
   // ---- the size of ONE piece (node) of a model, read from the model file itself (a plate, a cup) ----
   function pieceSize(file, node) {
-    if (!SIZES[file]) { var x = new XMLHttpRequest(); x.open('GET', 'bakelib/dress/' + file + '?v=' + Date.now(), false); x.send(); SIZES[file] = JSON.parse(x.responseText); }
+    if (!SIZES[file]) SIZES[file] = JSON.parse(window.__dressGet('bakelib/dress/' + file).text);
     var g = SIZES[file], nd = (g.nodes || []).filter(function (q) { return q.name === node; })[0]; if (!nd || nd.mesh == null) return null;
     var a = g.accessors[g.meshes[nd.mesh].primitives[0].attributes.POSITION], s = nd.scale || [1, 1, 1];
     return { hx: (a.max[0] - a.min[0]) / 2 * s[0], h: (a.max[1] - a.min[1]) * s[1], hz: (a.max[2] - a.min[2]) / 2 * s[2] };
@@ -213,7 +229,7 @@
     furniture_gap: function (c) { return c.map.furnitureDist(c.x, c.z) - (c.r || 0); },
     size_max: function (c) { return c.sizeMax == null ? null : c.sizeMax; }
   };
-  function lists() { if (!LISTS) { var x = new XMLHttpRequest(); x.open('GET', 'bakelib/dress_questions.json?v=' + Date.now(), false); x.send(); LISTS = JSON.parse(x.responseText); } return LISTS; }
+  function lists() { if (!LISTS) LISTS = JSON.parse(window.__dressGet('bakelib/dress_questions.json').text); return LISTS; }
   // ASK: the whole list of this kind, in its order. Stops at the first failed question (c.all = true answers them all).
   function ask(kind, c, ctx) {
     var L = lists().kinds[kind], out = { kind: kind, ok: true, answers: [] };

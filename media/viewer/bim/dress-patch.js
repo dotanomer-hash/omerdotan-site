@@ -106,8 +106,8 @@
     var wl = read(Wm, new Float32Array(wuv)), wper = R.map(function () { return []; }); for (i = 0; i < wwho.length; i++) wper[wwho[i]].push(wl[i]);
     // ⛔ FOUND ON THE SECOND BUILDING: the lamp list read here was the Deir El Asad bake's. The plan now names its own bake's
     // lamp list (lightFill.lamps); with none, the question 'no lamp' has no answer and no room gets fill light (law D1).
-    var lampN = R.map(function () { return cfg.lamps ? 0 : null; }), xh = new XMLHttpRequest(); xh.open('GET', (cfg.lamps || 'bakelib/none.json') + '?v=' + Date.now(), false);
-    try { if (cfg.lamps) xh.send(); (JSON.parse(xh.responseText).lamps || []).forEach(function (l) { var c = M.cell(l.pos[0], l.pos[2]), n = c >= 0 ? L.taken[c] : 0; if (n > 0 && byN[n] != null && l.ceil_y > lv && l.ceil_y < lv + 4.5) lampN[byN[n]]++; }); } catch (e) {}
+    var lampN = R.map(function () { return cfg.lamps ? 0 : null; });
+    try { (cfg.lamps ? JSON.parse(window.__dressGet(cfg.lamps).text).lamps || [] : []).forEach(function (l) { var c = M.cell(l.pos[0], l.pos[2]), n = c >= 0 ? L.taken[c] : 0; if (n > 0 && byN[n] != null && l.ceil_y > lv && l.ceil_y < lv + 4.5) lampN[byN[n]]++; }); } catch (e) {}
     var fm = med(Array.prototype.slice.call(fl)), wm = med(Array.prototype.slice.call(wl)), boxes = [];
     R.forEach(function (r, ri) { var f = med(per[ri]), w = med(wper[ri]); if (f == null || w == null) return;
       // LAW D1, the list 'light_fill': no lamp of the bake in the room, and its WALLS are truly dark (the first run also took the

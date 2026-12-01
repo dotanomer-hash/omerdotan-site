@@ -18,7 +18,7 @@
     var WM = window.WM, T = WM.THREE, G = PLAN.ground, Q = window.__dressQ, out = { made: [], light: false }; if (!G) return out;
     var MATS = (WM.pack.manifest && WM.pack.manifest.materials) || [], q = new URLSearchParams(location.search), set = (q.get('set') || '').replace(/[^a-z0-9_-]/gi, '');
     var base = '../Packs/' + q.get('pack') + '/', lm = null, ltex = null;
-    try { var x = new XMLHttpRequest(); x.open('GET', base + 'ground.' + set + '.json?v=' + Date.now(), false); x.send(); if (x.status === 200) lm = JSON.parse(x.responseText); } catch (e) {}
+    try { var gx = window.__dressGet(base + 'ground.' + set + '.json'); if (gx.status === 200) lm = JSON.parse(gx.text); } catch (e) {}
     var nTri = 0; (G.cats || ['Topography']).forEach(function (cat) { var mesh = WM.pack.meshes.get(cat); if (mesh) WM.pack.elements.forEach(function (el) { if (el.mesh === cat) nTri += el.triCount; }); });
     // LAW D1, the list 'ground_finish': no baked light picture = no answer = the terrain is left as the model draws it
     // A SITE WITH NO TERRAIN (2026-11-24, the WS house: the lawns, the paving and the pool are Revit FLOORS): the plan says
