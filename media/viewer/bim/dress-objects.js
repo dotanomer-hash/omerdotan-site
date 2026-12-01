@@ -342,12 +342,21 @@
       }
     });
     var cache = {}, MIXERS = [], WALKERS = [];
+    // ⛔ HIS LAW D2 (2026-12-01, "people cannot walk on the same spot ... if they stay on the same spot they will stand and not
+    // walk"): a walker's walk clip is moved BY THE METRES IT TRAVELS, never by the clock - the clip advances moved / speed seconds a
+    // frame, so a person who does not move does not step. Each walker is moved on its own: one fault stops that walker, not all
+    // (12-01: one broken line threw every frame, the loop stopped at the first walker and the rest walked on the spot).
     WM.on('frame', function (dt) { for (var i = 0; i < MIXERS.length; i++) MIXERS[i].update(dt);
-      for (var w = 0; w < WALKERS.length; w++) { var W = WALKERS[w], P = W.pts, L = 0, seg = []; for (var q = 1; q < P.length; q++) { var l = Math.hypot(P[q][0] - P[q - 1][0], P[q][1] - P[q - 1][1]); seg.push(l); L += l; }
+      for (var w = 0; w < WALKERS.length; w++) { var W = WALKERS[w]; if (W.dead) continue; try { var P = W.pts, L = 0, seg = []; for (var q = 1; q < P.length; q++) { var l = Math.hypot(P[q][0] - P[q - 1][0], P[q][1] - P[q - 1][1]); seg.push(l); L += l; }
+        var x0 = W.root.position.x, z0 = W.root.position.z;
         W.s += W.dir * W.speed * Math.min(dt, 0.1); if (W.s > L) { W.s = L; W.dir = -1; } if (W.s < 0) { W.s = 0; W.dir = 1; }
         var acc = 0; for (var q2 = 0; q2 < seg.length; q2++) { if (W.s <= acc + seg[q2] || q2 === seg.length - 1) { var t = seg[q2] ? (W.s - acc) / seg[q2] : 0, a = P[q2], b = P[q2 + 1];
-            var wx = a[0] + (b[0] - a[0]) * t, wz = a[1] + (b[1] - a[1]) * t, wg = W.ground && window.__dressGroundAt ? window.__dressGroundAt(wx, wz) : null; W.root.position.set(wx, wg ? wg.y : W.y, wz);   // a street walker follows the ground (a sloped street) var yw = Math.atan2((b[0] - a[0]) * W.dir, (b[1] - a[1]) * W.dir), cur = W.root.rotation.y, df = Math.atan2(Math.sin(yw - cur), Math.cos(yw - cur));
-            W.root.rotation.set(0, cur + df * Math.min(1, dt * 4), 0); break; } acc += seg[q2]; } } });
+            // a street walker follows the ground (a sloped street)
+            var wx = a[0] + (b[0] - a[0]) * t, wz = a[1] + (b[1] - a[1]) * t, wg = W.ground && window.__dressGroundAt ? window.__dressGroundAt(wx, wz) : null; W.root.position.set(wx, wg ? wg.y : W.y, wz);
+            var yw = Math.atan2((b[0] - a[0]) * W.dir, (b[1] - a[1]) * W.dir), cur = W.root.rotation.y, df = Math.atan2(Math.sin(yw - cur), Math.cos(yw - cur));
+            W.root.rotation.set(0, cur + df * Math.min(1, dt * 4), 0); break; } acc += seg[q2]; }
+        if (W.mx) W.mx.update(Math.hypot(W.root.position.x - x0, W.root.position.z - z0) / W.speed);
+      } catch (e) { W.dead = true; console.error('[dress] walker stopped', e); } } });
     function buildPainting(it) {
       var T = WM.THREE, g = new T.Group(), b = it.border, d = 0.035, fm = new T.MeshStandardMaterial({ color: it.frame, roughness: 0.6, metalness: 0 });
       var tex = new T.TextureLoader().load('bakelib/paintings/' + it.pic.file); tex.colorSpace = T.SRGBColorSpace; tex.anisotropy = 8;
@@ -374,10 +383,10 @@
         // back (no seam), each person from another moment so they do not breathe in step
         var clip = c.anims && (c.anims.filter(function (x) { return x.name === (it.walk ? 'walk' : 'idle'); })[0] || c.anims.filter(function (x) { return x.name === 'idle'; })[0] || null);   // 'idle' = the retargeted loop; any other clip is a leftover of the animation file (a T-pose)
         if (it.person && clip) { var mx = new WM.THREE.AnimationMixer(root), ac = mx.clipAction(clip);
-          ac.setLoop(it.walk ? WM.THREE.LoopRepeat : WM.THREE.LoopPingPong, Infinity); ac.play(); mx.setTime((MIXERS.length * 1.7) % clip.duration); MIXERS.push(mx); }
+          ac.setLoop(it.walk ? WM.THREE.LoopRepeat : WM.THREE.LoopPingPong, Infinity); ac.play(); mx.setTime((MIXERS.length * 1.7) % clip.duration); if (it.walk) root.userData.walkMixer = mx; else MIXERS.push(mx); }
         // A PERSON WHO WALKS (his words 2026-11-13: "add 5 more peoples, 2 are walking"): along the points of a route the
         // free-floor map proved walkable, at the walk clip's own pace, turning round at each end.
-        if (it.person && it.walk) WALKERS.push({ root: root, pts: it.walk.pts, speed: it.walk.speed || 0.7, s: 0, dir: 1, y: it.pos[1], ground: !!it.walk.onGround }); }
+        if (it.person && it.walk) WALKERS.push({ root: root, pts: it.walk.pts, speed: it.walk.speed || 0.7, s: 0, dir: 1, y: it.pos[1], ground: !!it.walk.onGround, mx: root.userData.walkMixer || null }); }
       var c = cache[it.file]; if (c && c.scene) return add(c.scene); if (c) return c.wait.push(add);
       c = cache[it.file] = { wait: [add] };
       new window.GLTFLoader().load('bakelib/dress/' + it.file, function (g) { c.scene = g.scene; c.anims = g.animations; c.wait.forEach(function (f) { f(g.scene); }); }, undefined, function (e) { console.error('[dress] model', it.file, e); });
