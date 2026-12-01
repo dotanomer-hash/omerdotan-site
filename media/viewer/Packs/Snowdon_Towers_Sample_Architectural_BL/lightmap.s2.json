@@ -1,0 +1,115 @@
+{
+ "version": 1,
+ "channel": 1,
+ "bakeDirect": true,
+ "exposure": 2.3,
+ "encode": "srgbK",
+ "gamma": 1,
+ "set": "s2",
+ "cats": [
+  "Walls",
+  "Floors",
+  "Casework",
+  "Ceilings",
+  "Stairs",
+  "Structural Columns",
+  "Structural Framing",
+  "Roofs"
+ ],
+ "flippedV": false,
+ "uv1": "plane-charts",
+ "toneMappingExposureAssumed": 1.15,
+ "saturation": 1.0,
+ "made": "2026-12-01T02:16",
+ "source": "Blender 5.1 Cycles (OptiX) - bake_any.py, Snowdon Towers (Autodesk sample, mixed use)",
+ "file": "lightmap.s2_0_0.png",
+ "tiles": [
+  {
+   "file": "lightmap.s2_0_0.png",
+   "x": 0,
+   "y": 0
+  },
+  {
+   "file": "lightmap.s2_1_0.png",
+   "x": 4096,
+   "y": 0
+  },
+  {
+   "file": "lightmap.s2_2_0.png",
+   "x": 8192,
+   "y": 0
+  },
+  {
+   "file": "lightmap.s2_3_0.png",
+   "x": 12288,
+   "y": 0
+  },
+  {
+   "file": "lightmap.s2_0_1.png",
+   "x": 0,
+   "y": 4096
+  },
+  {
+   "file": "lightmap.s2_1_1.png",
+   "x": 4096,
+   "y": 4096
+  },
+  {
+   "file": "lightmap.s2_2_1.png",
+   "x": 8192,
+   "y": 4096
+  },
+  {
+   "file": "lightmap.s2_3_1.png",
+   "x": 12288,
+   "y": 4096
+  },
+  {
+   "file": "lightmap.s2_0_2.png",
+   "x": 0,
+   "y": 8192
+  },
+  {
+   "file": "lightmap.s2_1_2.png",
+   "x": 4096,
+   "y": 8192
+  },
+  {
+   "file": "lightmap.s2_2_2.png",
+   "x": 8192,
+   "y": 8192
+  },
+  {
+   "file": "lightmap.s2_3_2.png",
+   "x": 12288,
+   "y": 8192
+  },
+  {
+   "file": "lightmap.s2_0_3.png",
+   "x": 0,
+   "y": 12288
+  },
+  {
+   "file": "lightmap.s2_1_3.png",
+   "x": 4096,
+   "y": 12288
+  },
+  {
+   "file": "lightmap.s2_2_3.png",
+   "x": 8192,
+   "y": 12288
+  },
+  {
+   "file": "lightmap.s2_3_3.png",
+   "x": 12288,
+   "y": 12288
+  }
+ ],
+ "tile": 4096,
+ "atlas": 16384,
+ "mmPerTexel": 19.875,
+ "scale": 1.5414495199589833,
+ "texels": 161041970,
+ "clippedPct": 0.77,
+ "denoised": true
+}

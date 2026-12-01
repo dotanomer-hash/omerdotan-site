@@ -1,0 +1,1079 @@
+{
+  "version": 1,
+  "packId": "Snowdon_Towers_Sample_Architectural",
+  "source": "Snowdon Towers Sample Architectural",
+  "exported": "2026-11-30T23:47:02",
+  "units": "m",
+  "up": "Y",
+  "counts": {
+    "elements": 4617,
+    "tris": 1226188,
+    "context": 0
+  },
+  "scopeBox": null,
+  "bounds": {
+    "min": [
+      -33.985,
+      -6.985,
+      -14.691
+    ],
+    "max": [
+      21.945,
+      22.657,
+      17.681
+    ]
+  },
+  "categories": [
+    "Walls",
+    "Stairs",
+    "Railings",
+    "Floors",
+    "Doors",
+    "Specialty Equipment",
+    "Furniture",
+    "Roofs",
+    "Plumbing Fixtures",
+    "Casework",
+    "Generic Models",
+    "Site",
+    "Windows",
+    "Curtain Panels",
+    "Curtain Wall Mullions",
+    "Columns",
+    "Ceilings"
+  ],
+  "levels": [
+    "L1 - Block 35",
+    "L1 - Block 43",
+    "Parking",
+    "L1 - Block 37",
+    "L2",
+    "L5",
+    "L3",
+    "L4",
+    "R2",
+    "Parapet",
+    "M1",
+    "R1",
+    "Green Roof Hardscape",
+    "Block 39 - Parapet",
+    "Parapet 2",
+    "R3"
+  ],
+  "rooms": [
+    {
+      "name": "Stair",
+      "number": "S1",
+      "pos": [
+        -31.959,
+        -1.803,
+        -6.687
+      ],
+      "level": "L1 - Block 35"
+    },
+    {
+      "name": "Stair",
+      "number": "S3",
+      "pos": [
+        14.122,
+        2.464,
+        0.113
+      ],
+      "level": "L2"
+    },
+    {
+      "name": "Stair",
+      "number": "S2",
+      "pos": [
+        -13.623,
+        -1.054,
+        -6.602
+      ],
+      "level": "L1 - Block 37"
+    },
+    {
+      "name": "Elevator",
+      "number": "E1",
+      "pos": [
+        -29.082,
+        -5.156,
+        -8.643
+      ],
+      "level": "Parking"
+    },
+    {
+      "name": "Elevator",
+      "number": "E2",
+      "pos": [
+        -0.31,
+        -1.054,
+        -6.761
+      ],
+      "level": "L1 - Block 37"
+    },
+    {
+      "name": "Cafי",
+      "number": "101",
+      "pos": [
+        -24.703,
+        -1.803,
+        -5.004
+      ],
+      "level": "L1 - Block 35"
+    },
+    {
+      "name": "Cafי Kitchen",
+      "number": "102",
+      "pos": [
+        -24.169,
+        -1.803,
+        -8.912
+      ],
+      "level": "L1 - Block 35"
+    },
+    {
+      "name": "Outdoor Covered Dining",
+      "number": "103",
+      "pos": [
+        -24.186,
+        -1.803,
+        -1.238
+      ],
+      "level": "L1 - Block 35"
+    },
+    {
+      "name": "Pocket Park",
+      "number": "104",
+      "pos": [
+        -25.895,
+        -1.803,
+        5.888
+      ],
+      "level": "L1 - Block 35"
+    },
+    {
+      "name": "Commercial/Retail",
+      "number": "105",
+      "pos": [
+        -10.826,
+        -1.054,
+        -0.031
+      ],
+      "level": "L1 - Block 37"
+    },
+    {
+      "name": "Residential Lobby",
+      "number": "106",
+      "pos": [
+        -2.677,
+        -1.054,
+        2.72
+      ],
+      "level": "L1 - Block 37"
+    },
+    {
+      "name": "Utility",
+      "number": "107",
+      "pos": [
+        -2.599,
+        -1.054,
+        -9.444
+      ],
+      "level": "L1 - Block 37"
+    },
+    {
+      "name": "Commercial/Retail",
+      "number": "108",
+      "pos": [
+        7.249,
+        0,
+        0
+      ],
+      "level": "L1 - Block 43"
+    },
+    {
+      "name": "Commercial/Retail",
+      "number": "109",
+      "pos": [
+        16.906,
+        0,
+        1.093
+      ],
+      "level": "L1 - Block 43"
+    },
+    {
+      "name": "Corridor",
+      "number": "201",
+      "pos": [
+        -1.316,
+        2.464,
+        -1.718
+      ],
+      "level": "L2"
+    },
+    {
+      "name": "Live/Work Unit",
+      "number": "202",
+      "pos": [
+        -11.601,
+        2.464,
+        5.714
+      ],
+      "level": "L2"
+    },
+    {
+      "name": "Studio Unit",
+      "number": "203",
+      "pos": [
+        -9.546,
+        2.464,
+        -10.232
+      ],
+      "level": "L2"
+    },
+    {
+      "name": "Two Story Studio Unit",
+      "number": "204",
+      "pos": [
+        -2.484,
+        2.464,
+        -10.351
+      ],
+      "level": "L2"
+    },
+    {
+      "name": "Live/Work Unit",
+      "number": "205",
+      "pos": [
+        6.994,
+        2.464,
+        -10.351
+      ],
+      "level": "L2"
+    },
+    {
+      "name": "Office Unit",
+      "number": "301",
+      "pos": [
+        -24.164,
+        5.74,
+        -5.582
+      ],
+      "level": "L3"
+    },
+    {
+      "name": "Corridor",
+      "number": "302",
+      "pos": [
+        -1.713,
+        5.74,
+        -1.761
+      ],
+      "level": "L3"
+    },
+    {
+      "name": "Live/Work Unit",
+      "number": "303",
+      "pos": [
+        -10.537,
+        5.74,
+        5.85
+      ],
+      "level": "L3"
+    },
+    {
+      "name": "Studio Unit",
+      "number": "304",
+      "pos": [
+        -10.522,
+        5.74,
+        -10.393
+      ],
+      "level": "L3"
+    },
+    {
+      "name": "Live/Work Unit",
+      "number": "306",
+      "pos": [
+        6.468,
+        5.74,
+        6.07
+      ],
+      "level": "L3"
+    },
+    {
+      "name": "Live/Work Unit",
+      "number": "307",
+      "pos": [
+        6.488,
+        5.74,
+        -10.393
+      ],
+      "level": "L3"
+    },
+    {
+      "name": "Live/Work Unit",
+      "number": "308",
+      "pos": [
+        18.271,
+        5.74,
+        4.166
+      ],
+      "level": "L3"
+    },
+    {
+      "name": "Live/Work Unit",
+      "number": "309",
+      "pos": [
+        16.353,
+        5.74,
+        -10.393
+      ],
+      "level": "L3"
+    },
+    {
+      "name": "Office Unit",
+      "number": "401",
+      "pos": [
+        -24.164,
+        9.804,
+        -5.33
+      ],
+      "level": "L4"
+    },
+    {
+      "name": "Two Story Studio Unit",
+      "number": "406",
+      "pos": [
+        -2.446,
+        9.804,
+        -10.26
+      ],
+      "level": "L4"
+    },
+    {
+      "name": "Corridor",
+      "number": "402",
+      "pos": [
+        -1.664,
+        9.804,
+        -1.734
+      ],
+      "level": "L4"
+    },
+    {
+      "name": "Live/Work Unit",
+      "number": "403",
+      "pos": [
+        -10.537,
+        9.804,
+        5.85
+      ],
+      "level": "L4"
+    },
+    {
+      "name": "Studio Unit",
+      "number": "404",
+      "pos": [
+        -10.522,
+        9.804,
+        -10.393
+      ],
+      "level": "L4"
+    },
+    {
+      "name": "Live/Work Unit",
+      "number": "407",
+      "pos": [
+        6.525,
+        9.804,
+        6.148
+      ],
+      "level": "L4"
+    },
+    {
+      "name": "Live/Work Unit",
+      "number": "408",
+      "pos": [
+        6.488,
+        9.804,
+        -10.393
+      ],
+      "level": "L4"
+    },
+    {
+      "name": "Live/Work Unit",
+      "number": "409",
+      "pos": [
+        18.277,
+        9.804,
+        5.919
+      ],
+      "level": "L4"
+    },
+    {
+      "name": "Live/Work Unit",
+      "number": "410",
+      "pos": [
+        16.353,
+        9.804,
+        -10.393
+      ],
+      "level": "L4"
+    },
+    {
+      "name": "Office Unit",
+      "number": "501",
+      "pos": [
+        -24.32,
+        13.868,
+        -3.96
+      ],
+      "level": "L5"
+    },
+    {
+      "name": "Corridor",
+      "number": "502",
+      "pos": [
+        -0.31,
+        13.868,
+        -1.902
+      ],
+      "level": "L5"
+    },
+    {
+      "name": "Green Roof",
+      "number": "503",
+      "pos": [
+        -9.236,
+        13.868,
+        5.53
+      ],
+      "level": "L5"
+    },
+    {
+      "name": "Studio Unit",
+      "number": "504",
+      "pos": [
+        -9.58,
+        13.868,
+        -10.26
+      ],
+      "level": "L5"
+    },
+    {
+      "name": "Green Roof",
+      "number": "505",
+      "pos": [
+        6.688,
+        13.868,
+        5.477
+      ],
+      "level": "L5"
+    },
+    {
+      "name": "Live/Work Unit",
+      "number": "506",
+      "pos": [
+        6.652,
+        13.868,
+        -10.26
+      ],
+      "level": "L5"
+    },
+    {
+      "name": "Live/Work Unit",
+      "number": "507",
+      "pos": [
+        15.783,
+        13.868,
+        -10.26
+      ],
+      "level": "L5"
+    },
+    {
+      "name": "Parking Garage",
+      "number": "P01",
+      "pos": [
+        -6.263,
+        -5.156,
+        -1.774
+      ],
+      "level": "Parking"
+    },
+    {
+      "name": "Utility",
+      "number": "P05",
+      "pos": [
+        18.352,
+        -5.156,
+        6.299
+      ],
+      "level": "Parking"
+    },
+    {
+      "name": "Machine RM",
+      "number": "P02",
+      "pos": [
+        -29.104,
+        -5.156,
+        -11.198
+      ],
+      "level": "Parking"
+    },
+    {
+      "name": "Machine RM",
+      "number": "P03",
+      "pos": [
+        -0.103,
+        -5.156,
+        -9.476
+      ],
+      "level": "Parking"
+    },
+    {
+      "name": "Storage",
+      "number": "P04",
+      "pos": [
+        -0.103,
+        -5.156,
+        -11.356
+      ],
+      "level": "Parking"
+    },
+    {
+      "name": "Live/Work Loft Unit",
+      "number": "405",
+      "pos": [
+        -2.47,
+        9.804,
+        6.021
+      ],
+      "level": "L4"
+    },
+    {
+      "name": "Mezzanine Dining",
+      "number": "200",
+      "pos": [
+        -22.847,
+        2.464,
+        -8.159
+      ],
+      "level": "L2"
+    },
+    {
+      "name": "Green Roof",
+      "number": "R100",
+      "pos": [
+        -2.659,
+        18.263,
+        -3.335
+      ],
+      "level": "Green Roof Hardscape"
+    },
+    {
+      "name": "Bandstand",
+      "number": "R101",
+      "pos": [
+        -2.643,
+        18.263,
+        5.349
+      ],
+      "level": "Green Roof Hardscape"
+    },
+    {
+      "name": "Storage",
+      "number": "R103",
+      "pos": [
+        -16.354,
+        18.263,
+        -6.966
+      ],
+      "level": "Green Roof Hardscape"
+    },
+    {
+      "name": "Private Patio",
+      "number": "507A",
+      "pos": [
+        19.103,
+        13.868,
+        5.477
+      ],
+      "level": "L5"
+    }
+  ],
+  "materials": [
+    {
+      "color": "#f0f1ec",
+      "name": "Metal Panels 50\"x60\" - White"
+    },
+    {
+      "color": "#e7e7e7",
+      "name": "Rigid insulation"
+    },
+    {
+      "color": "#9a9a93",
+      "name": "Concrete, Cast-in-Place gray"
+    },
+    {
+      "color": "#d7d7d7",
+      "name": "Default Wall"
+    },
+    {
+      "color": "#dddddb",
+      "name": "Gypsum Wall Board"
+    },
+    {
+      "color": "#595959",
+      "name": "Steel, Paint Finish, Dark Gray"
+    },
+    {
+      "color": "#90918b",
+      "name": "Metal Furring"
+    },
+    {
+      "color": "#ad8460",
+      "name": "Wood - Birch"
+    },
+    {
+      "color": "#b2b2b2",
+      "name": "Metal - Paint Finish - Grey"
+    },
+    {
+      "color": "#f4f5f6",
+      "name": "Aluminum"
+    },
+    {
+      "color": "#414141",
+      "name": "Aluminum Clad (Black)"
+    },
+    {
+      "color": "#f95602",
+      "name": "Aluminum Clad (Orange)"
+    },
+    {
+      "color": "#6a5037",
+      "name": "Metal Panels 50\"x60\" - Brown"
+    },
+    {
+      "color": "#cbcbcb",
+      "name": "Elevator Call Escutcheon"
+    },
+    {
+      "color": "#ededed",
+      "name": "Elevator Call Buttons"
+    },
+    {
+      "color": "#cbcbcb",
+      "name": "Elevator Annunciator Escutcheon"
+    },
+    {
+      "color": "#ededed",
+      "name": "Elevator Annunicator Buttons"
+    },
+    {
+      "color": "#929390",
+      "name": "Concrete, Precast"
+    },
+    {
+      "color": "#6a4a31",
+      "name": "Ceramic - Wood Pattern"
+    },
+    {
+      "color": "#f4f4f4",
+      "name": "Laminate, Ivory, Matte"
+    },
+    {
+      "color": "#cfaf80",
+      "name": "Pine"
+    },
+    {
+      "color": "#111111",
+      "name": "Steel, Chrome Plated"
+    },
+    {
+      "color": "#f6df70",
+      "name": "Textile - Bamboo Weave"
+    },
+    {
+      "color": "#94b0cd",
+      "name": "Glass"
+    },
+    {
+      "color": "#83684a",
+      "name": "Bronze, Architectural"
+    },
+    {
+      "color": "#989793",
+      "name": "Terrazzo"
+    },
+    {
+      "color": "#c2c4b6",
+      "name": "Concrete, Lightweight"
+    },
+    {
+      "color": "#90918b",
+      "name": "Metal Deck"
+    },
+    {
+      "color": "#252525",
+      "name": "Roofing, EPDM Membrane"
+    },
+    {
+      "color": "#b2b2b2",
+      "name": "Appliance - Controls"
+    },
+    {
+      "color": "#343b41",
+      "name": "Appliance - Door Trim"
+    },
+    {
+      "color": "#3f3f3f",
+      "name": "Appliance - Panel"
+    },
+    {
+      "color": "#bdbbb9",
+      "name": "Appliance - Stainless Steel"
+    },
+    {
+      "color": "#cccccc",
+      "name": "Appliance - Polycarbonate"
+    },
+    {
+      "color": "#000000",
+      "name": "Appliance - Steel - Black"
+    },
+    {
+      "color": "#f9f9f9",
+      "name": "Paint - White Glossy"
+    },
+    {
+      "color": "#f9efe6",
+      "name": "Porcelain, Linen"
+    },
+    {
+      "color": "#e2b180",
+      "name": "Counter Top"
+    },
+    {
+      "color": "#c0c0c0",
+      "name": "Steel, Polished"
+    },
+    {
+      "color": "#f9f9f9",
+      "name": "Cabinets"
+    },
+    {
+      "color": "#393939",
+      "name": "Cabinets - Handles"
+    },
+    {
+      "color": "#d7d7d7",
+      "name": "Mirror"
+    },
+    {
+      "color": "#f7f7ef",
+      "name": "Steel, Paint Finish, Ivory, Glossy"
+    },
+    {
+      "color": "#eaeaea",
+      "name": "Appliance - Gasket"
+    },
+    {
+      "color": "#626262",
+      "name": "Metal - Paint Finish - Dark Gray, Matte"
+    },
+    {
+      "color": "#99968e",
+      "name": "Concrete Masonry Units"
+    },
+    {
+      "color": "#f9f9f9",
+      "name": "Paint - White"
+    },
+    {
+      "color": "#c7c7c7",
+      "name": "Metal Stud Layer"
+    },
+    {
+      "color": "#d4c2ab",
+      "name": "Plywood, Sheathing"
+    },
+    {
+      "color": "#e0b27e",
+      "name": "Birch"
+    },
+    {
+      "color": "#cc7a02",
+      "name": "Cabinet"
+    },
+    {
+      "color": "#ad8460",
+      "name": "Wood - Stained"
+    },
+    {
+      "color": "#a48562",
+      "name": "Metal Door - Brindle"
+    },
+    {
+      "color": "#686868",
+      "name": "Metal - Painted - Grey"
+    },
+    {
+      "color": "#f4f4f4",
+      "name": "Metal - Aluminium"
+    },
+    {
+      "color": "#929390",
+      "name": "Concrete, Precast Smooth, Light Grey"
+    },
+    {
+      "color": "#f7f7ef",
+      "name": "Porcelain - Ivory"
+    },
+    {
+      "color": "#aeaeae",
+      "name": "Metal - Steel, Polished"
+    },
+    {
+      "color": "#f7f7f7",
+      "name": "Metal - Aluminum, Brushed"
+    },
+    {
+      "color": "#292929",
+      "name": "Steel, Paint Finish, Black"
+    },
+    {
+      "color": "#eeeeee",
+      "name": "Weatherproofing.Vapor Barrier.6 Mil"
+    },
+    {
+      "color": "#f4f4f4",
+      "name": "Roofing.Membrane.TPO"
+    },
+    {
+      "color": "#dddddb",
+      "name": "EIFS, Exterior Insulation"
+    },
+    {
+      "color": "#f2f2ee",
+      "name": "Clad - White"
+    },
+    {
+      "color": "#c0c0c0",
+      "name": "Default"
+    },
+    {
+      "color": "#646464",
+      "name": "Solar Infill (No Cells)"
+    },
+    {
+      "color": "#2b2b2b",
+      "name": "Solar 72 Cell (Square)"
+    },
+    {
+      "color": "#535449",
+      "name": "Stone Tiles"
+    },
+    {
+      "color": "#f7f7f7",
+      "name": "Stainless Steel, Brushed"
+    },
+    {
+      "color": "#c0c0c0",
+      "name": "Stainless Steel, Polished"
+    },
+    {
+      "color": "#ff0000",
+      "name": "Plastic-Red"
+    },
+    {
+      "color": "#0000ff",
+      "name": "Plastic-Blue"
+    },
+    {
+      "color": "#787878",
+      "name": "Wood"
+    },
+    {
+      "color": "#ffffff",
+      "name": "Plastic - White"
+    },
+    {
+      "color": "#3f3f3f",
+      "name": "Plastic - Generic - Charcoal"
+    },
+    {
+      "color": "#9f9f9f",
+      "name": "Steel"
+    },
+    {
+      "color": "#7f7f7f",
+      "name": "Plastic - Generic - Gray"
+    },
+    {
+      "color": "#929390",
+      "name": "Asphalt, Pavement, Light Grey"
+    },
+    {
+      "color": "#688942",
+      "name": "Grass"
+    },
+    {
+      "color": "#787878",
+      "name": "Tree Grate"
+    },
+    {
+      "color": "#795344",
+      "name": "Brick, Common"
+    },
+    {
+      "color": "#f7f7ef",
+      "name": "Porcelain, Ivory"
+    },
+    {
+      "color": "#bc3200",
+      "name": "Red Plastic"
+    },
+    {
+      "color": "#8b6f61",
+      "name": "FE_Brick - Running - Brown 2 1/2\" x 8\""
+    },
+    {
+      "color": "#f7f7ef",
+      "name": "Linen, White"
+    },
+    {
+      "color": "#a08f85",
+      "name": "FE_Brick - Running - Grey 2\" x 8\""
+    },
+    {
+      "color": "#f7f7ef",
+      "name": "Steel, Paint Finish, Ivory, Matte"
+    },
+    {
+      "color": "#718144",
+      "name": "Living Wall"
+    },
+    {
+      "color": "#503a26",
+      "name": "Soil"
+    },
+    {
+      "color": "#787878",
+      "name": "Pea Stone - Brown"
+    },
+    {
+      "color": "#7a5445",
+      "name": "Paving - Brick Border"
+    },
+    {
+      "color": "#718144",
+      "name": "Planting Bed"
+    },
+    {
+      "color": "#688942",
+      "name": "Grass - Turf"
+    },
+    {
+      "color": "#d39a5d",
+      "name": "Exterior Decking"
+    },
+    {
+      "color": "#85756d",
+      "name": "Sculpture Bed"
+    },
+    {
+      "color": "#2e1915",
+      "name": "Oak Flooring, Espresso"
+    },
+    {
+      "color": "#704b02",
+      "name": "Concrete, Polished"
+    },
+    {
+      "color": "#f4f5f6",
+      "name": "Aluminum Satin Bronze"
+    },
+    {
+      "color": "#908171",
+      "name": "CMU, Split Face"
+    },
+    {
+      "color": "#7a5445",
+      "name": "Brick, Dark Blend, Soldier"
+    },
+    {
+      "color": "#684f31",
+      "name": "Oak Flooring"
+    },
+    {
+      "color": "#e6bd85",
+      "name": "Structure, Wood Joist/Rafter Layer"
+    },
+    {
+      "color": "#b0b8bb",
+      "name": "Metal Panels 50\"x60\" - Light Grey"
+    },
+    {
+      "color": "#f7f7f7",
+      "name": "metal - sheet metal"
+    },
+    {
+      "color": "#f0f1ec",
+      "name": "Metal Parapet - White"
+    },
+    {
+      "color": "#755e5c",
+      "name": "Steel Rusted"
+    },
+    {
+      "color": "#808080",
+      "name": "Paint - Grey Textured"
+    },
+    {
+      "color": "#bc7e49",
+      "name": "Leather"
+    },
+    {
+      "color": "#d1d1d1",
+      "name": "Metal - Chrome"
+    },
+    {
+      "color": "#7f7f7f",
+      "name": "Laminate - Ivory,Matte"
+    },
+    {
+      "color": "#626262",
+      "name": "Steel, Paint Finish, Dark Gray, Matte"
+    },
+    {
+      "color": "#784913",
+      "name": "Wood - Teak"
+    },
+    {
+      "color": "#bfbdba",
+      "name": "Iron, Wrought"
+    },
+    {
+      "color": "#e5e5e5",
+      "name": "Metal - Stainless"
+    },
+    {
+      "color": "#cccccc",
+      "name": "Metal - Aluminum"
+    },
+    {
+      "color": "#f9f9f9",
+      "name": "Plastic - Formed Plastic - White"
+    },
+    {
+      "color": "#9d9c9c",
+      "name": "Umbrella"
+    }
+  ],
+  "files": {
+    "model": "model.glb",
+    "elements": "elements.json"
+  }
+}

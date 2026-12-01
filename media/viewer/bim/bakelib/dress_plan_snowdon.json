@@ -1,0 +1,4273 @@
+{
+ "version": 1,
+ "made": "2026-12-01",
+ "by": "plan maker: reader facts + specialists' parts",
+ "building": "Snowdon Towers: a mixed-use city building on a sloping street - a cafe with covered outdoor dining and a pocket park of honey-locust trees, shops and a residential lobby on a ground floor that steps with the street, four floors of flats and offices, green roofs with decks, planting beds and trees",
+ "principles": [
+  "A city street on an ordinary afternoon: people at the cafe tables, someone crossing the park, the shops open.",
+  "Outside first: real trees where the model has its honey-locusts, real shrubs where it has its RPC shrubs, grass and flowers in the beds.",
+  "Only the ground floor is dressed inside (cafe, shops, lobby); the floors above are seen from outside only.",
+  "Parking stays empty (his call)."
+ ],
+ "level": "L1 - Block 37",
+ "levelY": -1.05,
+ "levelNames": [
+  "Parking",
+  "L1 - Block 35",
+  "L1 - Block 37",
+  "L1 - Block 43",
+  "M1",
+  "L2",
+  "L3",
+  "L4",
+  "L5",
+  "R1",
+  "Block 39 - Parapet",
+  "R2",
+  "Green Roof Hardscape"
+ ],
+ "levelYs": [
+  -5.16,
+  -1.8,
+  -1.05,
+  0.0,
+  0.86,
+  2.46,
+  5.74,
+  9.8,
+  13.87,
+  16.43,
+  16.82,
+  17.93,
+  18.26
+ ],
+ "spaces": [
+  {
+   "number": "Parking-r1",
+   "name": "space",
+   "level": "Parking",
+   "pos": [
+    -31.93,
+    -5.16,
+    -11.44
+   ]
+  },
+  {
+   "number": "Parking-r4",
+   "name": "space",
+   "level": "Parking",
+   "pos": [
+    -13.63,
+    -5.16,
+    -11.54
+   ]
+  },
+  {
+   "number": "Parking-r7",
+   "name": "space",
+   "level": "Parking",
+   "pos": [
+    13.97,
+    -5.16,
+    0.66
+   ]
+  },
+  {
+   "number": "Parking-r8",
+   "name": "space",
+   "level": "Parking",
+   "pos": [
+    13.97,
+    -5.16,
+    7.46
+   ]
+  },
+  {
+   "number": "L1 - Block 35-r3",
+   "name": "space",
+   "level": "L1 - Block 35",
+   "pos": [
+    -29.13,
+    -1.8,
+    -6.84
+   ]
+  },
+  {
+   "number": "L1 - Block 35-r6",
+   "name": "space",
+   "level": "L1 - Block 35",
+   "pos": [
+    -18.83,
+    -1.8,
+    -12.14
+   ]
+  },
+  {
+   "number": "L1 - Block 35-r7",
+   "name": "space",
+   "level": "L1 - Block 35",
+   "pos": [
+    -18.73,
+    -1.8,
+    -9.74
+   ]
+  },
+  {
+   "number": "L1 - Block 35-r8",
+   "name": "space",
+   "level": "L1 - Block 35",
+   "pos": [
+    -18.73,
+    -1.8,
+    -7.44
+   ]
+  },
+  {
+   "number": "L1 - Block 37-r2",
+   "name": "space",
+   "level": "L1 - Block 37",
+   "pos": [
+    -10.93,
+    -1.05,
+    -9.94
+   ]
+  },
+  {
+   "number": "L1 - Block 37-r3",
+   "name": "space",
+   "level": "L1 - Block 37",
+   "pos": [
+    -10.93,
+    -1.05,
+    -7.54
+   ]
+  },
+  {
+   "number": "L1 - Block 37-r5",
+   "name": "space",
+   "level": "L1 - Block 37",
+   "pos": [
+    -5.03,
+    -1.05,
+    -4.64
+   ]
+  },
+  {
+   "number": "L1 - Block 37-r6",
+   "name": "space",
+   "level": "L1 - Block 37",
+   "pos": [
+    -5.03,
+    -1.05,
+    -2.34
+   ]
+  },
+  {
+   "number": "L1 - Block 37-r9",
+   "name": "space",
+   "level": "L1 - Block 37",
+   "pos": [
+    1.97,
+    -1.05,
+    -5.34
+   ]
+  },
+  {
+   "number": "L1 - Block 37-r10",
+   "name": "space",
+   "level": "L1 - Block 37",
+   "pos": [
+    7.67,
+    -1.05,
+    -5.64
+   ]
+  },
+  {
+   "number": "L1 - Block 37-r11",
+   "name": "space",
+   "level": "L1 - Block 37",
+   "pos": [
+    8.77,
+    -1.05,
+    -11.64
+   ]
+  },
+  {
+   "number": "L1 - Block 37-r12",
+   "name": "space",
+   "level": "L1 - Block 37",
+   "pos": [
+    11.07,
+    -1.05,
+    -11.64
+   ]
+  },
+  {
+   "number": "L1 - Block 37-p13",
+   "name": "space",
+   "level": "L1 - Block 37",
+   "pos": [
+    -1.84,
+    -1.05,
+    -11.94
+   ]
+  },
+  {
+   "number": "L1 - Block 43-r1",
+   "name": "space",
+   "level": "L1 - Block 43",
+   "pos": [
+    7.27,
+    0.0,
+    5.26
+   ]
+  },
+  {
+   "number": "L1 - Block 43-r2",
+   "name": "space",
+   "level": "L1 - Block 43",
+   "pos": [
+    13.47,
+    0.0,
+    5.36
+   ]
+  },
+  {
+   "number": "L1 - Block 43-r3",
+   "name": "space",
+   "level": "L1 - Block 43",
+   "pos": [
+    13.87,
+    0.0,
+    -9.34
+   ]
+  },
+  {
+   "number": "L1 - Block 43-r4",
+   "name": "space",
+   "level": "L1 - Block 43",
+   "pos": [
+    13.97,
+    0.0,
+    -11.64
+   ]
+  },
+  {
+   "number": "L1 - Block 43-r6",
+   "name": "space",
+   "level": "L1 - Block 43",
+   "pos": [
+    17.57,
+    0.0,
+    -12.14
+   ]
+  },
+  {
+   "number": "L2-r1",
+   "name": "space",
+   "level": "L2",
+   "pos": [
+    -32.44,
+    2.46,
+    -6.84
+   ]
+  },
+  {
+   "number": "L2-r2",
+   "name": "space",
+   "level": "L2",
+   "pos": [
+    -14.43,
+    2.46,
+    -5.04
+   ]
+  },
+  {
+   "number": "L2-r3",
+   "name": "space",
+   "level": "L2",
+   "pos": [
+    -13.93,
+    2.46,
+    -6.94
+   ]
+  },
+  {
+   "number": "L2-r4",
+   "name": "space",
+   "level": "L2",
+   "pos": [
+    -13.03,
+    2.46,
+    -4.94
+   ]
+  },
+  {
+   "number": "L2-r6",
+   "name": "bathroom",
+   "level": "L2",
+   "pos": [
+    -10.93,
+    2.46,
+    2.06
+   ]
+  },
+  {
+   "number": "L2-r7",
+   "name": "bathroom",
+   "level": "L2",
+   "pos": [
+    -10.23,
+    2.46,
+    -4.24
+   ]
+  },
+  {
+   "number": "L2-r10",
+   "name": "bathroom",
+   "level": "L2",
+   "pos": [
+    -3.03,
+    2.46,
+    -3.84
+   ]
+  },
+  {
+   "number": "L2-r12",
+   "name": "space",
+   "level": "L2",
+   "pos": [
+    1.97,
+    2.46,
+    -5.34
+   ]
+  },
+  {
+   "number": "L2-r13",
+   "name": "space",
+   "level": "L2",
+   "pos": [
+    3.37,
+    2.46,
+    -13.64
+   ]
+  },
+  {
+   "number": "L2-r15",
+   "name": "bathroom",
+   "level": "L2",
+   "pos": [
+    8.47,
+    2.46,
+    -5.54
+   ]
+  },
+  {
+   "number": "L3-r1",
+   "name": "space",
+   "level": "L3",
+   "pos": [
+    -32.44,
+    5.74,
+    -6.84
+   ]
+  },
+  {
+   "number": "L3-r2",
+   "name": "space",
+   "level": "L3",
+   "pos": [
+    -29.13,
+    5.74,
+    -11.64
+   ]
+  },
+  {
+   "number": "L3-r4",
+   "name": "space",
+   "level": "L3",
+   "pos": [
+    -14.53,
+    5.74,
+    -5.24
+   ]
+  },
+  {
+   "number": "L3-r5",
+   "name": "space",
+   "level": "L3",
+   "pos": [
+    -13.23,
+    5.74,
+    -6.84
+   ]
+  },
+  {
+   "number": "L3-r6",
+   "name": "space",
+   "level": "L3",
+   "pos": [
+    -13.23,
+    5.74,
+    -1.84
+   ]
+  },
+  {
+   "number": "L3-r8",
+   "name": "bathroom",
+   "level": "L3",
+   "pos": [
+    -10.93,
+    5.74,
+    2.06
+   ]
+  },
+  {
+   "number": "L3-r9",
+   "name": "bathroom",
+   "level": "L3",
+   "pos": [
+    -10.23,
+    5.74,
+    -4.24
+   ]
+  },
+  {
+   "number": "L3-r11",
+   "name": "space",
+   "level": "L3",
+   "pos": [
+    -5.13,
+    5.74,
+    -3.74
+   ]
+  },
+  {
+   "number": "L3-r12",
+   "name": "space",
+   "level": "L3",
+   "pos": [
+    -4.03,
+    5.74,
+    -7.14
+   ]
+  },
+  {
+   "number": "L3-r14",
+   "name": "space",
+   "level": "L3",
+   "pos": [
+    1.97,
+    5.74,
+    -5.34
+   ]
+  },
+  {
+   "number": "L3-r15",
+   "name": "bathroom",
+   "level": "L3",
+   "pos": [
+    5.37,
+    5.74,
+    2.06
+   ]
+  },
+  {
+   "number": "L3-r17",
+   "name": "bathroom",
+   "level": "L3",
+   "pos": [
+    8.47,
+    5.74,
+    -5.54
+   ]
+  },
+  {
+   "number": "L3-r19",
+   "name": "space",
+   "level": "L3",
+   "pos": [
+    13.57,
+    5.74,
+    0.16
+   ]
+  },
+  {
+   "number": "L3-r20",
+   "name": "bathroom",
+   "level": "L3",
+   "pos": [
+    14.47,
+    5.74,
+    -4.24
+   ]
+  },
+  {
+   "number": "L3-r23",
+   "name": "bathroom",
+   "level": "L3",
+   "pos": [
+    18.67,
+    5.74,
+    0.36
+   ]
+  },
+  {
+   "number": "L4-r1",
+   "name": "space",
+   "level": "L4",
+   "pos": [
+    -32.44,
+    9.8,
+    -6.84
+   ]
+  },
+  {
+   "number": "L4-r2",
+   "name": "space",
+   "level": "L4",
+   "pos": [
+    -29.13,
+    9.8,
+    -11.64
+   ]
+  },
+  {
+   "number": "L4-r4",
+   "name": "space",
+   "level": "L4",
+   "pos": [
+    -14.53,
+    9.8,
+    -5.24
+   ]
+  },
+  {
+   "number": "L4-r5",
+   "name": "space",
+   "level": "L4",
+   "pos": [
+    -13.23,
+    9.8,
+    -6.84
+   ]
+  },
+  {
+   "number": "L4-r6",
+   "name": "space",
+   "level": "L4",
+   "pos": [
+    -13.23,
+    9.8,
+    -1.84
+   ]
+  },
+  {
+   "number": "L4-r8",
+   "name": "bathroom",
+   "level": "L4",
+   "pos": [
+    -10.93,
+    9.8,
+    2.06
+   ]
+  },
+  {
+   "number": "L4-r9",
+   "name": "bathroom",
+   "level": "L4",
+   "pos": [
+    -10.23,
+    9.8,
+    -4.24
+   ]
+  },
+  {
+   "number": "L4-r13",
+   "name": "bathroom",
+   "level": "L4",
+   "pos": [
+    -3.03,
+    9.8,
+    -3.84
+   ]
+  },
+  {
+   "number": "L4-r14",
+   "name": "bathroom",
+   "level": "L4",
+   "pos": [
+    -2.63,
+    9.8,
+    2.06
+   ]
+  },
+  {
+   "number": "L4-r16",
+   "name": "space",
+   "level": "L4",
+   "pos": [
+    1.97,
+    9.8,
+    -5.34
+   ]
+  },
+  {
+   "number": "L4-r17",
+   "name": "bathroom",
+   "level": "L4",
+   "pos": [
+    5.37,
+    9.8,
+    2.06
+   ]
+  },
+  {
+   "number": "L4-r19",
+   "name": "bathroom",
+   "level": "L4",
+   "pos": [
+    8.47,
+    9.8,
+    -5.54
+   ]
+  },
+  {
+   "number": "L4-r21",
+   "name": "space",
+   "level": "L4",
+   "pos": [
+    11.17,
+    9.8,
+    0.36
+   ]
+  },
+  {
+   "number": "L4-r22",
+   "name": "space",
+   "level": "L4",
+   "pos": [
+    13.57,
+    9.8,
+    0.16
+   ]
+  },
+  {
+   "number": "L4-r23",
+   "name": "bathroom",
+   "level": "L4",
+   "pos": [
+    14.47,
+    9.8,
+    -4.24
+   ]
+  },
+  {
+   "number": "L4-r25",
+   "name": "space",
+   "level": "L4",
+   "pos": [
+    16.37,
+    9.8,
+    0.06
+   ]
+  },
+  {
+   "number": "L4-r27",
+   "name": "bathroom",
+   "level": "L4",
+   "pos": [
+    18.67,
+    9.8,
+    0.86
+   ]
+  },
+  {
+   "number": "L5-r1",
+   "name": "space",
+   "level": "L5",
+   "pos": [
+    -32.44,
+    13.87,
+    -6.84
+   ]
+  },
+  {
+   "number": "L5-r2",
+   "name": "space",
+   "level": "L5",
+   "pos": [
+    -29.13,
+    13.87,
+    -11.64
+   ]
+  },
+  {
+   "number": "L5-r4",
+   "name": "space",
+   "level": "L5",
+   "pos": [
+    -14.03,
+    13.87,
+    -6.84
+   ]
+  },
+  {
+   "number": "L5-r5",
+   "name": "space",
+   "level": "L5",
+   "pos": [
+    -12.63,
+    13.87,
+    -1.54
+   ]
+  },
+  {
+   "number": "L5-r6",
+   "name": "bathroom",
+   "level": "L5",
+   "pos": [
+    -10.23,
+    13.87,
+    -4.24
+   ]
+  },
+  {
+   "number": "L5-r9",
+   "name": "space",
+   "level": "L5",
+   "pos": [
+    -5.13,
+    13.87,
+    -3.74
+   ]
+  },
+  {
+   "number": "L5-r10",
+   "name": "space",
+   "level": "L5",
+   "pos": [
+    -4.03,
+    13.87,
+    -7.14
+   ]
+  },
+  {
+   "number": "L5-r11",
+   "name": "space",
+   "level": "L5",
+   "pos": [
+    1.97,
+    13.87,
+    -5.34
+   ]
+  },
+  {
+   "number": "L5-r13",
+   "name": "bathroom",
+   "level": "L5",
+   "pos": [
+    8.47,
+    13.87,
+    -5.54
+   ]
+  },
+  {
+   "number": "L5-r14",
+   "name": "space",
+   "level": "L5",
+   "pos": [
+    13.57,
+    13.87,
+    0.16
+   ]
+  },
+  {
+   "number": "L5-r15",
+   "name": "bathroom",
+   "level": "L5",
+   "pos": [
+    14.47,
+    13.87,
+    -4.24
+   ]
+  },
+  {
+   "number": "R1-r1",
+   "name": "space",
+   "level": "R1",
+   "pos": [
+    -10.53,
+    16.43,
+    -4.34
+   ]
+  },
+  {
+   "number": "R1-r2",
+   "name": "space",
+   "level": "R1",
+   "pos": [
+    7.27,
+    16.43,
+    -4.94
+   ]
+  },
+  {
+   "number": "R1-r3",
+   "name": "space",
+   "level": "R1",
+   "pos": [
+    14.87,
+    16.43,
+    -4.34
+   ]
+  },
+  {
+   "number": "Block 39 - Parapet-r1",
+   "name": "space",
+   "level": "Block 39 - Parapet",
+   "pos": [
+    -10.53,
+    16.82,
+    -4.34
+   ]
+  },
+  {
+   "number": "Block 39 - Parapet-r2",
+   "name": "space",
+   "level": "Block 39 - Parapet",
+   "pos": [
+    7.27,
+    16.82,
+    -4.84
+   ]
+  },
+  {
+   "number": "Block 39 - Parapet-r3",
+   "name": "space",
+   "level": "Block 39 - Parapet",
+   "pos": [
+    14.17,
+    16.82,
+    -4.34
+   ]
+  },
+  {
+   "number": "R2-r1",
+   "name": "space",
+   "level": "R2",
+   "pos": [
+    -32.34,
+    17.93,
+    -7.04
+   ]
+  },
+  {
+   "number": "R2-r2",
+   "name": "space",
+   "level": "R2",
+   "pos": [
+    -16.23,
+    17.93,
+    -9.64
+   ]
+  },
+  {
+   "number": "R2-r3",
+   "name": "space",
+   "level": "R2",
+   "pos": [
+    -13.83,
+    17.93,
+    -7.04
+   ]
+  },
+  {
+   "number": "R2-r4",
+   "name": "space",
+   "level": "R2",
+   "pos": [
+    -7.53,
+    17.93,
+    -7.64
+   ]
+  },
+  {
+   "number": "R2-r5",
+   "name": "space",
+   "level": "R2",
+   "pos": [
+    -5.43,
+    17.93,
+    -7.34
+   ]
+  },
+  {
+   "number": "R2-r6",
+   "name": "space",
+   "level": "R2",
+   "pos": [
+    -3.03,
+    17.93,
+    -7.34
+   ]
+  },
+  {
+   "number": "R2-r7",
+   "name": "space",
+   "level": "R2",
+   "pos": [
+    13.47,
+    17.93,
+    0.16
+   ]
+  },
+  {
+   "number": "Green Roof Hardscape-r1",
+   "name": "space",
+   "level": "Green Roof Hardscape",
+   "pos": [
+    -32.34,
+    18.26,
+    -7.04
+   ]
+  },
+  {
+   "number": "Green Roof Hardscape-r3",
+   "name": "space",
+   "level": "Green Roof Hardscape",
+   "pos": [
+    -13.83,
+    18.26,
+    -7.04
+   ]
+  },
+  {
+   "number": "Green Roof Hardscape-r4",
+   "name": "space",
+   "level": "Green Roof Hardscape",
+   "pos": [
+    -7.63,
+    18.26,
+    -7.54
+   ]
+  },
+  {
+   "number": "Green Roof Hardscape-r5",
+   "name": "space",
+   "level": "Green Roof Hardscape",
+   "pos": [
+    -5.43,
+    18.26,
+    -7.34
+   ]
+  },
+  {
+   "number": "Green Roof Hardscape-r6",
+   "name": "space",
+   "level": "Green Roof Hardscape",
+   "pos": [
+    -3.03,
+    18.26,
+    -7.34
+   ]
+  },
+  {
+   "number": "Green Roof Hardscape-r7",
+   "name": "space",
+   "level": "Green Roof Hardscape",
+   "pos": [
+    13.57,
+    18.26,
+    0.16
+   ]
+  },
+  {
+   "number": "site-wood",
+   "name": "Roof - Porcelain Float Deck 2'x2'",
+   "level": "L1 - Block 37",
+   "pos": [
+    -2.73,
+    16.62,
+    6.76
+   ]
+  },
+  {
+   "number": "site-paving",
+   "name": "Sidewalk",
+   "level": "L1 - Block 37",
+   "pos": [
+    -5.03,
+    -0.78,
+    9.66
+   ]
+  },
+  {
+   "number": "site-wood-2",
+   "name": "Roof - Porcelain Float Deck 2'x2'",
+   "level": "L1 - Block 37",
+   "pos": [
+    -29.04,
+    18.26,
+    -6.54
+   ]
+  },
+  {
+   "number": "site-wood-3",
+   "name": "Roof - Porcelain Float Deck 2'x2'",
+   "level": "L1 - Block 37",
+   "pos": [
+    -4.43,
+    18.26,
+    -3.64
+   ]
+  },
+  {
+   "number": "site-wood-4",
+   "name": "Roof - Porcelain Float Deck 2'x2'",
+   "level": "L1 - Block 37",
+   "pos": [
+    14.57,
+    18.26,
+    -2.04
+   ]
+  },
+  {
+   "number": "site-grass",
+   "name": "Landscape - Lawn",
+   "level": "L1 - Block 37",
+   "pos": [
+    -22.03,
+    -1.19,
+    5.66
+   ]
+  },
+  {
+   "number": "site-grass-2",
+   "name": "Landscape - Lawn",
+   "level": "L1 - Block 37",
+   "pos": [
+    -32.23,
+    -1.55,
+    5.56
+   ]
+  },
+  {
+   "number": "site-soil",
+   "name": "Roof - Planting Bed",
+   "level": "L1 - Block 37",
+   "pos": [
+    -7.73,
+    18.69,
+    -2.34
+   ]
+  },
+  {
+   "number": "site-grass-3",
+   "name": "Roof - Turf",
+   "level": "L1 - Block 37",
+   "pos": [
+    9.77,
+    18.47,
+    -8.84
+   ]
+  },
+  {
+   "number": "site-wood-5",
+   "name": "Roof - Decking",
+   "level": "L1 - Block 37",
+   "pos": [
+    16.17,
+    18.26,
+    -9.94
+   ]
+  },
+  {
+   "number": "site-soil-2",
+   "name": "Roof - Planting Bed",
+   "level": "L1 - Block 37",
+   "pos": [
+    18.37,
+    18.69,
+    -0.74
+   ]
+  },
+  {
+   "number": "site-grass-4",
+   "name": "Roof - Turf",
+   "level": "L1 - Block 37",
+   "pos": [
+    -22.73,
+    18.31,
+    -9.74
+   ]
+  },
+  {
+   "number": "site-floor",
+   "name": "Roof - Sculpture Bed",
+   "level": "L1 - Block 37",
+   "pos": [
+    -22.73,
+    18.34,
+    -5.44
+   ]
+  },
+  {
+   "number": "site-soil-3",
+   "name": "Roof - Planting Bed",
+   "level": "L1 - Block 37",
+   "pos": [
+    -26.73,
+    18.69,
+    -6.84
+   ]
+  },
+  {
+   "number": "site-wood-6",
+   "name": "Roof - Decking",
+   "level": "L1 - Block 37",
+   "pos": [
+    -29.34,
+    18.26,
+    -11.54
+   ]
+  },
+  {
+   "number": "site-wood-7",
+   "name": "Roof - Decking",
+   "level": "L1 - Block 37",
+   "pos": [
+    -18.63,
+    18.26,
+    -11.74
+   ]
+  },
+  {
+   "number": "site-wood-8",
+   "name": "Roof - Decking",
+   "level": "L1 - Block 37",
+   "pos": [
+    -29.54,
+    18.26,
+    -1.94
+   ]
+  },
+  {
+   "number": "site-wood-9",
+   "name": "Roof - Decking",
+   "level": "L1 - Block 37",
+   "pos": [
+    0.66,
+    18.26,
+    -10.54
+   ]
+  },
+  {
+   "number": "site-wood-10",
+   "name": "Roof - Decking",
+   "level": "L1 - Block 37",
+   "pos": [
+    -9.63,
+    18.26,
+    -11.34
+   ]
+  },
+  {
+   "number": "site-soil-4",
+   "name": "Roof - Planting Bed",
+   "level": "L1 - Block 37",
+   "pos": [
+    -11.33,
+    18.69,
+    -12.04
+   ]
+  },
+  {
+   "number": "site-soil-5",
+   "name": "Roof - Planting Bed",
+   "level": "L1 - Block 37",
+   "pos": [
+    10.57,
+    18.69,
+    -0.94
+   ]
+  },
+  {
+   "number": "site-floor-2",
+   "name": "Roof - Sculpture Bed",
+   "level": "L1 - Block 37",
+   "pos": [
+    5.77,
+    18.34,
+    -1.24
+   ]
+  },
+  {
+   "number": "site-grass-5",
+   "name": "Roof - Turf",
+   "level": "L1 - Block 37",
+   "pos": [
+    19.37,
+    14.2,
+    5.36
+   ]
+  },
+  {
+   "number": "site-floor-3",
+   "name": "Roof - Sculpture Bed",
+   "level": "L1 - Block 37",
+   "pos": [
+    9.87,
+    14.28,
+    3.86
+   ]
+  },
+  {
+   "number": "site-wood-11",
+   "name": "Roof - Decking",
+   "level": "L1 - Block 37",
+   "pos": [
+    -9.73,
+    14.17,
+    4.36
+   ]
+  },
+  {
+   "number": "site-wood-12",
+   "name": "Roof - Porcelain Float Deck 2'x2'",
+   "level": "L1 - Block 37",
+   "pos": [
+    -5.13,
+    16.43,
+    3.96
+   ]
+  },
+  {
+   "number": "site-paving-2",
+   "name": "Concrete Slab 6\"",
+   "level": "L1 - Block 37",
+   "pos": [
+    -27.93,
+    -1.8,
+    2.96
+   ]
+  }
+ ],
+ "zones": [
+  {
+   "id": "z-parking",
+   "name": "Parking and service below grade",
+   "test": {
+    "yMin": -8,
+    "yMax": -2.4
+   },
+   "accent": "accent-ochre",
+   "family": [
+    "concrete-board",
+    "asphalt-road",
+    "paver-charcoal",
+    "metal-dark",
+    "steel-black",
+    "metal-brush",
+    "metal-zinc"
+   ]
+  },
+  {
+   "id": "z-street",
+   "name": "Street level - cafe, shops, lobby, outdoor dining",
+   "test": {
+    "yMin": -2.4,
+    "yMax": 2.2
+   },
+   "accent": "accent-terracotta",
+   "family": [
+    "brick-red",
+    "brick-buff",
+    "paver-concrete",
+    "paver-charcoal",
+    "stone-sill",
+    "wood-oak",
+    "wood-whiteoak",
+    "cane-weave",
+    "leather-tan",
+    "metal-brass",
+    "steel-black",
+    "metal-brush",
+    "paint-cream",
+    "ground-grass",
+    "ground-soil"
+   ]
+  },
+  {
+   "id": "z-upper",
+   "name": "Upper floors - offices and apartments",
+   "test": {
+    "yMin": 2.2,
+    "yMax": 16.2
+   },
+   "accent": "velvet-teal",
+   "family": [
+    "wood-whiteoak",
+    "wood-walnut",
+    "linen-white",
+    "wool-olive",
+    "paint-cream",
+    "stone-sill",
+    "porcelain-white",
+    "metal-brush",
+    "steel-chrome",
+    "metal-dark"
+   ]
+  },
+  {
+   "id": "z-roof",
+   "name": "Green roofs and roof terrace",
+   "test": {
+    "yMin": 16.2,
+    "yMax": 30
+   },
+   "accent": "accent-green",
+   "family": [
+    "wood-deck",
+    "wood-teak",
+    "paver-concrete",
+    "ground-grass",
+    "ground-soil",
+    "metal-zinc",
+    "steel-black",
+    "canopy-cream"
+   ]
+  },
+  {
+   "id": "z-rest",
+   "name": "Everything else",
+   "test": {},
+   "accent": "accent-terracotta",
+   "family": [
+    "brick-red",
+    "concrete-board",
+    "paver-concrete",
+    "wood-oak",
+    "wood-whiteoak",
+    "metal-brush",
+    "steel-black",
+    "paint-cream"
+   ]
+  }
+ ],
+ "woods": [
+  "wood-oak",
+  "wood-whiteoak",
+  "wood-walnut",
+  "wood-teak"
+ ],
+ "materials": [
+  {
+   "id": "brick-red",
+   "name": "Red city brick",
+   "color": "#8f4a38",
+   "rough": 0.85,
+   "detail": "../bim/bakelib/tex/_made/g_revit_brick.jpg",
+   "detailM": 1.2,
+   "detailMean": 0.5479
+  },
+  {
+   "id": "brick-buff",
+   "name": "Buff brick banding",
+   "color": "#b09274",
+   "rough": 0.85,
+   "detail": "../bim/bakelib/tex/_made/g_revit_brick.jpg",
+   "detailM": 1.2,
+   "detailMean": 0.5479
+  },
+  {
+   "id": "concrete-board",
+   "name": "Board-formed concrete",
+   "color": "#a39d93",
+   "rough": 0.8
+  },
+  {
+   "id": "paver-concrete",
+   "name": "Concrete paver",
+   "color": "#9b958b",
+   "rough": 0.8,
+   "detail": "../bim/bakelib/tex/_made/g_paving.jpg",
+   "detailM": 1,
+   "detailMean": 0.6593
+  },
+  {
+   "id": "paver-charcoal",
+   "name": "Charcoal paver band",
+   "color": "#6e6b67",
+   "rough": 0.8,
+   "detail": "../bim/bakelib/tex/_made/g_paving.jpg",
+   "detailM": 1,
+   "detailMean": 0.6593
+  },
+  {
+   "id": "stone-sill",
+   "name": "Limestone sill",
+   "color": "#bdb6a8",
+   "rough": 0.7,
+   "detail": "../bim/bakelib/tex/_made/g_stone.jpg",
+   "detailM": 1.5,
+   "detailMean": 0.5969
+  },
+  {
+   "id": "floor-terrazzo",
+   "name": "Warm terrazzo floor",
+   "color": "#b5ab9b",
+   "rough": 0.5,
+   "detail": "../bim/bakelib/tex/_made/g_stone.jpg",
+   "detailM": 2,
+   "detailMean": 0.5969
+  },
+  {
+   "id": "tile-wet",
+   "name": "Pale porcelain tile",
+   "color": "#d8d2c6",
+   "rough": 0.35,
+   "detail": "../bim/bakelib/tex/_made/g_stone.jpg",
+   "detailM": 0.3,
+   "detailMean": 0.5969
+  },
+  {
+   "id": "ceil-concrete",
+   "name": "Exposed slab soffit",
+   "color": "#d2cdc4",
+   "rough": 0.9
+  },
+  {
+   "id": "wood-oak",
+   "name": "Warm oak",
+   "color": "#a9753f",
+   "rough": 0.5,
+   "detail": "../bim/bakelib/tex/_made/d_oak.jpg",
+   "detailM": 1.2,
+   "detailMean": 0.7802
+  },
+  {
+   "id": "wood-whiteoak",
+   "name": "White oak",
+   "color": "#c6a173",
+   "rough": 0.5,
+   "detail": "../bim/bakelib/tex/_made/d_whiteoak.jpg",
+   "detailM": 1.2,
+   "detailMean": 0.7833
+  },
+  {
+   "id": "wood-walnut",
+   "name": "Walnut",
+   "color": "#6b4428",
+   "rough": 0.45,
+   "detail": "../bim/bakelib/tex/_made/d_walnut.jpg",
+   "detailM": 1,
+   "detailMean": 0.7836
+  },
+  {
+   "id": "wood-teak",
+   "name": "Outdoor teak",
+   "color": "#a97b48",
+   "rough": 0.6,
+   "detail": "../bim/bakelib/tex/_made/d_oak.jpg",
+   "detailM": 1,
+   "detailMean": 0.7802
+  },
+  {
+   "id": "wood-deck",
+   "name": "Weathered deck boards",
+   "color": "#8a7256",
+   "rough": 0.75,
+   "detail": "../bim/bakelib/tex/_made/d_ash.jpg",
+   "detailM": 1,
+   "detailMean": 0.783
+  },
+  {
+   "id": "cane-weave",
+   "name": "Woven cane",
+   "color": "#c9a970",
+   "rough": 0.7,
+   "detail": "../bim/bakelib/tex/_made/d_linen.jpg",
+   "detailM": 0.2,
+   "detailMean": 0.7591
+  },
+  {
+   "id": "linen-white",
+   "name": "White linen",
+   "color": "#e8e2d4",
+   "rough": 0.85,
+   "detail": "../bim/bakelib/tex/_made/d_linen.jpg",
+   "detailM": 1,
+   "detailMean": 0.7591
+  },
+  {
+   "id": "wool-olive",
+   "name": "Olive wool",
+   "color": "#6a6f4e",
+   "rough": 0.9,
+   "detail": "../bim/bakelib/tex/_made/d_wool.jpg",
+   "detailM": 0.8,
+   "detailMean": 0.7382
+  },
+  {
+   "id": "velvet-teal",
+   "name": "Teal velvet",
+   "color": "#2f5f61",
+   "rough": 0.7,
+   "detail": "../bim/bakelib/tex/_made/d_velvet.jpg",
+   "detailM": 0.6,
+   "detailMean": 0.7774
+  },
+  {
+   "id": "leather-tan",
+   "name": "Tan leather",
+   "color": "#8a5a3a",
+   "rough": 0.45,
+   "detail": "../bim/bakelib/tex/_made/d_leather.jpg",
+   "detailM": 0.8,
+   "detailMean": 0.7551
+  },
+  {
+   "id": "accent-terracotta",
+   "name": "Terracotta",
+   "color": "#c06a4a",
+   "rough": 0.6
+  },
+  {
+   "id": "accent-ochre",
+   "name": "Deep ochre",
+   "color": "#8a6a12",
+   "rough": 0.7
+  },
+  {
+   "id": "accent-green",
+   "name": "Planting green",
+   "color": "#3f6b3a",
+   "rough": 0.85
+  },
+  {
+   "id": "ground-grass",
+   "name": "Mown lawn",
+   "color": "#4e7a3a",
+   "rough": 0.9,
+   "detail": "../bim/bakelib/tex/_made/g_grass.jpg",
+   "detailM": 2,
+   "detailMean": 0.617
+  },
+  {
+   "id": "terrain-meadow",
+   "name": "Meadow terrain",
+   "color": "#5f7a46",
+   "rough": 0.95,
+   "detail": "../bim/bakelib/tex/_made/g_grass.jpg",
+   "detailM": 6,
+   "detailMean": 0.617
+  },
+  {
+   "id": "ground-soil",
+   "name": "Planting soil",
+   "color": "#4a3a2c",
+   "rough": 0.95,
+   "detail": "../bim/bakelib/tex/_made/g_soil.jpg",
+   "detailM": 1,
+   "detailMean": 0.5241
+  },
+  {
+   "id": "asphalt-road",
+   "name": "Street asphalt",
+   "color": "#4b4b4d",
+   "rough": 0.85,
+   "detail": "../bim/bakelib/tex/_made/g_asphalt.jpg",
+   "detailM": 3,
+   "detailMean": 0.5196
+  },
+  {
+   "id": "metal-dark",
+   "name": "Dark gray painted metal",
+   "color": "#3f4245",
+   "rough": 0.4
+  },
+  {
+   "id": "steel-black",
+   "name": "Blackened steel",
+   "color": "#2e2f31",
+   "rough": 0.35
+  },
+  {
+   "id": "metal-brush",
+   "name": "Brushed stainless",
+   "color": "#b4b7ba",
+   "rough": 0.3
+  },
+  {
+   "id": "steel-chrome",
+   "name": "Chrome",
+   "color": "#d5d8dc",
+   "rough": 0.08
+  },
+  {
+   "id": "metal-brass",
+   "name": "Satin brass",
+   "color": "#9a7b3f",
+   "rough": 0.3
+  },
+  {
+   "id": "metal-zinc",
+   "name": "Zinc gray metal",
+   "color": "#8d9194",
+   "rough": 0.45
+  },
+  {
+   "id": "porcelain-white",
+   "name": "White porcelain",
+   "color": "#f2f0ea",
+   "rough": 0.2
+  },
+  {
+   "id": "lam-ivory",
+   "name": "Ivory laminate",
+   "color": "#ece4d6",
+   "rough": 0.5
+  },
+  {
+   "id": "paint-cream",
+   "name": "Cream paint",
+   "color": "#e6ded0",
+   "rough": 0.8
+  },
+  {
+   "id": "glass-smoked",
+   "name": "Smoked glass panel",
+   "color": "#5a6a6c",
+   "rough": 0.2
+  },
+  {
+   "id": "mirror",
+   "name": "Mirror",
+   "color": "#cdd3d6",
+   "rough": 0.05
+  },
+  {
+   "id": "appliance-black",
+   "name": "Appliance black",
+   "color": "#26282a",
+   "rough": 0.4
+  },
+  {
+   "id": "plastic-blue",
+   "name": "Blue handle",
+   "color": "#2f5f8a",
+   "rough": 0.4
+  },
+  {
+   "id": "plastic-red",
+   "name": "Red handle",
+   "color": "#a8402f",
+   "rough": 0.4
+  },
+  {
+   "id": "canopy-cream",
+   "name": "Canopy fabric",
+   "color": "#ded5c4",
+   "rough": 0.8,
+   "detail": "../bim/bakelib/tex/_made/d_linen.jpg",
+   "detailM": 1,
+   "detailMean": 0.7591
+  },
+  {
+   "id": "plastic-charcoal",
+   "name": "Charcoal plastic",
+   "color": "#3a3c3e",
+   "rough": 0.5
+  },
+  {
+   "id": "plastic-gray",
+   "name": "Gray plastic",
+   "color": "#8e9195",
+   "rough": 0.5
+  }
+ ],
+ "rules": [
+  {
+   "cat": "Casework",
+   "name": "24\"W x 40\"H",
+   "what": "Wall cabinets over the kitchen counter",
+   "base": "wood-whiteoak",
+   "why": "Pale oak fronts keep the small upper-floor kitchens open; steel pulls give the only sparkle.",
+   "parts": {
+    "Cabinets": "wood-whiteoak",
+    "Cabinets - Handles": "metal-brush"
+   }
+  },
+  {
+   "cat": "Casework",
+   "name": "27\"W x 28\"H",
+   "what": "Short upper cabinet run",
+   "base": "wood-whiteoak",
+   "why": "Matches the other wall cabinets so the kitchen reads as one joinery run.",
+   "parts": {
+    "Cabinets": "wood-whiteoak",
+    "Cabinets - Handles": "metal-brush"
+   }
+  },
+  {
+   "cat": "Casework",
+   "name": "72\"",
+   "what": "Long upper cabinet / shelf run",
+   "base": "wood-whiteoak",
+   "why": "Same pale oak keeps a 2.4 m run from turning into a dark band.",
+   "parts": {
+    "Cabinets": "wood-whiteoak",
+    "Cabinets - Handles": "metal-brush"
+   }
+  },
+  {
+   "cat": "Casework",
+   "name": "48\"",
+   "what": "Tall storage cabinet",
+   "base": "wood-whiteoak",
+   "why": "Full-height box in oak reads as built-in joinery, not furniture.",
+   "parts": {
+    "Cabinets": "wood-whiteoak",
+    "Cabinets - Handles": "metal-brush"
+   }
+  },
+  {
+   "cat": "Casework",
+   "name": "30\"",
+   "what": "Glazed display cabinet",
+   "base": "wood-whiteoak",
+   "why": "The glass door gets a solid smoked panel so it reads as a dark glazed front instead of a hole.",
+   "parts": {
+    "Cabinet": "wood-whiteoak",
+    "Glass": "glass-smoked"
+   }
+  },
+  {
+   "cat": "Casework",
+   "name": "24\" Depth",
+   "what": "Tall slim pantry panel",
+   "base": "wood-whiteoak",
+   "why": "One-material panel takes the same oak as the cabinets beside it."
+  },
+  {
+   "cat": "Casework",
+   "name": "27\"",
+   "what": "Cafe kitchen base cabinet",
+   "base": "wood-oak",
+   "why": "The cafe uses the warmer, darker oak so it feels like a worn working counter.",
+   "parts": {
+    "Cabinets": "wood-oak",
+    "Cabinets - Handles": "metal-brush"
+   }
+  },
+  {
+   "cat": "Casework",
+   "name": "36\"",
+   "what": "Cafe kitchen base cabinet",
+   "base": "wood-oak",
+   "why": "Same warm oak as the rest of the cafe joinery.",
+   "parts": {
+    "Cabinets": "wood-oak",
+    "Cabinets - Handles": "metal-brush"
+   }
+  },
+  {
+   "cat": "Casework",
+   "name": "18\" Depth",
+   "what": "Cafe back-counter panel",
+   "base": "wood-oak",
+   "why": "Warm oak panel ties the service counter to the cafe cabinets."
+  },
+  {
+   "cat": "Casework",
+   "name": "3' Height",
+   "what": "Cafe counter panel",
+   "base": "wood-oak",
+   "why": "Front of house panel in warm oak against the brick wall."
+  },
+  {
+   "cat": "Casework",
+   "name": "3' 7 1/2\" Height",
+   "what": "Cafe counter trim panel",
+   "base": "wood-oak",
+   "why": "Trim piece must not read as a different wood from the counter it sits on."
+  },
+  {
+   "cat": "Furniture",
+   "name": "36\" Diameter",
+   "what": "Round cafe table",
+   "base": "$wood",
+   "why": "Wood top with a black steel pedestal is the standard cafe table and reads well against terrazzo.",
+   "parts": {
+    "Laminate, Ivory, Matte": "lam-ivory",
+    "Pine": "wood-whiteoak"
+   },
+   "legs": "steel-black"
+  },
+  {
+   "cat": "Furniture",
+   "name": "60\" Diameter",
+   "what": "Large round shared table",
+   "base": "$wood",
+   "why": "Same family as the small tables so the cafe and the covered dining read as one set.",
+   "parts": {
+    "Laminate, Ivory, Matte": "lam-ivory",
+    "Pine": "wood-whiteoak"
+   },
+   "legs": "steel-black"
+  },
+  {
+   "cat": "Furniture",
+   "name": "44\" x 30\"",
+   "what": "Two-top dining table",
+   "base": "$wood",
+   "why": "Wood top, black legs - the mezzanine dining matches the cafe below.",
+   "legs": "steel-black"
+  },
+  {
+   "cat": "Furniture",
+   "name": "66\" x 36\"",
+   "what": "Long dining table",
+   "base": "$wood",
+   "why": "Keeps the mezzanine tables in the same wood family.",
+   "legs": "steel-black"
+  },
+  {
+   "cat": "Furniture",
+   "name": "20\" Diameter",
+   "what": "Small side table",
+   "base": "$wood",
+   "why": "Ivory top on a pale oak base keeps a tiny object from going muddy.",
+   "parts": {
+    "Laminate - Ivory,Matte": "lam-ivory",
+    "Wood - Birch": "wood-whiteoak"
+   },
+   "legs": "steel-black"
+  },
+  {
+   "cat": "Furniture",
+   "name": "Chair-Breuer",
+   "what": "Cane and chrome cafe chair",
+   "base": "steel-chrome",
+   "why": "Over a hundred of these set the cafe's character: woven cane seats on bright chrome frames.",
+   "parts": {
+    "Steel, Chrome Plated": "steel-chrome",
+    "Textile - Bamboo Weave": "cane-weave"
+   }
+  },
+  {
+   "cat": "Furniture",
+   "name": "Banquette - Single",
+   "what": "Single banquette seat",
+   "base": "wood-whiteoak",
+   "why": "Upholstery takes the zone accent so the banquette is the one strong colour at street level.",
+   "parts": {
+    "Red Plastic": "$accent",
+    "Wood - Birch": "wood-whiteoak"
+   }
+  },
+  {
+   "cat": "Furniture",
+   "name": "Banquette - Double",
+   "what": "Back-to-back banquette",
+   "base": "wood-whiteoak",
+   "why": "Same terracotta upholstery and oak frame as the single banquettes.",
+   "parts": {
+    "Red Plastic": "$accent",
+    "Wood - Birch": "wood-whiteoak"
+   }
+  },
+  {
+   "cat": "Furniture",
+   "name": "Chair-Kinder",
+   "what": "Leather lounge chair",
+   "base": "leather-tan",
+   "why": "Tan leather on chrome is the one soft seat in the office floor.",
+   "parts": {
+    "Leather": "leather-tan",
+    "Metal - Chrome": "steel-chrome"
+   }
+  },
+  {
+   "cat": "Furniture",
+   "name": "King 78\" x 83\"",
+   "what": "Bed",
+   "base": "linen-white",
+   "why": "White linen over an oak frame - nothing competes with the window light.",
+   "parts": {
+    "Birch": "wood-whiteoak",
+    "Linen, White": "linen-white"
+   }
+  },
+  {
+   "cat": "Furniture",
+   "name": "Pergola",
+   "what": "Green roof pergola",
+   "base": "wood-teak",
+   "why": "Teak slats weather to grey-brown and read warm against the planting on the roof."
+  },
+  {
+   "cat": "Furniture",
+   "name": "TableWithUmbrella",
+   "what": "Roof terrace table with umbrella",
+   "base": "wood-teak",
+   "why": "Matches the pergolas so the whole terrace is one outdoor timber.",
+   "legs": "steel-black"
+  },
+  {
+   "cat": "Furniture",
+   "name": "72\" x 12\" x 72\"",
+   "what": "Open shelving unit",
+   "base": "wood-whiteoak",
+   "why": "Pale oak shelving keeps the apartments and offices light."
+  },
+  {
+   "cat": "Furniture",
+   "name": "96\" x 12\" x 84\"",
+   "what": "Tall shelving unit",
+   "base": "wood-whiteoak",
+   "why": "Same oak as the smaller shelving so the walls read consistently."
+  },
+  {
+   "cat": "Generic Models",
+   "name": "Picture Frame",
+   "what": "Framed picture",
+   "base": "wood-walnut",
+   "why": "Walnut frames give small dark punctuation on pale walls."
+  },
+  {
+   "cat": "Generic Models",
+   "name": "Muntin Pattern_2x2",
+   "what": "Window muntin grid",
+   "base": "paint-cream",
+   "why": "Cream muntins read as painted timber windows against the red brick."
+  },
+  {
+   "cat": "Generic Models",
+   "name": "Muntin Pattern_2x3",
+   "what": "Window muntin grid",
+   "base": "paint-cream",
+   "why": "Same cream as the other muntins - the window pattern must be one colour across the facade."
+  },
+  {
+   "cat": "Generic Models",
+   "name": "Muntin Pattern_3x1",
+   "what": "Window muntin grid",
+   "base": "paint-cream",
+   "why": "Keeps the shopfront and upper windows in the same painted frame colour."
+  },
+  {
+   "cat": "Generic Models",
+   "name": "with Sill",
+   "what": "Window with stone sill",
+   "base": "stone-sill",
+   "why": "Limestone sills are the light horizontal line that breaks up the brick."
+  },
+  {
+   "cat": "Generic Models",
+   "name": "10\" Trebuchet MS",
+   "what": "Shopfront sign lettering",
+   "base": "metal-brass",
+   "why": "Brass letters on brick say small city retail."
+  },
+  {
+   "cat": "Generic Models",
+   "name": "18\" Trebuchet MS",
+   "what": "Large sign lettering",
+   "base": "metal-brass",
+   "why": "Same brass as the smaller signage."
+  },
+  {
+   "cat": "Generic Models",
+   "name": "18\" Deep",
+   "what": "Open shelf",
+   "base": "wood-whiteoak",
+   "why": "Reads as part of the oak joinery it sits in."
+  },
+  {
+   "cat": "Generic Models",
+   "name": "AC_Bandstand Canopy",
+   "what": "Pocket park bandstand canopy",
+   "base": "canopy-cream",
+   "why": "Cream fabric canopy is a soft light shape over the park planting."
+  },
+  {
+   "cat": "Generic Models",
+   "name": "AC_Bandstand Canopy Rib Centerplane",
+   "what": "Bandstand canopy ribs",
+   "base": "wood-teak",
+   "why": "Timber ribs under a cream skin - the structure should read warm, not metallic."
+  },
+  {
+   "cat": "Generic Models",
+   "name": "Bandstand Canopy",
+   "what": "Bandstand canopy",
+   "base": "canopy-cream",
+   "why": "Matches the other bandstand canopy."
+  },
+  {
+   "cat": "Plumbing Fixtures",
+   "name": "Toilet-Domestic-3D",
+   "what": "WC",
+   "base": "porcelain-white",
+   "why": "White porcelain with an ivory seat - sanitary ware stays neutral."
+  },
+  {
+   "cat": "Plumbing Fixtures",
+   "name": "19\" Seat Height",
+   "what": "Accessible WC",
+   "base": "porcelain-white",
+   "why": "Same white porcelain, polished steel fittings.",
+   "parts": {
+    "Laminate, Ivory, Matte": "lam-ivory",
+    "Porcelain, Ivory": "porcelain-white",
+    "Steel, Polished": "metal-brush"
+   }
+  },
+  {
+   "cat": "Plumbing Fixtures",
+   "name": "19\" x 19\"",
+   "what": "Wash basin",
+   "base": "porcelain-white",
+   "why": "White basin, brushed steel waste and tap.",
+   "parts": {
+    "Porcelain, Linen": "porcelain-white",
+    "Steel, Polished": "metal-brush"
+   }
+  },
+  {
+   "cat": "Plumbing Fixtures",
+   "name": "22\" x 27\"",
+   "what": "Accessible lavatory",
+   "base": "porcelain-white",
+   "why": "White porcelain over brushed steel supports.",
+   "parts": {
+    "Metal - Steel, Polished": "metal-brush",
+    "Porcelain - Ivory": "porcelain-white"
+   }
+  },
+  {
+   "cat": "Plumbing Fixtures",
+   "name": "18\" x 18\"",
+   "what": "Small basin",
+   "base": "porcelain-white",
+   "why": "One-material fixture takes the standard white porcelain."
+  },
+  {
+   "cat": "Plumbing Fixtures",
+   "name": "36\"x36\" - Private",
+   "what": "Shower enclosure",
+   "base": "tile-wet",
+   "why": "Pale tile so the shower reads as the same wet-room finish as its floor."
+  },
+  {
+   "cat": "Plumbing Fixtures",
+   "name": "48\"x36\" - Private",
+   "what": "Shower enclosure",
+   "base": "tile-wet",
+   "why": "Matches the smaller showers."
+  },
+  {
+   "cat": "Plumbing Fixtures",
+   "name": "101\" Width",
+   "what": "Cafe kitchen sink run",
+   "base": "metal-brush",
+   "why": "A commercial kitchen sink is stainless, full stop."
+  },
+  {
+   "cat": "Plumbing Fixtures",
+   "name": "91\" Width",
+   "what": "Cafe kitchen sink run",
+   "base": "metal-brush",
+   "why": "Same stainless as the other kitchen sink."
+  },
+  {
+   "cat": "Plumbing Fixtures",
+   "name": "30\"x22\"",
+   "what": "Kitchen sink",
+   "base": "metal-brush",
+   "why": "Stainless bowl in the cafe kitchen."
+  },
+  {
+   "cat": "Plumbing Fixtures",
+   "name": "Hand Sink",
+   "what": "Kitchen hand sink",
+   "base": "metal-brush",
+   "why": "Stainless bowl with the usual blue and red handles.",
+   "parts": {
+    "Plastic-Blue": "plastic-blue",
+    "Plastic-Red": "plastic-red",
+    "Stainless Steel, Brushed": "metal-brush",
+    "Steel, Chrome Plated": "steel-chrome"
+   }
+  },
+  {
+   "cat": "Plumbing Fixtures",
+   "name": "Faucet_Swing",
+   "what": "Kitchen swing tap",
+   "base": "steel-chrome",
+   "why": "Chrome body, coloured handles - reads instantly as a commercial tap.",
+   "parts": {
+    "Plastic-Blue": "plastic-blue",
+    "Plastic-Red": "plastic-red",
+    "Steel, Chrome Plated": "steel-chrome"
+   }
+  },
+  {
+   "cat": "Plumbing Fixtures",
+   "name": "Faucet_Combo",
+   "what": "Combination tap",
+   "base": "steel-chrome",
+   "why": "Chrome keeps the small tap visible against a stainless bowl."
+  },
+  {
+   "cat": "Plumbing Fixtures",
+   "name": "Mop Sink Faucet",
+   "what": "Mop sink tap",
+   "base": "metal-brush",
+   "why": "Utility fitting, brushed rather than bright."
+  },
+  {
+   "cat": "Plumbing Fixtures",
+   "name": "Floor Drain-2D",
+   "what": "Roof and terrace floor drain",
+   "base": "metal-brush",
+   "why": "A steel grate disc that disappears into paving and deck."
+  },
+  {
+   "cat": "Plumbing Fixtures",
+   "name": "Full Grate",
+   "what": "Drain grate",
+   "base": "steel-black",
+   "why": "Dark grate reads as a shadowed opening in the paving."
+  },
+  {
+   "cat": "Plumbing Fixtures",
+   "name": "Partial Grate",
+   "what": "Drain grate",
+   "base": "steel-black",
+   "why": "Matches the full grate."
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "48\" x 84\"",
+   "what": "Elevator entrance",
+   "base": "steel-black",
+   "why": "Black clad doors with brushed surrounds and brass buttons - the lobby's one piece of jewellery.",
+   "parts": {
+    "Aluminum Clad (Black)": "steel-black",
+    "Elevator Annunciator Escutcheon": "metal-brush",
+    "Elevator Annunicator Buttons": "metal-brass",
+    "Elevator Call Buttons": "metal-brass",
+    "Elevator Call Escutcheon": "metal-brush"
+   }
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "Kitchenette - Medium",
+   "what": "Kitchenette unit",
+   "base": "wood-whiteoak",
+   "why": "Same oak and steel pulls as the casework it sits with.",
+   "parts": {
+    "Cabinets": "wood-whiteoak",
+    "Cabinets - Handles": "metal-brush"
+   }
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "18\" x 48\"",
+   "what": "Laundry / utility shelving",
+   "base": "lam-ivory",
+   "why": "Ivory shelves on dark gray frames keep a service object quiet.",
+   "parts": {
+    "Laminate, Ivory, Matte": "lam-ivory",
+    "Metal - Paint Finish - Dark Gray, Matte": "metal-dark"
+   }
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "18\" x 72\"",
+   "what": "Laundry / utility shelving",
+   "base": "lam-ivory",
+   "why": "Matches the shorter shelving unit.",
+   "parts": {
+    "Laminate, Ivory, Matte": "lam-ivory",
+    "Metal - Paint Finish - Dark Gray, Matte": "metal-dark"
+   }
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "24\"",
+   "what": "Range / oven",
+   "base": "metal-brush",
+   "why": "Stainless body, black glass and dark controls - standard appliance read.",
+   "parts": {
+    "Appliance - Controls": "plastic-charcoal",
+    "Appliance - Door Trim": "metal-brush",
+    "Appliance - Panel": "metal-brush",
+    "Appliance - Polycarbonate": "plastic-gray",
+    "Appliance - Stainless Steel": "metal-brush",
+    "Appliance - Steel - Black": "appliance-black"
+   }
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "24\" x 24\" x 34\"",
+   "what": "Under-counter appliance",
+   "base": "metal-brush",
+   "why": "Stainless front with black gasket, same family as the range.",
+   "parts": {
+    "Appliance - Gasket": "plastic-charcoal",
+    "Appliance - Stainless Steel": "metal-brush",
+    "Appliance - Steel - Black": "appliance-black"
+   }
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "24\" x 25\" LH",
+   "what": "Tall appliance",
+   "base": "porcelain-white",
+   "why": "Glossy ivory body with chrome trim keeps it from reading as a dark slab in a small kitchen.",
+   "parts": {
+    "Steel, Chrome Plated": "steel-chrome",
+    "Steel, Paint Finish, Ivory, Glossy": "porcelain-white"
+   }
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "22\" x 20\"",
+   "what": "Counter sink insert",
+   "base": "metal-brush",
+   "why": "Brushed bowl, chrome tap - matches the kitchen metalwork.",
+   "parts": {
+    "Steel, Chrome Plated": "steel-chrome",
+    "Steel, Polished": "metal-brush"
+   }
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "28\" x 48\"",
+   "what": "Washroom mirror",
+   "base": "mirror",
+   "why": "Mirrors must stay mirror-smooth or the washrooms go flat."
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "36\" x 48\"",
+   "what": "Washroom mirror",
+   "base": "mirror",
+   "why": "Same mirror finish as the other washroom glass."
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "54\" x 48\"",
+   "what": "Large washroom mirror",
+   "base": "mirror",
+   "why": "Matches the smaller mirrors."
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "Grab Bar",
+   "what": "Accessible grab bar",
+   "base": "metal-brush",
+   "why": "Brushed stainless is the normal grab bar and shows against pale tile."
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "Dispenser-Towel-Tall",
+   "what": "Towel dispenser",
+   "base": "metal-brush",
+   "why": "Aluminium and stainless both read as one brushed unit.",
+   "parts": {
+    "Metal - Aluminum": "metal-brush",
+    "Metal - Stainless": "metal-brush"
+   }
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "Dispenser-Sanitary Napkin",
+   "what": "Washroom dispenser",
+   "base": "metal-brush",
+   "why": "Same brushed metal as the other washroom fittings."
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "Soap Dispenser",
+   "what": "Soap dispenser",
+   "base": "metal-brush",
+   "why": "Small brushed fitting, consistent with the taps."
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "Motion_Towel_Dispenser",
+   "what": "Towel dispenser",
+   "base": "metal-brush",
+   "why": "Matches the rest of the washroom metal."
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "Trash Can",
+   "what": "Cafe bin",
+   "base": "steel-black",
+   "why": "Dark bins recede in a busy cafe instead of drawing the eye."
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "TrashContainer",
+   "what": "Large bin",
+   "base": "steel-black",
+   "why": "Same dark steel as the smaller bins."
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "Trash Chute",
+   "what": "Refuse chute",
+   "base": "steel-black",
+   "why": "Black painted steel, as built.",
+   "parts": {
+    "Steel, Paint Finish, Black": "steel-black"
+   }
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "Trash Chute Roof Cap",
+   "what": "Chute cap on the roof",
+   "base": "metal-zinc",
+   "why": "Roof metalwork is all zinc gray so the roofscape stays one family."
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "Downspout",
+   "what": "Rainwater downspout",
+   "base": "metal-zinc",
+   "why": "Zinc downspouts read correctly against brick and are visible from the street."
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "Standard",
+   "what": "Roof equipment screen",
+   "base": "metal-zinc",
+   "why": "Matches the other roof metal so the green roofs stay the focus."
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "12\"W x 9\"H",
+   "what": "Small roof fitting",
+   "base": "metal-zinc",
+   "why": "Same zinc as the roof equipment around it."
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "35\" x 20\"",
+   "what": "Wall-mounted service unit",
+   "base": "metal-brush",
+   "why": "Brushed metal for a small utility object in the lobby block."
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "Balcony Wall Brace",
+   "what": "Balcony brace",
+   "base": "steel-black",
+   "why": "Black steel braces read as structure against the brick."
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "16\" x 18\" x 19\" - Cash Drawer",
+   "what": "Cafe till drawer",
+   "base": "plastic-charcoal",
+   "why": "Charcoal and gray plastic - a till should look like equipment, not joinery.",
+   "parts": {
+    "Plastic - Generic - Charcoal": "plastic-charcoal",
+    "Plastic - Generic - Gray": "plastic-gray"
+   }
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "ADA Clear Space",
+   "what": "Clearance marker (not a real object)",
+   "base": "floor-terrazzo",
+   "why": "Painted in the floor colour so the annotation disappears in VR."
+  },
+  {
+   "cat": "Specialty Equipment",
+   "name": "Wheel Chair Circle",
+   "what": "Turning circle marker (not a real object)",
+   "base": "floor-terrazzo",
+   "why": "Takes the floor finish so it never shows as a disc on the floor."
+  },
+  {
+   "cat": "Casework",
+   "match": "",
+   "what": "Any other casework",
+   "base": "wood-whiteoak",
+   "why": "Unlisted joinery falls back to the pale oak used everywhere else."
+  },
+  {
+   "cat": "Furniture",
+   "match": "",
+   "what": "Any other furniture",
+   "base": "wood-whiteoak",
+   "why": "Keeps stray furniture inside the wood palette."
+  },
+  {
+   "cat": "Generic Models",
+   "match": "",
+   "what": "Any other generic model",
+   "base": "paint-cream",
+   "why": "Cream paint is the safest default for trim-like generic geometry."
+  },
+  {
+   "cat": "Plumbing Fixtures",
+   "match": "",
+   "what": "Any other plumbing fixture",
+   "base": "porcelain-white",
+   "why": "Sanitary ware defaults to white porcelain."
+  },
+  {
+   "cat": "Specialty Equipment",
+   "match": "",
+   "what": "Any other equipment",
+   "base": "metal-brush",
+   "why": "Equipment defaults to brushed metal rather than a guessed colour."
+  }
+ ],
+ "start": {
+  "pos": [
+   -25.0,
+   -0.2,
+   17.0
+  ],
+  "floor": -1.8,
+  "look": [
+   -25.0,
+   4.0
+  ],
+  "mode": "fly"
+ },
+ "paintNoLevel": true,
+ "stairsEnter": true,
+ "slabCeilings": {
+  "finish": "ceil-concrete"
+ },
+ "darkFill": 0.55,
+ "ground": {
+  "cats": [],
+  "finishes": [
+   {
+    "match": "",
+    "finish": "paver-concrete"
+   }
+  ],
+  "site": [
+   {
+    "ids": [
+     1080823,
+     1220065,
+     1220197,
+     1220221,
+     1401088,
+     1402868,
+     1402935,
+     1403104,
+     1403811,
+     1404309,
+     1406713,
+     2058955
+    ],
+    "finish": "wood-deck"
+   },
+   {
+    "ids": [
+     1164441,
+     1919668,
+     1919748,
+     1919792,
+     1919834,
+     1919876,
+     2023738,
+     2059992,
+     2060014,
+     2060520,
+     2060565,
+     2060578,
+     2060604,
+     2060617,
+     2060630,
+     2107968,
+     2238597,
+     2308573
+    ],
+    "finish": "paver-concrete"
+   },
+   {
+    "ids": [
+     1227304,
+     1235943,
+     1397309,
+     1401972,
+     1406326
+    ],
+    "finish": "ground-grass"
+   },
+   {
+    "ids": [
+     1394726,
+     1401306,
+     1401388,
+     1402643,
+     1404388,
+     1404959
+    ],
+    "finish": "ground-soil"
+   }
+  ],
+  "plane": {
+   "y": -1.16,
+   "box": [
+    -48.98,
+    -29.69,
+    36.95,
+    32.68
+   ],
+   "slope": [
+    0.0401,
+    0.0187
+   ],
+   "at": [
+    -6.02,
+    1.5
+   ],
+   "holes": [
+    [
+     -6.38,
+     8.81,
+     1.3,
+     10.54
+    ],
+    [
+     -28.25,
+     2.61,
+     -15.33,
+     8.72
+    ],
+    [
+     -33.98,
+     2.61,
+     -30.46,
+     8.72
+    ],
+    [
+     -28.44,
+     4.6,
+     -27.76,
+     6.73
+    ],
+    [
+     -28.39,
+     4.6,
+     -27.81,
+     6.73
+    ],
+    [
+     -27.77,
+     4.6,
+     -27.2,
+     6.73
+    ],
+    [
+     -27.82,
+     4.6,
+     -27.15,
+     6.73
+    ],
+    [
+     -15.2,
+     -14.69,
+     -13.3,
+     -13.47
+    ],
+    [
+     -33.74,
+     -5.83,
+     -15.16,
+     8.72
+    ]
+   ],
+   "finish": "paver-concrete",
+   "rects": [
+    {
+     "rect": [
+      -6.38,
+      8.81,
+      1.3,
+      10.54
+     ]
+    },
+    {
+     "rect": [
+      -28.25,
+      2.61,
+      -15.33,
+      8.72
+     ]
+    },
+    {
+     "rect": [
+      -33.98,
+      2.61,
+      -30.46,
+      8.72
+     ]
+    },
+    {
+     "rect": [
+      -28.44,
+      4.6,
+      -27.76,
+      6.73
+     ]
+    },
+    {
+     "rect": [
+      -28.39,
+      4.6,
+      -27.81,
+      6.73
+     ]
+    },
+    {
+     "rect": [
+      -27.77,
+      4.6,
+      -27.2,
+      6.73
+     ]
+    },
+    {
+     "rect": [
+      -27.82,
+      4.6,
+      -27.15,
+      6.73
+     ]
+    },
+    {
+     "rect": [
+      -15.2,
+      -14.69,
+      -13.3,
+      -13.47
+     ]
+    },
+    {
+     "rect": [
+      -33.74,
+      -5.83,
+      -15.16,
+      8.72
+     ]
+    },
+    {
+     "finish": "asphalt-road",
+     "rect": [
+      -49.0,
+      14.5,
+      37.0,
+      25.0
+     ],
+     "why": "the north street: a 10.5 m road, a 4-5 m sidewalk (with the lamps) between it and the facade"
+    },
+    {
+     "finish": "asphalt-road",
+     "rect": [
+      -49.0,
+      -29.7,
+      37.0,
+      -18.5
+     ],
+     "why": "the south street"
+    },
+    {
+     "finish": "asphalt-road",
+     "rect": [
+      -49.0,
+      -18.5,
+      -38.5,
+      14.5
+     ],
+     "why": "the west cross street"
+    },
+    {
+     "finish": "asphalt-road",
+     "rect": [
+      26.0,
+      -18.5,
+      37.0,
+      14.5
+     ],
+     "why": "the east cross street"
+    }
+   ]
+  }
+ },
+ "outdoorSite": {
+  "box": [
+   -33.98,
+   -14.69,
+   21.3,
+   10.54
+  ]
+ },
+ "floors": [],
+ "floorDefault": {
+  "finish": "floor-terrazzo",
+  "minArea": 1.5,
+  "levels": [
+   -1.8,
+   -1.05,
+   -0.75,
+   -0.44,
+   0.0
+  ],
+  "why": "one floor laid from the walls on every dressed level"
+ },
+ "levelPlans": [
+  {
+   "level": "L1 - Block 35",
+   "levelY": -1.8,
+   "name": "the cafe, its kitchen and the covered outdoor dining",
+   "objects": [
+    {
+     "item": "potted_plant_01",
+     "how": "byWall",
+     "off": 0.45,
+     "rooms": [
+      "101",
+      "101"
+     ],
+     "why": "tall plants in the cafe"
+    },
+    {
+     "item": "painting",
+     "how": "painting",
+     "height": 1.6,
+     "maxW": 1.2,
+     "maxH": 0.9,
+     "border": 0.04,
+     "frameColor": "#2b2c2e",
+     "rooms": [
+      "101",
+      "101"
+     ],
+     "why": "pictures on the cafe walls"
+    },
+    {
+     "item": "wall_clock",
+     "how": "onWall",
+     "height": 2.0,
+     "rooms": [
+      "101"
+     ],
+     "why": "a cafe clock"
+    }
+   ],
+   "more": [
+    {
+     "item": "tea_set_01",
+     "node": "tea_set_01_cup_small_01",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "36\" Diameter",
+       "60\" Diameter"
+      ]
+     },
+     "skipCentre": true,
+     "why": "a cup on the tables"
+    },
+    {
+     "item": "croissant",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "36\" Diameter"
+      ]
+     },
+     "skipCentre": true,
+     "max": 6,
+     "why": "a pastry here and there"
+    },
+    {
+     "item": "jug_01",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "60\" Diameter"
+      ]
+     },
+     "skipCentre": true,
+     "max": 3,
+     "why": "water on the big tables"
+    }
+   ],
+   "people": [
+    {
+     "who": "Female_Adult_02__sit_table",
+     "how": "sitAt",
+     "of": {
+      "name": "Chair-Breuer"
+     },
+     "set": 0,
+     "why": "coffee at a cafe table"
+    },
+    {
+     "who": "Male_Adult_03__sit_table",
+     "how": "sitAt",
+     "of": {
+      "name": "Chair-Breuer"
+     },
+     "set": 5,
+     "why": "with her at the table (set 1 stood 0.25 m too close - run 1)"
+    },
+    {
+     "who": "Male_Adult_13__sit_table",
+     "how": "sitAt",
+     "of": {
+      "name": "Chair-Breuer"
+     },
+     "set": 9,
+     "why": "lunch under the covered dining"
+    },
+    {
+     "who": "Female_Adult_06__sit_table",
+     "how": "sitAt",
+     "of": {
+      "name": "Chair-Breuer"
+     },
+     "set": 10,
+     "why": "with him, outside"
+    },
+    {
+     "who": "Chef_Female_01__talk",
+     "how": "standAt",
+     "role": "anyone",
+     "room": "102",
+     "why": "the cook in the cafe kitchen"
+    },
+    {
+     "who": "Female_Adult_07__talk",
+     "how": "standAt",
+     "role": "anyone",
+     "room": "103",
+     "why": "someone under the covered dining (the plaza place refused a standing person - run 1)"
+    },
+    {
+     "who": "Female_Adult_01__sit_table",
+     "how": "sitAt",
+     "of": {
+      "name": "Chair-Breuer"
+     },
+     "set": 3,
+     "why": "another cafe table"
+    },
+    {
+     "who": "Female_Adult_05__sit_table",
+     "how": "sitAt",
+     "of": {
+      "name": "Chair-Breuer"
+     },
+     "set": 13,
+     "why": "under the covered dining"
+    },
+    {
+     "who": "Male_Adult_08__sit_table",
+     "how": "sitAt",
+     "of": {
+      "name": "Chair-Breuer"
+     },
+     "set": 17,
+     "why": "under the covered dining"
+    }
+   ]
+  },
+  {
+   "level": "L1 - Block 37",
+   "levelY": -1.05,
+   "name": "shop 105, the residential lobby, the big shop",
+   "objects": [
+    {
+     "item": "potted_plant_02",
+     "how": "byWall",
+     "off": 0.4,
+     "rooms": [
+      "106",
+      "106"
+     ],
+     "why": "plants in the lobby"
+    },
+    {
+     "item": "potted_plant_01",
+     "how": "byWall",
+     "off": 0.45,
+     "rooms": [
+      "106",
+      "105",
+      "L1 - Block 37-r10"
+     ],
+     "why": "a tall plant in the lobby and the shops"
+    },
+    {
+     "item": "painting",
+     "how": "painting",
+     "height": 1.6,
+     "maxW": 1.4,
+     "maxH": 1.0,
+     "border": 0.04,
+     "frameColor": "#2b2c2e",
+     "rooms": [
+      "106",
+      "106"
+     ],
+     "why": "art in the lobby"
+    },
+    {
+     "item": "Shelf_01",
+     "how": "byWall",
+     "off": 0.15,
+     "rooms": [
+      "105",
+      "105",
+      "105",
+      "L1 - Block 37-r10",
+      "L1 - Block 37-r10",
+      "L1 - Block 37-r10"
+     ],
+     "why": "shop shelves along the walls (the shops have no fixtures in the model)"
+    },
+    {
+     "item": "modern_wooden_cabinet",
+     "how": "byWall",
+     "off": 0.3,
+     "rooms": [
+      "105",
+      "L1 - Block 37-r10"
+     ],
+     "why": "a low counter in each shop"
+    },
+    {
+     "item": "drawer_cabinet",
+     "how": "byWall",
+     "off": 0.3,
+     "rooms": [
+      "L1 - Block 37-r10"
+     ],
+     "why": "a display cabinet in the big shop"
+    }
+   ],
+   "more": [
+    {
+     "how": "walk",
+     "item": "person",
+     "who": "Female_Adult_14__walk__anim",
+     "route": [
+      [
+       -13.5,
+       -2.5
+      ],
+      [
+       -7.5,
+       -2.5
+      ]
+     ],
+     "speed": 0.887,
+     "why": "a shopper crossing shop 105 (the lobby floor is 0.30 m above its level - its own floor height, run 2)"
+    }
+   ],
+   "people": [
+    {
+     "who": "Female_Adult_02__talk",
+     "how": "standAt",
+     "role": "anyone",
+     "room": "105",
+     "why": "a shopper in shop 105"
+    },
+    {
+     "who": "Male_Adult_03__talk",
+     "how": "standAt",
+     "role": "anyone",
+     "room": "105",
+     "why": "the shop assistant"
+    },
+    {
+     "who": "Female_Adult_14__talk",
+     "how": "standAt",
+     "role": "anyone",
+     "room": "L1 - Block 37-r10",
+     "why": "a shopper in the big shop"
+    },
+    {
+     "who": "Male_Adult_13__talk",
+     "how": "standAt",
+     "role": "anyone",
+     "room": "L1 - Block 37-r10",
+     "why": "a shopper in the big shop"
+    }
+   ]
+  },
+  {
+   "level": "L1 - Block 43",
+   "levelY": 0.0,
+   "name": "shop 109 and the corner shop",
+   "objects": [
+    {
+     "item": "potted_plant_01",
+     "how": "byWall",
+     "off": 0.45,
+     "rooms": [
+      "109",
+      "L1 - Block 43-r1"
+     ],
+     "why": "a tall plant in each shop"
+    },
+    {
+     "item": "painting",
+     "how": "painting",
+     "height": 1.7,
+     "maxW": 1.4,
+     "maxH": 1.0,
+     "border": 0.04,
+     "frameColor": "#2b2c2e",
+     "rooms": [
+      "109"
+     ],
+     "why": "a picture in the shop"
+    },
+    {
+     "item": "Shelf_01",
+     "how": "byWall",
+     "off": 0.15,
+     "rooms": [
+      "109",
+      "109",
+      "109"
+     ],
+     "why": "shop shelves along the walls"
+    },
+    {
+     "item": "modern_wooden_cabinet",
+     "how": "byWall",
+     "off": 0.3,
+     "rooms": [
+      "109"
+     ],
+     "why": "the counter"
+    }
+   ],
+   "more": [],
+   "people": [
+    {
+     "who": "Female_Adult_08__talk",
+     "how": "standAt",
+     "role": "anyone",
+     "room": "109",
+     "why": "a shopper in shop 109"
+    },
+    {
+     "who": "Male_Adult_05__talk",
+     "how": "standAt",
+     "role": "anyone",
+     "room": "109",
+     "why": "the shop assistant"
+    }
+   ]
+  },
+  {
+   "level": "M1",
+   "levelY": 0.86,
+   "name": "M1",
+   "objects": [],
+   "more": [],
+   "people": [
+    {
+     "who": "Female_Adult_09__sit_chair",
+     "how": "sitAt",
+     "of": {
+      "name": "Chair-Breuer"
+     },
+     "set": 2,
+     "why": "on the mezzanine"
+    },
+    {
+     "who": "Male_Adult_02__sit_table__anim",
+     "how": "sitAt",
+     "of": {
+      "name": "Chair-Breuer"
+     },
+     "set": 3,
+     "why": "with her on the mezzanine"
+    }
+   ]
+  }
+ ],
+ "roles": {
+  "anyone": [
+   ""
+  ]
+ },
+ "peopleMove": true,
+ "shine": {
+  "maxRough": 0.5,
+  "env": 1.0,
+  "metalEnv": 1.2,
+  "delay": 7500,
+  "glassRoom": 0.35,
+  "probe": [
+   7.67,
+   0.55,
+   -5.64
+  ]
+ },
+ "outdoor": [
+  {
+   "item": "island_tree_01",
+   "on": [
+    "ground-grass",
+    "paver-concrete",
+    "ground-soil",
+    "wood-deck"
+   ],
+   "scaleMin": 1.0,
+   "scaleMax": 1.25,
+   "foot": 0.06,
+   "sink": 0.01,
+   "keep": 0.3,
+   "apart": -9,
+   "seed": 1,
+   "why": "a real tree at each of the model's 17 honey-locusts (pocket park + roofs)",
+   "at": [
+    [
+     -31.78,
+     8.06
+    ],
+    [
+     -31.78,
+     3.21
+    ],
+    [
+     -26.92,
+     3.21
+    ],
+    [
+     -26.92,
+     8.05
+    ],
+    [
+     -24.47,
+     5.62
+    ],
+    [
+     -22.05,
+     3.21
+    ],
+    [
+     -22.05,
+     8.06
+    ],
+    [
+     -19.6,
+     5.62
+    ],
+    [
+     -17.17,
+     3.21
+    ],
+    [
+     -17.17,
+     8.05
+    ],
+    [
+     -6.82,
+     -1.42
+    ],
+    [
+     1.87,
+     -1.42
+    ],
+    [
+     -7.45,
+     3.95
+    ],
+    [
+     2.91,
+     7.86
+    ],
+    [
+     20.06,
+     1.56
+    ],
+    [
+     19.55,
+     -0.18
+    ],
+    [
+     -33.06,
+     -2.44
+    ]
+   ]
+  },
+  {
+   "item": "shrub_02",
+   "nodes": [
+    "shrub_02_a",
+    "shrub_02_b",
+    "shrub_02_c",
+    "shrub_02_d"
+   ],
+   "on": [
+    "ground-grass",
+    "paver-concrete",
+    "ground-soil",
+    "wood-deck"
+   ],
+   "scaleMin": 0.5,
+   "scaleMax": 0.7,
+   "foot": 0.05,
+   "keep": 0.2,
+   "apart": -9,
+   "seed": 2,
+   "why": "a real shrub at each of the model's 100 RPC shrubs (roof beds)",
+   "at": [
+    [
+     -26.06,
+     -7.07
+    ],
+    [
+     -26.36,
+     -8.58
+    ],
+    [
+     -26.83,
+     -9.8
+    ],
+    [
+     -27.13,
+     -6.57
+    ],
+    [
+     3.12,
+     -4.15
+    ],
+    [
+     -11.2,
+     -10.77
+    ],
+    [
+     -6.79,
+     -5.46
+    ],
+    [
+     -4.34,
+     -5.38
+    ],
+    [
+     -3.14,
+     -5.42
+    ],
+    [
+     3.11,
+     -5.38
+    ],
+    [
+     -11.46,
+     -7.04
+    ],
+    [
+     3.1,
+     -6.65
+    ],
+    [
+     -11.46,
+     -8.23
+    ],
+    [
+     3.12,
+     -7.9
+    ],
+    [
+     -11.46,
+     -9.48
+    ],
+    [
+     -1.58,
+     -9.3
+    ],
+    [
+     -11.31,
+     -5.76
+    ],
+    [
+     -1.67,
+     -10.52
+    ],
+    [
+     -11.41,
+     -11.93
+    ],
+    [
+     -1.66,
+     -11.68
+    ],
+    [
+     -2.08,
+     -5.36
+    ],
+    [
+     -6.12,
+     -10.81
+    ],
+    [
+     -6.09,
+     -12.01
+    ],
+    [
+     1.52,
+     -3.83
+    ],
+    [
+     11.72,
+     -0.09
+    ],
+    [
+     10.5,
+     -0.07
+    ],
+    [
+     18.4,
+     -2.04
+    ],
+    [
+     16.83,
+     -1.76
+    ],
+    [
+     17.6,
+     0.27
+    ],
+    [
+     17.47,
+     -0.84
+    ],
+    [
+     9.51,
+     -1.04
+    ],
+    [
+     9.58,
+     -2.15
+    ],
+    [
+     1.97,
+     -0.53
+    ],
+    [
+     2.94,
+     -1.84
+    ],
+    [
+     1.32,
+     -2.18
+    ],
+    [
+     -7.09,
+     -0.16
+    ],
+    [
+     -9.09,
+     -2.19
+    ],
+    [
+     -7.7,
+     -1.25
+    ],
+    [
+     -32.51,
+     -2.77
+    ],
+    [
+     -7.8,
+     -3.47
+    ],
+    [
+     -6.54,
+     -2.46
+    ],
+    [
+     -32.88,
+     -3.77
+    ],
+    [
+     -10.17,
+     -3.68
+    ],
+    [
+     -8.91,
+     -3.6
+    ],
+    [
+     -6.53,
+     -3.63
+    ],
+    [
+     -32.61,
+     -4.88
+    ],
+    [
+     11.58,
+     -1.23
+    ],
+    [
+     16.09,
+     8.05
+    ],
+    [
+     17.28,
+     8.01
+    ],
+    [
+     2.16,
+     8.64
+    ],
+    [
+     19.49,
+     7.79
+    ],
+    [
+     14.34,
+     6.91
+    ],
+    [
+     3.81,
+     8.63
+    ],
+    [
+     15.76,
+     6.79
+    ],
+    [
+     2.9,
+     6.89
+    ],
+    [
+     18.03,
+     6.87
+    ],
+    [
+     12.15,
+     5.65
+    ],
+    [
+     16.79,
+     5.87
+    ],
+    [
+     12.12,
+     4.37
+    ],
+    [
+     16.04,
+     4.35
+    ],
+    [
+     11.58,
+     3.14
+    ],
+    [
+     1.85,
+     5.77
+    ],
+    [
+     12.1,
+     2.16
+    ],
+    [
+     -7.09,
+     2.72
+    ],
+    [
+     -8.09,
+     3.45
+    ],
+    [
+     -6.98,
+     5.13
+    ],
+    [
+     -7.27,
+     1.65
+    ],
+    [
+     -4.99,
+     1.41
+    ],
+    [
+     -5.21,
+     0.69
+    ],
+    [
+     -5.02,
+     2.22
+    ],
+    [
+     -13.22,
+     -1.08
+    ],
+    [
+     -16.24,
+     0.49
+    ],
+    [
+     -31.3,
+     -0.21
+    ],
+    [
+     -22.88,
+     0.52
+    ],
+    [
+     -18.48,
+     -0.44
+    ],
+    [
+     -11.97,
+     -0.43
+    ],
+    [
+     -29.39,
+     0.62
+    ],
+    [
+     -30.26,
+     0.22
+    ],
+    [
+     -11.03,
+     -0.12
+    ],
+    [
+     -19.72,
+     -1.03
+    ],
+    [
+     -17.37,
+     0.07
+    ],
+    [
+     -25.14,
+     -0.44
+    ],
+    [
+     -26.3,
+     -0.97
+    ],
+    [
+     -23.86,
+     0.15
+    ],
+    [
+     -32.3,
+     -0.69
+    ],
+    [
+     -9.74,
+     0.53
+    ],
+    [
+     -33.06,
+     -1.61
+    ],
+    [
+     -31.16,
+     -5.13
+    ],
+    [
+     19.3,
+     -4.35
+    ],
+    [
+     19.19,
+     -6.03
+    ],
+    [
+     19.06,
+     -8.3
+    ],
+    [
+     -5.58,
+     -5.36
+    ],
+    [
+     -7.71,
+     -5.36
+    ],
+    [
+     -8.14,
+     -8.96
+    ],
+    [
+     -3.51,
+     -8.92
+    ],
+    [
+     -4.71,
+     -8.87
+    ],
+    [
+     -6.95,
+     -8.87
+    ],
+    [
+     -14.1,
+     7.62
+    ],
+    [
+     -14.07,
+     6.19
+    ],
+    [
+     -12.86,
+     7.5
+    ]
+   ]
+  },
+  {
+   "item": "grass_medium_01",
+   "nodes": [
+    "grass_medium_01_tall_a_LOD0",
+    "grass_medium_01_large_b_LOD0",
+    "grass_medium_01_mid_b_LOD0",
+    "grass_medium_01_tall_b_LOD0"
+   ],
+   "count": 80,
+   "on": [
+    "ground-grass"
+   ],
+   "scaleMin": 1.2,
+   "scaleMax": 2.0,
+   "apart": 0.5,
+   "keep": 0.5,
+   "seed": 7,
+   "why": "tufts of taller grass: a lawn is not a carpet"
+  },
+  {
+   "item": "flower_gazania",
+   "nodes": [
+    "flower_gazania_b_LOD0",
+    "flower_gazania_c_LOD0",
+    "flower_gazania_d_LOD0",
+    "flower_gazania_g_LOD0",
+    "flower_gazania_h_LOD0"
+   ],
+   "count": 40,
+   "on": [
+    "ground-soil"
+   ],
+   "scaleMin": 1.0,
+   "scaleMax": 1.4,
+   "apart": 0.45,
+   "keep": 0.3,
+   "seed": 8,
+   "why": "flowers in the roof planting beds"
+  },
+  {
+   "item": "flower_ursinia",
+   "nodes": [
+    "flower_ursinia_a_LOD0",
+    "flower_ursinia_b_LOD0",
+    "flower_ursinia_c_LOD0"
+   ],
+   "count": 30,
+   "on": [
+    "ground-soil",
+    "ground-grass"
+   ],
+   "scaleMin": 1.0,
+   "scaleMax": 1.5,
+   "apart": 0.45,
+   "keep": 0.3,
+   "seed": 9,
+   "why": "low flowers at the edges of the beds and the park lawn"
+  },
+  {
+   "item": "modular_street_seating",
+   "count": 3,
+   "on": [
+    "paver-concrete"
+   ],
+   "box": [
+    -34.0,
+    2.6,
+    -15.3,
+    10.5
+   ],
+   "scaleMin": 1,
+   "scaleMax": 1,
+   "foot": 0.3,
+   "keep": 0.4,
+   "apart": 4.0,
+   "seed": 5,
+   "why": "benches on the pocket park plaza (box = the whole pocket park, keep 0.4 - run 1 refused all in the dining corner)"
+  },
+  {
+   "item": "planter_box_03",
+   "count": 4,
+   "on": [
+    "paver-concrete"
+   ],
+   "box": [
+    -34.0,
+    2.6,
+    -15.3,
+    10.5
+   ],
+   "scaleMin": 1,
+   "scaleMax": 1,
+   "foot": 0.3,
+   "keep": 0.4,
+   "apart": 3.0,
+   "seed": 6,
+   "why": "planters on the plaza (box = the whole pocket park, keep 0.4 - run 1 refused all in the dining corner)"
+  },
+  {
+   "item": "street_lamp_01",
+   "at": [
+    [
+     -30.0,
+     12.5
+    ],
+    [
+     -21.0,
+     12.5
+    ],
+    [
+     -12.0,
+     12.5
+    ],
+    [
+     -3.0,
+     12.5
+    ],
+    [
+     6.0,
+     12.5
+    ],
+    [
+     15.0,
+     12.5
+    ],
+    [
+     -28.0,
+     -16.5
+    ],
+    [
+     -18.0,
+     -16.5
+    ],
+    [
+     -8.0,
+     -16.5
+    ],
+    [
+     2.0,
+     -16.5
+    ],
+    [
+     12.0,
+     -16.5
+    ]
+   ],
+   "on": [
+    "paver-concrete"
+   ],
+   "scaleMin": 1,
+   "scaleMax": 1,
+   "foot": 0.2,
+   "keep": 0.3,
+   "apart": -9,
+   "seed": 10,
+   "why": "street lamps along the two street fronts, 9-10 m apart, 4 m off the facade"
+  },
+  {
+   "how": "walk",
+   "who": "Female_Adult_01__walk__anim",
+   "route": [
+    [
+     -32.0,
+     11.8
+    ],
+    [
+     -14.0,
+     11.8
+    ]
+   ],
+   "speed": 0.887,
+   "on": [
+    "paver-concrete"
+   ],
+   "why": "north sidewalk, west half"
+  },
+  {
+   "how": "walk",
+   "who": "Male_Adult_01__walk__anim",
+   "route": [
+    [
+     -8.0,
+     13.4
+    ],
+    [
+     10.0,
+     13.4
+    ]
+   ],
+   "speed": 0.821,
+   "on": [
+    "paver-concrete"
+   ],
+   "why": "north sidewalk, kerb side"
+  },
+  {
+   "how": "walk",
+   "who": "Female_Adult_04__walk__anim",
+   "route": [
+    [
+     2.0,
+     11.8
+    ],
+    [
+     21.0,
+     11.8
+    ]
+   ],
+   "speed": 1.214,
+   "on": [
+    "paver-concrete"
+   ],
+   "why": "north sidewalk, east half, a quicker walker"
+  },
+  {
+   "how": "walk",
+   "who": "Male_Adult_05__walk__anim",
+   "route": [
+    [
+     -30.0,
+     -15.6
+    ],
+    [
+     -12.0,
+     -15.6
+    ]
+   ],
+   "speed": 0.821,
+   "on": [
+    "paver-concrete"
+   ],
+   "why": "south sidewalk"
+  },
+  {
+   "how": "walk",
+   "who": "Female_Adult_08__walk__anim",
+   "route": [
+    [
+     -6.0,
+     -17.4
+    ],
+    [
+     14.0,
+     -17.4
+    ]
+   ],
+   "speed": 0.887,
+   "on": [
+    "paver-concrete"
+   ],
+   "why": "south sidewalk, kerb side"
+  },
+  {
+   "how": "walk",
+   "who": "Male_Adult_08__walk__anim",
+   "route": [
+    [
+     -36.3,
+     -12.0
+    ],
+    [
+     -36.3,
+     7.0
+    ]
+   ],
+   "speed": 0.821,
+   "on": [
+    "paver-concrete"
+   ],
+   "why": "west sidewalk, past the covered dining"
+  },
+  {
+   "how": "walk",
+   "who": "Female_Adult_09__walk__anim",
+   "route": [
+    [
+     23.9,
+     -12.0
+    ],
+    [
+     23.9,
+     7.0
+    ]
+   ],
+   "speed": 1.214,
+   "on": [
+    "paver-concrete"
+   ],
+   "why": "east sidewalk"
+  },
+  {
+   "how": "walk",
+   "who": "Male_Adult_14__walk__anim",
+   "route": [
+    [
+     -31.0,
+     9.9
+    ],
+    [
+     -18.0,
+     9.9
+    ]
+   ],
+   "speed": 0.821,
+   "on": [
+    "paver-concrete"
+   ],
+   "why": "across the pocket park plaza"
+  },
+  {
+   "how": "stand",
+   "who": [
+    "Female_Adult_03__talk__anim",
+    "Male_Adult_04__talk__anim"
+   ],
+   "at": [
+    [
+     17.4,
+     12.2
+    ],
+    [
+     18.4,
+     12.5
+    ]
+   ],
+   "face": [
+    17.9,
+    12.35
+   ],
+   "on": [
+    "paver-concrete"
+   ],
+   "why": "two friends talking outside shop 109"
+  },
+  {
+   "how": "stand",
+   "who": [
+    "Female_Adult_10__talk__anim",
+    "Male_Adult_06__talk__anim",
+    "Female_Adult_05__talk__anim"
+   ],
+   "at": [
+    [
+     -10.4,
+     12.3
+    ],
+    [
+     -9.4,
+     12.0
+    ],
+    [
+     -9.9,
+     11.3
+    ]
+   ],
+   "face": [
+    -9.9,
+    11.85
+   ],
+   "on": [
+    "paver-concrete"
+   ],
+   "why": "three neighbours by the residential lobby door"
+  },
+  {
+   "how": "stand",
+   "who": [
+    "Male_Adult_09__talk__anim"
+   ],
+   "at": [
+    [
+     24.2,
+     -3.0
+    ]
+   ],
+   "face": [
+    30.0,
+    -3.0
+   ],
+   "on": [
+    "paver-concrete"
+   ],
+   "why": "someone waiting to cross the east street"
+  },
+  {
+   "how": "stand",
+   "who": [
+    "Male_Adult_07__talk__anim",
+    "Gardener_Male_01__talk__anim"
+   ],
+   "at": [
+    [
+     -28.6,
+     9.6
+    ],
+    [
+     -27.7,
+     9.9
+    ]
+   ],
+   "face": [
+    -28.15,
+    9.75
+   ],
+   "on": [
+    "paver-concrete",
+    "ground-grass"
+   ],
+   "why": "two people chatting at the edge of the park"
+  },
+  {
+   "how": "stand",
+   "who": [
+    "Female_Adult_06__talk__anim"
+   ],
+   "at": [
+    [
+     -4.4,
+     -3.6
+    ]
+   ],
+   "on": [
+    "wood-deck"
+   ],
+   "face": [
+    0.0,
+    -8.0
+   ],
+   "why": "a resident on the roof terrace"
+  },
+  {
+   "item": "island_tree_01",
+   "at": [
+    [
+     -12.5,
+     13.9
+    ],
+    [
+     -7.5,
+     13.9
+    ],
+    [
+     10.5,
+     13.9
+    ],
+    [
+     -23.0,
+     -17.9
+    ],
+    [
+     -3.0,
+     -17.9
+    ],
+    [
+     17.0,
+     -17.9
+    ]
+   ],
+   "on": [
+    "paver-concrete"
+   ],
+   "scaleMin": 0.8,
+   "scaleMax": 0.95,
+   "foot": 0.06,
+   "keep": 0.25,
+   "apart": -9,
+   "seed": 21,
+   "why": "street trees along the kerb, between the lamps (island_tree_03 showed its ground patch on the paving; the park model, sunk 4% - run 2)",
+   "sink": 0.04
+  },
+  {
+   "item": "outdoor_table_chair_set_01",
+   "count": 2,
+   "on": [
+    "paver-concrete"
+   ],
+   "box": [
+    -33.5,
+    10.8,
+    -26.0,
+    13.6
+   ],
+   "scaleMin": 1,
+   "scaleMax": 1,
+   "foot": 0.45,
+   "keep": 0.2,
+   "apart": 1.2,
+   "seed": 22,
+   "why": "cafe tables on the north sidewalk by the park (the west sidewalk is 3.7 m - refused clear, run 2)"
+  },
+  {
+   "item": "metal_trash_can",
+   "node": "metal_trash_can",
+   "at": [
+    [
+     -29.0,
+     13.2
+    ],
+    [
+     -2.0,
+     13.2
+    ],
+    [
+     16.0,
+     13.2
+    ],
+    [
+     -17.0,
+     -17.2
+    ],
+    [
+     3.0,
+     -17.2
+    ]
+   ],
+   "on": [
+    "paver-concrete"
+   ],
+   "scaleMin": 1,
+   "scaleMax": 1,
+   "foot": 0.5,
+   "keep": 0.15,
+   "apart": -9,
+   "seed": 23,
+   "why": "a bin beside every second lamp"
+  },
+  {
+   "item": "fire_hydrant",
+   "node": "fire_hydrant",
+   "at": [
+    [
+     -16.0,
+     13.9
+    ],
+    [
+     9.0,
+     -17.9
+    ]
+   ],
+   "on": [
+    "paver-concrete"
+   ],
+   "scaleMin": 1,
+   "scaleMax": 1,
+   "foot": 0.5,
+   "keep": 0.15,
+   "apart": -9,
+   "seed": 24,
+   "why": "hydrants at the kerb"
+  },
+  {
+   "item": "modular_street_seating",
+   "at": [
+    [
+     -16.5,
+     14.0
+    ],
+    [
+     1.0,
+     14.0
+    ],
+    [
+     -10.5,
+     -18.0
+    ]
+   ],
+   "yaw": 0,
+   "on": [
+    "paver-concrete"
+   ],
+   "scaleMin": 1,
+   "scaleMax": 1,
+   "foot": 0.3,
+   "keep": 0.25,
+   "apart": -9,
+   "seed": 25,
+   "why": "benches on the sidewalks, facing along the street (moved off the lamps and bins, run 2)"
+  },
+  {
+   "item": "planter_box_01",
+   "count": 5,
+   "on": [
+    "paver-concrete"
+   ],
+   "box": [
+    -14.0,
+    10.7,
+    21.0,
+    11.3
+   ],
+   "scaleMin": 1,
+   "scaleMax": 1,
+   "foot": 0.5,
+   "keep": 0.2,
+   "apart": 1.5,
+   "seed": 26,
+   "why": "low planters along the north facade"
+  },
+  {
+   "item": "potted_plant_02",
+   "at": [
+    [
+     17.6,
+     9.4
+    ],
+    [
+     19.6,
+     9.4
+    ],
+    [
+     -11.6,
+     9.4
+    ],
+    [
+     -9.8,
+     9.4
+    ]
+   ],
+   "on": [
+    "paver-concrete"
+   ],
+   "scaleMin": 1.1,
+   "scaleMax": 1.3,
+   "foot": 0.6,
+   "keep": 0.15,
+   "apart": -9,
+   "seed": 27,
+   "why": "potted plants either side of the shop and lobby doors"
+  }
+ ]
+}
