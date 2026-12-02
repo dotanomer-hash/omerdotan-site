@@ -98,6 +98,18 @@ window.__dressPrefetch = function (urls) {
       for (var k = k0; k <= k1; k++) for (var i = i0; i <= i1; i++) { var x = x0 + (i + 0.5) * C, z = z0 + (k + 0.5) * C;
         var l1 = ((bz - cz) * (x - cx) + (cx - bx) * (z - cz)) / den, l2 = ((cz - az) * (x - cx) + (ax - cx) * (z - cz)) / den, l3 = 1 - l1 - l2;
         if (l1 < -1e-4 || l2 < -1e-4 || l3 < -1e-4) continue; var y = l1 * V[o + 1] + l2 * V[o + 4] + l3 * V[o + 7]; if (y > M.floor[k * nx + i]) M.floor[k * nx + i] = y; } });
+    // 1b. DECKS (2026-12-02, the Soldiers Club court: the teak deck is a Generic Model) - window.__dressDeckIds, set by dress-ground.js
+    // from plan.ground.decks: their faces at this level are floor too (a chair on the deck stands on the floor), never an obstacle
+    var deckSkip = new Map();
+    (window.__dressDeckIds || []).forEach(function (id) { var el = window.WM.pack.elements.filter(function (e) { return e.id === id; })[0]; if (!el) return; var G = T.by[el.mesh]; if (!G) return;
+      var sk = deckSkip.get(G) || new Uint8Array(G.n); deckSkip.set(G, sk);
+      for (var t2 = el.triStart; t2 < el.triStart + el.triCount && t2 < G.n; t2++) { var o2 = t2 * 9, V = G.V; sk[t2] = 1;
+        if (Math.abs(V[o2 + 1] - y0) > 0.15 || Math.abs(V[o2 + 4] - y0) > 0.15 || Math.abs(V[o2 + 7] - y0) > 0.15) continue;
+        var ax = V[o2], az = V[o2 + 2], bx = V[o2 + 3], bz = V[o2 + 5], cx = V[o2 + 6], cz = V[o2 + 8], den = (bz - cz) * (ax - cx) + (cx - bx) * (az - cz); if (den > -1e-12 && den < 1e-12) continue;
+        var i0 = Math.max(0, Math.floor((Math.min(ax, bx, cx) - x0) / C)), i1 = Math.min(nx - 1, Math.floor((Math.max(ax, bx, cx) - x0) / C)), k0 = Math.max(0, Math.floor((Math.min(az, bz, cz) - z0) / C)), k1 = Math.min(nz - 1, Math.floor((Math.max(az, bz, cz) - z0) / C));
+        for (var kk = k0; kk <= k1; kk++) for (var ii = i0; ii <= i1; ii++) { var xx = x0 + (ii + 0.5) * C, zz = z0 + (kk + 0.5) * C;
+          var m1 = ((bz - cz) * (xx - cx) + (cx - bx) * (zz - cz)) / den, m2 = ((cz - az) * (xx - cx) + (ax - cx) * (zz - cz)) / den, m3 = 1 - m1 - m2;
+          if (m1 < -1e-4 || m2 < -1e-4 || m3 < -1e-4) continue; var yy = m1 * V[o2 + 1] + m2 * V[o2 + 4] + m3 * V[o2 + 7]; if (yy > M.floor[kk * nx + ii]) M.floor[kk * nx + ii] = yy; } } });
     // 2. the obstacles: EVERY triangle of EVERY mesh, cut to two height bands above this floor (5 cm - 1 m, 1 m - 2 m)
     function mark(g, x, z) { var i = Math.floor((x - x0) / C), k = Math.floor((z - z0) / C); if (i >= 0 && k >= 0 && i < nx && k < nz) g[k * nx + i] = 1; }
     function raster(poly, g) {
@@ -116,7 +128,8 @@ window.__dressPrefetch = function (urls) {
     // as the floor by step 1, then marked a 'low' obstacle by the band that starts 5 cm over the level: no walk in the lobby)
     var isFl = new Uint8Array(F.n); ft.forEach(function (t) { isFl[t] = 1; });
     T.forEach(function (m) { var bb = m.bb, V = m.V;
-      for (var t = 0; t < m.n; t++) { if (m === F && isFl[t]) continue; var b = t * 6; if (bb[b + 4] <= lo1 || bb[b + 1] >= hi1 || bb[b + 3] < x0 || bb[b] > x1 || bb[b + 5] < z0 || bb[b + 2] > z1) continue;
+      var dsk = deckSkip.get(m);
+      for (var t = 0; t < m.n; t++) { if (m === F && isFl[t]) continue; if (dsk && dsk[t]) continue; var b = t * 6; if (bb[b + 4] <= lo1 || bb[b + 1] >= hi1 || bb[b + 3] < x0 || bb[b] > x1 || bb[b + 5] < z0 || bb[b + 2] > z1) continue;
         var tri = triPoly(V, t * 9);
         if (bb[b + 1] < mid) raster(cut(cut(tri, 1, lo1, false), 1, mid, true), M.low);
         if (bb[b + 4] > mid) raster(cut(cut(tri, 1, mid, false), 1, hi1, true), M.high); } });

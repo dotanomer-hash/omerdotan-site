@@ -13,6 +13,12 @@
 // triangle above the ground, 0.5 m cells), is it clear of the other plants, does the baked light reach it.
 (function () {
   'use strict';
+  // PLAN.colourOnF (2026-12-02): the '~f' material takes the plan's colour (over its detail picture, divided by the picture's mean)
+  // BEFORE it paints anything - the paint system copies the material when it paints a mesh, and a copy made white stays white
+  function colourF(PLAN, id) { if (!PLAN.colourOnF) return; var pm = (PLAN.materials || []).filter(function (m) { return m.id === id; })[0]; if (!pm || !pm.detail) return;
+    var m = window.WMPaint.materialFor(id + '~f'); if (!m) return; if (pm.tint) { m.color.set(pm.tint); m.needsUpdate = true; return; }   // a tint = the colour under the picture
+    m.color.set(pm.color).multiplyScalar(1 / (pm.detailMean || 1));
+    m.color.r = Math.min(1, m.color.r); m.color.g = Math.min(1, m.color.g); m.color.b = Math.min(1, m.color.b); m.needsUpdate = true; }
   function h01(n, k) { var h = (Math.imul(n | 0, 2654435761) + Math.imul(k | 0, 40503)) >>> 0; h ^= h >>> 15; h = Math.imul(h, 2246822519) >>> 0; h ^= h >>> 13; h = Math.imul(h, 3266489917) >>> 0; h ^= h >>> 16; return h / 4294967296; }
   window.__dressGround = function (PLAN) {
     var WM = window.WM, T = WM.THREE, G = PLAN.ground, Q = window.__dressQ, out = { made: [], light: false }; if (!G) return out;
@@ -98,8 +104,40 @@
           H.push(v[0][0], v[0][1], v[0][2], v[1][0], v[1][1], v[1][2], v[2][0], v[2][1], v[2][2]); HF.push(rule.finish); } });
       // a finish with a 'tint' (2026-11-24, the WS house's lawn): the paint system draws a detail picture on WHITE - the lawn read
       // grey (measured: colour ffffff under the grass picture); the tint is the colour under the picture
-      Object.keys(groups).forEach(function (id) { var pmt = (PLAN.materials || []).filter(function (m) { return m.id === id; })[0]; if (pmt && pmt.tint) { var mt = window.WMPaint.materialFor(id + '~f'); if (mt) mt.color.set(pmt.tint); }
+      Object.keys(groups).forEach(function (id) { var pmt = (PLAN.materials || []).filter(function (m) { return m.id === id; })[0]; if (pmt && pmt.tint) { var mt = window.WMPaint.materialFor(id + '~f'); if (mt) mt.color.set(pmt.tint); } else colourF(PLAN, id);
         try { WM.applyOp({ type: 'material.set', elementIds: groups[id], materialId: id + '~f' }); } catch (e) { console.error('[dress] site finish failed', id, e); } }); }
+    // DECKS (2026-12-02, the Soldiers Club court): a walking surface modelled as a Generic Model (the teak deck 'דק') lies
+    // 0.4 m over the outdoor floor the reader found under it. plan.ground.decks = [{ ids, finish }] - its upward faces join the
+    // ground, so a person or a plant on the court stands ON the deck, not in it. Nothing is painted here (the rules paint it).
+    window.__dressDeckIds = []; (G.decks || []).forEach(function (dk) { window.__dressDeckIds = window.__dressDeckIds.concat(dk.ids); });   // the indoor floor map takes them too (dress-questions.js)
+    (G.decks || []).forEach(function (dk) { WM.pack.elements.forEach(function (el) { if (dk.ids.indexOf(el.id) < 0) return; var mesh = WM.pack.meshes.get(el.mesh); if (!mesh) return;
+      var dp = mesh.geometry.getAttribute('position'), di = mesh.geometry.getIndex();
+      for (var t = el.triStart; t < el.triStart + el.triCount; t++) { var v = [0, 1, 2].map(function (k) { var vi = di ? di.getX(t * 3 + k) : t * 3 + k; return [dp.getX(vi), dp.getY(vi), dp.getZ(vi)]; });
+        var n0 = (v[1][1] - v[0][1]) * (v[2][2] - v[0][2]) - (v[1][2] - v[0][2]) * (v[2][1] - v[0][1]), n1 = (v[1][2] - v[0][2]) * (v[2][0] - v[0][0]) - (v[1][0] - v[0][0]) * (v[2][2] - v[0][2]), n2 = (v[1][0] - v[0][0]) * (v[2][1] - v[0][1]) - (v[1][1] - v[0][1]) * (v[2][0] - v[0][0]);
+        if (Math.abs(n1) / (Math.hypot(n0, n1, n2) || 1) < 0.7) continue;
+        H.push(v[0][0], v[0][1], v[0][2], v[1][0], v[1][1], v[1][2], v[2][0], v[2][1], v[2][2]); HF.push(dk.finish); } }); });
+    // THE DECK'S OWN LIGHT (2026-12-02): dk.light = the name of its baked picture (bake_any 'deck' mode -> deck_<name>.<set>.json).
+    // A copy of its TOP faces, 3 mm above, carries the deck finish with that picture laid flat over its box - so the canopy's stripes
+    // and the shadows of the chairs fall on the deck. The finish material is COPIED (its own light), coloured from the plan.
+    (G.decks || []).forEach(function (dk) { if (!dk.light) return; var dj = null;
+      try { var gx2 = window.__dressGet(base + 'deck_' + dk.light + '.' + set + '.json'); if (gx2.status === 200) dj = JSON.parse(gx2.text); } catch (e) {}
+      if (!dj) { out.deckLight = 'no picture deck_' + dk.light + '.' + set; return; }
+      var P = [], U1 = [], U0 = [], top = -1e9, tri = [];
+      WM.pack.elements.forEach(function (el) { if (dk.ids.indexOf(el.id) < 0) return; var mesh = WM.pack.meshes.get(el.mesh); if (!mesh) return;
+        var dp = mesh.geometry.getAttribute('position'), di = mesh.geometry.getIndex();
+        for (var t = el.triStart; t < el.triStart + el.triCount; t++) { var v = [0, 1, 2].map(function (k) { var vi = di ? di.getX(t * 3 + k) : t * 3 + k; return [dp.getX(vi), dp.getY(vi), dp.getZ(vi)]; });
+          var n0 = (v[1][1] - v[0][1]) * (v[2][2] - v[0][2]) - (v[1][2] - v[0][2]) * (v[2][1] - v[0][1]), n1 = (v[1][2] - v[0][2]) * (v[2][0] - v[0][0]) - (v[1][0] - v[0][0]) * (v[2][2] - v[0][2]), n2 = (v[1][0] - v[0][0]) * (v[2][1] - v[0][1]) - (v[1][1] - v[0][1]) * (v[2][0] - v[0][0]);
+          if (Math.abs(n1) / (Math.hypot(n0, n1, n2) || 1) < 0.7) continue; if (n1 < 0) { var sw = v[1]; v[1] = v[2]; v[2] = sw; }
+          tri.push(v); v.forEach(function (p) { if (p[1] > top) top = p[1]; }); } });
+      tri.forEach(function (v) { if ((v[0][1] + v[1][1] + v[2][1]) / 3 < top - 0.012) return;
+        v.forEach(function (p) { P.push(p[0], p[1] + 0.003, p[2]); U0.push(p[0] / 2, p[2] / 2); U1.push((p[0] - dj.box[0]) / (dj.box[2] - dj.box[0]), (p[2] - dj.box[1]) / (dj.box[3] - dj.box[1])); }); });
+      var ge = new T.BufferGeometry(); ge.setAttribute('position', new T.BufferAttribute(new Float32Array(P), 3)); ge.setAttribute('uv', new T.BufferAttribute(new Float32Array(U0), 2)); ge.setAttribute('uv1', new T.BufferAttribute(new Float32Array(U1), 2)); ge.computeVertexNormals();
+      var pm = (PLAN.materials || []).filter(function (m) { return m.id === dk.finish; })[0] || {}, m = window.WMPaint.materialFor(dk.finish + '~p').clone();
+      if (pm.tint) m.color.set(pm.tint); else if (pm.color) { m.color.set(pm.color).multiplyScalar(1 / (pm.detailMean || 1)); m.color.r = Math.min(1, m.color.r); m.color.g = Math.min(1, m.color.g); m.color.b = Math.min(1, m.color.b); }
+      var dt = new T.TextureLoader().load(base + dj.file + '?v=' + Date.now()); dt.flipY = false; dt.colorSpace = T.SRGBColorSpace; dt.channel = 1; dt.wrapS = dt.wrapT = T.ClampToEdgeWrapping;
+      m.lightMap = dt; m.lightMapIntensity = dj.scale * dj.exposure; m.envMapIntensity = 0; if ('specularIntensity' in m) m.specularIntensity = 0; m.polygonOffset = true; m.polygonOffsetUnits = -4; m.needsUpdate = true;
+      var o = new T.Mesh(ge, m); o.name = 'dress-deck:' + dk.light; o.userData.notPack = true; o.userData.dressPlan = true; o.frustumCulled = false; WM.scene.add(o);
+      out.deckLight = (out.deckLight || 0) + P.length / 9; });
     // the ground under a point: the highest ground triangle there
     var HB = new Float32Array(H), nT = HB.length / 9, cells = {}, big = [], CS = 4;
     for (var t = 0; t < nT; t++) { var o9 = t * 9, x0 = Math.min(HB[o9], HB[o9 + 3], HB[o9 + 6]), x1 = Math.max(HB[o9], HB[o9 + 3], HB[o9 + 6]), z0 = Math.min(HB[o9 + 2], HB[o9 + 5], HB[o9 + 8]), z1 = Math.max(HB[o9 + 2], HB[o9 + 5], HB[o9 + 8]);
@@ -139,8 +177,13 @@
     // obstacle on the roof garden 17 m higher, and a canopy two floors up an obstacle in the park. No ground at the cell = blocked.
     var GCY = new Float32Array(nx * nz); for (var gk2 = 0; gk2 < nz; gk2++) for (var gi2 = 0; gi2 < nx; gi2++) { var gg = GA(site[0] + (gi2 + 0.5) * C, site[1] + (gk2 + 0.5) * C); GCY[gk2 * nx + gi2] = gg ? gg.y : NaN; }
     var mTop = 0, mBot = 0;
-    function mark(x, z) { var ci = Math.floor((x - site[0]) / C), ck = Math.floor((z - site[1]) / C); if (ci < 0 || ck < 0 || ci >= nx || ck >= nz) return; var c = ck * nx + ci, gy = GCY[c];
-      if (gy !== gy || (mTop > gy + 0.08 && mBot < gy + 3.0)) occ[c] = 1; }
+    // HEIGHT AT THE CELL (2026-12-02, the Soldiers Club ring walk): plan.ground.heightAtCell judges the triangle's OWN height
+    // where it crosses the cell (yLo..yHi), not its highest corner - a long SLOPED floor (the walk runs -1.7 .. +1.0 m) is the
+    // ground itself, and judged by its top corner it blocked its whole length (every walker refused). Off = the old test.
+    var HAC = !!(G.heightAtCell);
+    function mark(x, z, yLo, yHi) { var ci = Math.floor((x - site[0]) / C), ck = Math.floor((z - site[1]) / C); if (ci < 0 || ck < 0 || ci >= nx || ck >= nz) return; var c = ck * nx + ci, gy = GCY[c];
+      var top = HAC ? yHi : mTop, bot = HAC ? yLo : mBot;
+      if (gy !== gy || (top > gy + 0.08 && bot < gy + 3.0)) occ[c] = 1; }
     // A FLAT THIN PIECE (an element at most 10 cm thick: a tree grate, a drain cover, a mat) is in nobody's way (2026-11-30, Snowdon:
     // every honey-locust stands in a grate that is a hole in the lawn - the grate read 0.6 m above the slab under the hole)
     var thin = {}; WM.pack.elements.forEach(function (el) { var b = el.bbox; if (!b || b.max[1] - b.min[1] > 0.1 || !el.triCount) return; var a = thin[el.mesh] || (thin[el.mesh] = []); a.push([el.triStart, el.triStart + el.triCount]); });
@@ -151,11 +194,12 @@
         mTop = Math.max(v[1], v[4], v[7]); mBot = Math.min(v[1], v[4], v[7]);       // under the ground, lying on it or high over it: judged per cell (mark)
         nMark++;
         for (var e = 0; e < 3; e++) { var a = e * 3, b = ((e + 1) % 3) * 3, len = Math.hypot(v[b] - v[a], v[b + 2] - v[a + 2]), st = Math.max(1, Math.ceil(len / (C * 0.5)));
-          for (var s = 0; s <= st; s++) mark(v[a] + (v[b] - v[a]) * s / st, v[a + 2] + (v[b + 2] - v[a + 2]) * s / st); }
+          for (var s = 0; s <= st; s++) { var ya = v[a + 1] + (v[b + 1] - v[a + 1]) * Math.max(0, s - 0.5) / st, yb = v[a + 1] + (v[b + 1] - v[a + 1]) * Math.min(st, s + 0.5) / st;
+            mark(v[a] + (v[b] - v[a]) * s / st, v[a + 2] + (v[b + 2] - v[a + 2]) * s / st, Math.min(ya, yb), Math.max(ya, yb)); } }
         if (x1 - x0 > C || z1 - z0 > C) { var den = (v[5] - v[8]) * (v[0] - v[6]) + (v[6] - v[3]) * (v[2] - v[8]); if (den > -1e-9 && den < 1e-9) continue;
           for (var px = Math.floor((x0 - site[0]) / C); px <= Math.floor((x1 - site[0]) / C); px++) for (var pz = Math.floor((z0 - site[1]) / C); pz <= Math.floor((z1 - site[1]) / C); pz++) {
             var cx = site[0] + (px + 0.5) * C, cz = site[1] + (pz + 0.5) * C, l1 = ((v[5] - v[8]) * (cx - v[6]) + (v[6] - v[3]) * (cz - v[8])) / den, l2 = ((v[8] - v[2]) * (cx - v[6]) + (v[0] - v[6]) * (cz - v[8])) / den;
-            if (l1 >= 0 && l2 >= 0 && l1 + l2 <= 1) mark(cx, cz); } } } });
+            if (l1 >= 0 && l2 >= 0 && l1 + l2 <= 1) { var yc = l1 * v[1] + l2 * v[4] + (1 - l1 - l2) * v[7]; mark(cx, cz, yc, yc); } } } } });
     var D = new Float32Array(nx * nz), INF = 1e6, x, z, d;
     for (i = 0; i < nx * nz; i++) D[i] = occ[i] ? 0 : INF;
     for (z = 0; z < nz; z++) for (x = 0; x < nx; x++) { i = z * nx + x; d = D[i]; if (x > 0) d = Math.min(d, D[i - 1] + 1); if (z > 0) { d = Math.min(d, D[i - nx] + 1); if (x > 0) d = Math.min(d, D[i - nx - 1] + 1.414); if (x < nx - 1) d = Math.min(d, D[i - nx + 1] + 1.414); } D[i] = d; }
@@ -234,9 +278,11 @@
   // finish = a plan material; paint = an entry of the viewer's library as it is (clear glass).
   window.__dressShell = function (PLAN) { var WM = window.WM, MATS = (WM.pack.manifest && WM.pack.manifest.materials) || [], out = [];
     (PLAN.shell || []).forEach(function (r) { var ids = [], tm = r.typeMatch ? new RegExp(r.typeMatch, 'i') : null, mm = r.matMatch ? new RegExp(r.matMatch, 'i') : null, byType = 0, byMat = 0;
-      WM.pack.elements.forEach(function (el) { if (el.cat !== r.cat && el.mesh !== r.cat) return; var ok = !!tm && tm.test(el.type || el.name || ''); if (ok) byType++;
+      // r.context (2026-12-02, the Soldiers Club's neighbours): only the CONTEXT elements (the massing around the site), every one of them
+      WM.pack.elements.forEach(function (el) { if (el.cat !== r.cat && el.mesh !== r.cat) return; if (r.context && !el.context) return; var ok = r.context && !tm && !mm ? true : !!tm && tm.test(el.type || el.name || ''); if (ok) byType++;
         if (!ok && mm && el.mats && el.mats.length) { var hit = 0, all = 0; el.mats.forEach(function (run) { all += run[0]; if (run[1] >= 0 && mm.test((MATS[run[1]] || {}).name || '')) hit += run[0]; }); ok = all > 0 && hit / all >= (r.share || 0.5); if (ok) byMat++; }
         if (ok) ids.push(el.id); });
+      if (!r.paint) colourF(PLAN, r.finish);
       var id = r.paint || (r.finish + '~f'); if (ids.length) { try { WM.applyOp({ type: 'material.set', elementIds: ids, materialId: id }); } catch (e) { console.error('[dress] shell finish failed', id, e); } }
       out.push({ cat: r.cat, finish: r.paint || r.finish, elements: ids.length, byType: byType, byMaterial: byMat }); });
     console.log('[dress] shell: ' + JSON.stringify(out)); return out; };

@@ -77,6 +77,21 @@
       WM.scene.add(o); out[type]++;
       if (type === 'reel') { started = false; startReel(); }
     });
+    // PROJECTION SCREENS (2026-12-02, the Soldiers Club auditorium - his words "if it a cafeteria or auditorium you need to dress
+    // each accordingly"): S.projectors = [{ level, from: [x, z], toward: [x, z], y, w, h }] - a ray from 'from' (the stage) AWAY
+    // from 'toward' (the audience) finds the wall; the screen hangs 5 cm in front of it, its centre y m over the level's floor,
+    // playing the next reel. No wall within 12 m = refused.
+    (S.projectors || []).forEach(function (pj, pi) { if (pj.level && pj.level !== PLAN.level) return;
+      var fy = PLAN.levelY != null ? PLAN.levelY : 0, dir = new THREE.Vector3(pj.from[0] - pj.toward[0], 0, pj.from[1] - pj.toward[1]).normalize();
+      RC.set(new THREE.Vector3(pj.from[0], fy + pj.y, pj.from[1]), dir); RC.far = 12; var hit = RC.intersectObject(WALLS, false)[0];
+      if (!hit) { out.refused.push('projector ' + pi + ': no wall behind the stage'); return; }
+      var n = dir.clone().negate(), right = new THREE.Vector3(0, 1, 0).cross(n).normalize(), up = new THREE.Vector3(0, 1, 0);
+      var reel = REELS[reelN++ % REELS.length]; reel.on = true; out.reels[reel.src] = (out.reels[reel.src] || 0) + 1;
+      var frame = new THREE.Mesh(new THREE.PlaneGeometry(pj.w + 0.12, pj.h + 0.12), new THREE.MeshBasicMaterial({ color: 0x111111 }));
+      var o = new THREE.Mesh(new THREE.PlaneGeometry(pj.w, pj.h), new THREE.MeshBasicMaterial({ map: reel.tex, toneMapped: false, color: new THREE.Color(S.glow || 0.9, S.glow || 0.9, S.glow || 0.9) }));
+      [frame, o].forEach(function (m, k) { m.position.copy(hit.point).addScaledVector(n, 0.05 + k * 0.005); m.quaternion.setFromRotationMatrix(new THREE.Matrix4().makeBasis(right, up, n));
+        m.name = 'dress-projector:' + pi + (k ? '' : ':frame'); m.userData.notPack = true; m.userData.dressPlan = true; WM.scene.add(m); });
+      out.reel++; started = false; startReel(); });
     addEventListener('pointerdown', startReel, { once: true });            // a browser may hold a video until the first click
     console.log('[dress] screens: ' + JSON.stringify(out));
     return out;

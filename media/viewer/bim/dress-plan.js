@@ -197,7 +197,9 @@
       rep.elements++; rep.byZone[zone.id] = (rep.byZone[zone.id] || 0) + 1; rep.byRule[rule.what] = (rep.byRule[rule.what] || 0) + 1;
     });
     // the plan's colour over a detail picture, divided by the picture's measured mean: the mean colour on screen = the plan's colour
-    PLAN.materials.forEach(function (pm) { if (!pm.detail) return; ['', '~p', '~c'].forEach(function (sfx) { var m = window.WMPaint.materialFor(pm.id + sfx); if (!m) return;
+    // PLAN.colourOnF (2026-12-02, the Soldiers Club redo): the '~f' copy (floor layers, shell, site floors) takes the plan's colour too -
+    // without it the paint system drew the detail picture on WHITE and the AI's grey terrazzo floor showed white. A 'tint' still wins.
+    PLAN.materials.forEach(function (pm) { if (!pm.detail) return; (PLAN.colourOnF && !pm.tint ? ['', '~p', '~c', '~f'] : ['', '~p', '~c']).forEach(function (sfx) { var m = window.WMPaint.materialFor(pm.id + sfx); if (!m) return;
       m.color.set(pm.color).multiplyScalar(1 / (pm.detailMean || 1)); m.color.r = Math.min(1, m.color.r); m.color.g = Math.min(1, m.color.g); m.color.b = Math.min(1, m.color.b); m.needsUpdate = true; }); });
     function paintBase() { Object.keys(groups).forEach(function (id) { WM.applyOp({ type: 'material.set', elementIds: groups[id], materialId: id }); }); }
     paintBase(); setTimeout(paintBase, 4000);                          // once more, after tm-look's own per-element pass

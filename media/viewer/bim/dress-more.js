@@ -29,7 +29,9 @@
     // the small things that stand WITH an item (fruit in a bowl, a plant in a planter): placed with it, turned with it
     function withs(o, x, y, z, yaw, topH) { (o.with || []).forEach(function (w) { var c = Math.cos(yaw || 0), s = Math.sin(yaw || 0), dx = (w.dx || 0), dz = (w.dz || 0);
       put(w, x + dx * c + dz * s, y + (w.onTop ? topH : 0) + (w.dy || 0), z - dx * s + dz * c, (yaw || 0) + (w.yaw || 0) * Math.PI / 180); }); }
-    function matches(el, of, level) { if (String(el.level || '').indexOf(level || PLAN.level) < 0) return false; if (of.cat && el.cat !== of.cat) return false;
+    // of.noLevel (2026-12-02, the Soldiers Club cafeteria: its counter tables and the kitchen worktop carry NO Revit level): such
+    // elements are taken too, on any plan level - the questions still decide where they stand
+    function matches(el, of, level) { if (String(el.level || '').indexOf(level || PLAN.level) < 0 && !(of.noLevel && !el.level)) return false; if (of.cat && el.cat !== of.cat) return false;
       if (of.names && of.names.indexOf(el.name) < 0) return false; if (of.match != null && String(el.name || '').indexOf(of.match) < 0) return false;
       if (of.zones && of.zones.indexOf(S.zoneOf(el).id) < 0) return false;
       if (of.rooms) { var b = el.bbox, x = (b.min[0] + b.max[0]) / 2, z = (b.min[2] + b.max[2]) / 2; if (!of.rooms.some(function (n) { var r = S.rooms[n]; return r && Math.hypot(r.pos[0] - x, r.pos[2] - z) < (of.within || 6) && map.lineFree(r.pos[0], r.pos[2], x, z); })) return false; }
