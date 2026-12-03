@@ -1,0 +1,941 @@
+{
+  "version": 1,
+  "packId": "Club01",
+  "source": "soldiers club (Revit)",
+  "exported": "2026-08-04T04:19:09",
+  "units": "m",
+  "up": "Y",
+  "counts": {
+    "elements": 2556,
+    "tris": 1698126,
+    "context": 361
+  },
+  "scopeBox": {
+    "max": [
+      50.065,
+      11.483,
+      2.972
+    ],
+    "min": [
+      -80.8,
+      -2,
+      -62.66
+    ],
+    "name": "oYmer"
+  },
+  "bounds": {
+    "min": [
+      -186.01,
+      -10,
+      -136.733
+    ],
+    "max": [
+      208.249,
+      117.125,
+      135.831
+    ]
+  },
+  "categories": [
+    "Walls",
+    "Roofs",
+    "Structural Columns",
+    "Stairs",
+    "Floors",
+    "Railings",
+    "Furniture",
+    "Generic Models",
+    "Windows",
+    "Doors",
+    "Curtain Panels",
+    "Plumbing Fixtures",
+    "Structural Framing",
+    "Curtain Wall Mullions",
+    "Ceilings",
+    "Site",
+    "Specialty Equipment",
+    "Casework",
+    "Topography"
+  ],
+  "levels": [
+    "קרקע",
+    "קומת מרתף",
+    "קומה א",
+    "קומה ב",
+    "קומה ג",
+    "קרקע+50"
+  ],
+  "rooms": [
+    {
+      "number": "1",
+      "pos": [
+        -48.097,
+        0,
+        -30.938
+      ],
+      "level": "קרקע",
+      "name": "אולם רב תכליתי"
+    },
+    {
+      "number": "2",
+      "pos": [
+        -39.745,
+        0,
+        -39.784
+      ],
+      "level": "קרקע",
+      "name": "מחשבים"
+    },
+    {
+      "number": "3",
+      "pos": [
+        -55.595,
+        0,
+        -24.359
+      ],
+      "level": "קרקע",
+      "name": "לובי וקבלה"
+    },
+    {
+      "number": "4",
+      "pos": [
+        -54.215,
+        0,
+        -39.172
+      ],
+      "level": "קרקע",
+      "name": "שירותים"
+    },
+    {
+      "number": "8",
+      "pos": [
+        -47.772,
+        0,
+        -38.99
+      ],
+      "level": "קרקע",
+      "name": "כיתה"
+    },
+    {
+      "number": "19",
+      "pos": [
+        -12.538,
+        0,
+        -17.759
+      ],
+      "level": "קרקע",
+      "name": "Room"
+    },
+    {
+      "number": "20",
+      "pos": [
+        -20.975,
+        0,
+        -17.256
+      ],
+      "level": "קרקע",
+      "name": "Room"
+    },
+    {
+      "number": "21",
+      "pos": [
+        -49.753,
+        -2,
+        -9.984
+      ],
+      "level": "קומת מרתף",
+      "name": "Room"
+    },
+    {
+      "number": "93",
+      "pos": [
+        -53.312,
+        2,
+        -26.928
+      ],
+      "level": "קומה א",
+      "name": "Room"
+    }
+  ],
+  "materials": [
+    {
+      "color": "#ffffff",
+      "name": "Default Wall"
+    },
+    {
+      "color": "#655243",
+      "name": "Roofing - Metal(1)"
+    },
+    {
+      "color": "#c0c0c0",
+      "name": "שיש-1"
+    },
+    {
+      "color": "#bfb2ad",
+      "name": "בטון"
+    },
+    {
+      "color": "#533f2c",
+      "name": "חיפוי"
+    },
+    {
+      "color": "#f4f4f4",
+      "name": "Metal - Aluminium"
+    },
+    {
+      "color": "#000000",
+      "name": "Fabric (Columns)"
+    },
+    {
+      "color": "#e6e6e6",
+      "name": "טיח חוץ"
+    },
+    {
+      "color": "#f7f7ef",
+      "name": "לוח גבס"
+    },
+    {
+      "color": "#ac9583",
+      "name": "Metal - Steel"
+    },
+    {
+      "color": "#c0c0c0",
+      "name": "Concrete - Cast In Situ"
+    },
+    {
+      "color": "#7f7f7f",
+      "name": "Ivory, Matte"
+    },
+    {
+      "color": "#9f9e9d",
+      "name": "אבן צהובה קפיטריה"
+    },
+    {
+      "color": "#45271a",
+      "name": "Wood-Kohler-Brilliant Ash(1)"
+    },
+    {
+      "color": "#000000",
+      "name": "תמונה קיר אחורי קפיטריה"
+    },
+    {
+      "color": "#dae3e0",
+      "name": "Glass"
+    },
+    {
+      "color": "#85603f",
+      "name": "Wood - Cherry"
+    },
+    {
+      "color": "#f4f4f4",
+      "name": "Metal - Chrome"
+    },
+    {
+      "color": "#7f7f7f",
+      "name": "Stainless Steel"
+    },
+    {
+      "color": "#008040",
+      "name": "Paint - Green"
+    },
+    {
+      "color": "#7e665e",
+      "name": "Table Material"
+    },
+    {
+      "color": "#b8a075",
+      "name": "Chair Material"
+    },
+    {
+      "color": "#ffe7ba",
+      "name": "Cushion Material"
+    },
+    {
+      "color": "#f9efe6",
+      "name": "Textile - Linen, Smooth"
+    },
+    {
+      "color": "#f7f7ef",
+      "name": "Laminate - Ivory, Matte"
+    },
+    {
+      "color": "#5f544c",
+      "name": "קיר אבן"
+    },
+    {
+      "color": "#ffffff",
+      "name": "אלומיניום לבן"
+    },
+    {
+      "color": "#837b6b",
+      "name": "טרברטין-1"
+    },
+    {
+      "color": "#5c574d",
+      "name": "חיפוי אבן"
+    },
+    {
+      "color": "#fafa5b",
+      "name": "Paint - Yellow"
+    },
+    {
+      "color": "#d48c6e",
+      "name": "נחושת"
+    },
+    {
+      "color": "#dae3e0",
+      "name": "זכוכית"
+    },
+    {
+      "color": "#73baca",
+      "name": "Plastic - Blue, Sky, Medium"
+    },
+    {
+      "color": "#f7f7ef",
+      "name": "שנהב"
+    },
+    {
+      "color": "#ffffff",
+      "name": "פלסטיק לבן"
+    },
+    {
+      "color": "#f7f7ef",
+      "name": "טיח פנים"
+    },
+    {
+      "color": "#000000",
+      "name": "Metal - Dark"
+    },
+    {
+      "color": "#343e1e",
+      "name": "Site - Grass"
+    },
+    {
+      "color": "#f7f7f7",
+      "name": "פלדה"
+    },
+    {
+      "color": "#ac9583",
+      "name": "Metal - Steel(1)"
+    },
+    {
+      "color": "#885f35",
+      "name": "עץ - דובדבן"
+    },
+    {
+      "color": "#a06c3d",
+      "name": "עץ - אלון"
+    },
+    {
+      "color": "#948377",
+      "name": "זכוכית חלבית - 1"
+    },
+    {
+      "color": "#cccccc",
+      "name": "Cushion"
+    },
+    {
+      "color": "#ffffff",
+      "name": "כנף דלת ש בכים"
+    },
+    {
+      "color": "#000000",
+      "name": "Metal - Paint Grey"
+    },
+    {
+      "color": "#464546",
+      "name": "Site - Tarmacadam"
+    },
+    {
+      "color": "#7f7f7f",
+      "name": "Masonry - Tile"
+    },
+    {
+      "color": "#a99970",
+      "name": "עץ - מהגוני"
+    },
+    {
+      "color": "#7f7f7f",
+      "name": "Finishes - Exterior - Metal Panel"
+    },
+    {
+      "color": "#000000",
+      "name": "Wood - Negro"
+    },
+    {
+      "color": "#e4e4e4",
+      "name": "פוליקרבונט"
+    },
+    {
+      "color": "#c3ba9f",
+      "name": "אריחים 60-60"
+    },
+    {
+      "color": "#c3ba9f",
+      "name": "אריחים 20-20"
+    },
+    {
+      "color": "#673c26",
+      "name": "Teak"
+    },
+    {
+      "color": "#5d83a6",
+      "name": "זכוכית מעלית"
+    },
+    {
+      "color": "#c3ba9f",
+      "name": "אריחי שירותי נכים"
+    },
+    {
+      "color": "#776e64",
+      "name": "Soft Leather - 891 Testa di Moro"
+    },
+    {
+      "color": "#000000",
+      "name": "Plastic - Black"
+    },
+    {
+      "color": "#868686",
+      "name": "Plastic - Gray"
+    },
+    {
+      "color": "#f9f9f9",
+      "name": "Porcelain"
+    },
+    {
+      "color": "#f7f7f7",
+      "name": "Metal - Chrome Polished"
+    },
+    {
+      "color": "#f4f4f4",
+      "name": "Steel ASTM A572"
+    },
+    {
+      "color": "#f36565",
+      "name": "זכוכית רפרפות צד"
+    },
+    {
+      "color": "#aaaaaa",
+      "name": "אל-חלד"
+    },
+    {
+      "color": "#f9f9f9",
+      "name": "Finishes - Interior - Plasterboard"
+    },
+    {
+      "color": "#ff0000",
+      "name": "חיפוי צמנהלה קיר פנימי"
+    },
+    {
+      "color": "#a86a64",
+      "name": "שיש אדמדם"
+    },
+    {
+      "color": "#f9f9f9",
+      "name": "Paint - White"
+    },
+    {
+      "color": "#f7f7ef",
+      "name": "Laminate, Ivory, Matte"
+    },
+    {
+      "color": "#3e2213",
+      "name": "Timber - Dark"
+    },
+    {
+      "color": "#31cd31",
+      "name": "Green Felt"
+    },
+    {
+      "color": "#ffffff",
+      "name": "Pool Table - Pocket"
+    },
+    {
+      "color": "#1824f7",
+      "name": "Table Tennis playing surface"
+    },
+    {
+      "color": "#f4f4f4",
+      "name": "Table Tennis white lines"
+    },
+    {
+      "color": "#bdbbb9",
+      "name": "Table Tennis Metal"
+    },
+    {
+      "color": "#ffffff",
+      "name": "Table Tennis Glowing supports"
+    },
+    {
+      "color": "#0000ff",
+      "name": "Table Tennis Glowing Lines"
+    },
+    {
+      "color": "#3d3c39",
+      "name": "Table Tennis net"
+    },
+    {
+      "color": "#eaeaea",
+      "name": "Table Tennis Net Top"
+    },
+    {
+      "color": "#664437",
+      "name": "Gaming - Pool Table Wood"
+    },
+    {
+      "color": "#d7a269",
+      "name": "Gaming - Pool Stick"
+    },
+    {
+      "color": "#84846d",
+      "name": "Fabric - Blanco(1)"
+    },
+    {
+      "color": "#000000",
+      "name": "Frame"
+    },
+    {
+      "color": "#a3b5c9",
+      "name": "Glass Top"
+    },
+    {
+      "color": "#000000",
+      "name": "Keyboard Stand"
+    },
+    {
+      "color": "#000000",
+      "name": "Mac-Screen Inner"
+    },
+    {
+      "color": "#b9b9b9",
+      "name": "Mac-Body"
+    },
+    {
+      "color": "#83a2cf",
+      "name": "Mac-Screen"
+    },
+    {
+      "color": "#adadad",
+      "name": "Alumium"
+    },
+    {
+      "color": "#f2f2f2",
+      "name": "Plastic White"
+    },
+    {
+      "color": "#787878",
+      "name": "Retro Coffee Table"
+    },
+    {
+      "color": "#787878",
+      "name": "Retro Coffee Table - Inner Core"
+    },
+    {
+      "color": "#ccad87",
+      "name": "עץ לדק"
+    },
+    {
+      "color": "#111111",
+      "name": "Steel-Offecct-Sofa-Chrome"
+    },
+    {
+      "color": "#800000",
+      "name": "Fabric-Offecct-Sofa-Orange"
+    },
+    {
+      "color": "#800000",
+      "name": "Fabric-Offecct-Sofa-Orange(1)"
+    },
+    {
+      "color": "#000000",
+      "name": "Negro"
+    },
+    {
+      "color": "#ffffff",
+      "name": "Blanco"
+    },
+    {
+      "color": "#ffff00",
+      "name": "Amarillo"
+    },
+    {
+      "color": "#f4f4f4",
+      "name": "Vitreous China-Kohler-0-White"
+    },
+    {
+      "color": "#f4f4f4",
+      "name": "Chrome - Symmons - Polished"
+    },
+    {
+      "color": "#bdbbb9",
+      "name": "Stainless Steel - Symmons - Brushed"
+    },
+    {
+      "color": "#f7ebc9",
+      "name": "Cutlery China - Cream"
+    },
+    {
+      "color": "#3c3c3c",
+      "name": "chrome"
+    },
+    {
+      "color": "#070707",
+      "name": "זכוכית חלבית + טקסטורה"
+    },
+    {
+      "color": "#f4f4f4",
+      "name": "Herman Miller - Finish CD Polished Aluminum"
+    },
+    {
+      "color": "#c0c0c0",
+      "name": "Metal - Aluminium White"
+    },
+    {
+      "color": "#000000",
+      "name": "Lexus ls430 Black Reflective"
+    },
+    {
+      "color": "#5b442b",
+      "name": "Counter Top"
+    },
+    {
+      "color": "#00ff00",
+      "name": "ניון חדש"
+    },
+    {
+      "color": "#dddddd",
+      "name": "Glass_Clear"
+    },
+    {
+      "color": "#701814",
+      "name": "Lager_Dark"
+    },
+    {
+      "color": "#bf1919",
+      "name": "Glass 2"
+    },
+    {
+      "color": "#6b8a67",
+      "name": "STEM"
+    },
+    {
+      "color": "#aa2b33",
+      "name": "FLOWER"
+    },
+    {
+      "color": "#755d4c",
+      "name": "FLOWER 2"
+    },
+    {
+      "color": "#aa2b33",
+      "name": "Red"
+    },
+    {
+      "color": "#f7f7f7",
+      "name": "Metal - Cutlery"
+    },
+    {
+      "color": "#f7f7f7",
+      "name": "Glass - White Transparent"
+    },
+    {
+      "color": "#f7f7f7",
+      "name": "Steel"
+    },
+    {
+      "color": "#efefef",
+      "name": "פח"
+    },
+    {
+      "color": "#287430",
+      "name": "Metal - Paint Finish - Green, Glossy"
+    },
+    {
+      "color": "#626262",
+      "name": "Steel, Paint Finish, Dark Gray, Matte"
+    },
+    {
+      "color": "#614b3e",
+      "name": "Site - Earth"
+    },
+    {
+      "color": "#bfbdbd",
+      "name": "Site - Asphalt"
+    },
+    {
+      "color": "#787878",
+      "name": "Default New Material(10)"
+    },
+    {
+      "color": "#7f7f7f",
+      "name": "Site - Hardcore"
+    },
+    {
+      "color": "#75bfce",
+      "name": "Site - Water"
+    },
+    {
+      "color": "#90713e",
+      "name": "Wood - Timber"
+    },
+    {
+      "color": "#9c8f81",
+      "name": "עץ - תרזה"
+    },
+    {
+      "color": "#9c8f81",
+      "name": "נאון כחול"
+    },
+    {
+      "color": "#e2bf9b",
+      "name": "Stone"
+    },
+    {
+      "color": "#787878",
+      "name": "Lauan, Meranti"
+    },
+    {
+      "color": "#9c7f61",
+      "name": "Maple"
+    },
+    {
+      "color": "#787878",
+      "name": "Mahogany"
+    },
+    {
+      "color": "#f2f2e5",
+      "name": "Ivory"
+    },
+    {
+      "color": "#050505",
+      "name": "Black"
+    },
+    {
+      "color": "#ca9a3a",
+      "name": "Textile - Bamboo Weave"
+    },
+    {
+      "color": "#7f7f7f",
+      "name": "limestone"
+    },
+    {
+      "color": "#673c26",
+      "name": "Teak בריכה"
+    },
+    {
+      "color": "#eae9ea",
+      "name": "Galvanized"
+    },
+    {
+      "color": "#f8d377",
+      "name": "Timber"
+    },
+    {
+      "color": "#cfcfcf",
+      "name": "Metals - Stainless Steel, Polished 1"
+    },
+    {
+      "color": "#008000",
+      "name": "*Blue Pastics"
+    },
+    {
+      "color": "#f9f9f9",
+      "name": "Metal - White powder coated"
+    },
+    {
+      "color": "#fafaef",
+      "name": "DYSON AIRBLADE"
+    },
+    {
+      "color": "#bdbbb9",
+      "name": "Metal - Steel, Polished"
+    },
+    {
+      "color": "#050505",
+      "name": "BUTTONS"
+    },
+    {
+      "color": "#f4f4f4",
+      "name": "Kitchen Bin"
+    },
+    {
+      "color": "#787878",
+      "name": "Kitchen Bin - Lining"
+    },
+    {
+      "color": "#218921",
+      "name": "Plastic, Gray"
+    },
+    {
+      "color": "#4e4e4d",
+      "name": "CFRP"
+    },
+    {
+      "color": "#f9f9f9",
+      "name": "Cabinets"
+    },
+    {
+      "color": "#f9f9f9",
+      "name": "Cabinets - Panel"
+    },
+    {
+      "color": "#393939",
+      "name": "Cabinets - Handles"
+    },
+    {
+      "color": "#111111",
+      "name": "Steel, Chrome Plated"
+    },
+    {
+      "color": "#fcffff",
+      "name": "Glass - Clear, Grey"
+    },
+    {
+      "color": "#91705a",
+      "name": "Wood - Teak"
+    },
+    {
+      "color": "#f4f4f4",
+      "name": "Metal - Aluminum, Brushed"
+    },
+    {
+      "color": "#7e7e7d",
+      "name": "Fabric - Blanco"
+    },
+    {
+      "color": "#000000",
+      "name": "Metal - Kysor Warren - Painted Steel"
+    },
+    {
+      "color": "#7f7f7f",
+      "name": "Frame material"
+    },
+    {
+      "color": "#393939",
+      "name": "Rod Material"
+    },
+    {
+      "color": "#484848",
+      "name": "Wheel Material"
+    },
+    {
+      "color": "#000000",
+      "name": "Herman Miller - Finish BK Black"
+    },
+    {
+      "color": "#edf0f4",
+      "name": "Herman Miller - Glass TR Translucent Clear"
+    },
+    {
+      "color": "#f4f4f4",
+      "name": "Deca CR10 Cromado Metal"
+    },
+    {
+      "color": "#ff0000",
+      "name": "נאון אדום קפיטריה"
+    },
+    {
+      "color": "#f9f9f9",
+      "name": "Porcelaine - Blanche"
+    },
+    {
+      "color": "#685137",
+      "name": "Fabric - Leather Brown"
+    },
+    {
+      "color": "#dae7ef",
+      "name": "Herman Miller - Glass 34 Opal Glaze"
+    },
+    {
+      "color": "#75442d",
+      "name": "Herman Miller - Veneer 2U Light Brown Walnut"
+    },
+    {
+      "color": "#936737",
+      "name": "BOIS"
+    },
+    {
+      "color": "#a3bcf8",
+      "name": "TISSUE"
+    },
+    {
+      "color": "#505050",
+      "name": "עץ אלון"
+    },
+    {
+      "color": "#505050",
+      "name": "עץ אורן"
+    },
+    {
+      "color": "#505050",
+      "name": "רגליות בר"
+    },
+    {
+      "color": "#f7f7ef",
+      "name": "Metal - Paint Finish - Ivory,Glossy"
+    },
+    {
+      "color": "#a2a183",
+      "name": "אבן צהובה קפיטריה(1)"
+    },
+    {
+      "color": "#2d0000",
+      "name": "Coke"
+    },
+    {
+      "color": "#b90012",
+      "name": "Coke Cap side"
+    },
+    {
+      "color": "#750019",
+      "name": "Coke label"
+    },
+    {
+      "color": "#c0c0c0",
+      "name": "Coke Cap Bottom"
+    },
+    {
+      "color": "#787878",
+      "name": "Coke Cap top"
+    },
+    {
+      "color": "#7f7f7f",
+      "name": "Brushed Aluminum"
+    },
+    {
+      "color": "#f7f7f7",
+      "name": "Mיtal - Chrome poli"
+    },
+    {
+      "color": "#f7f7ef",
+      "name": "לוח גבס תקרה"
+    },
+    {
+      "color": "#737278",
+      "name": "זכוכית חלבית - 2"
+    },
+    {
+      "color": "#f4f4f4",
+      "name": "אלומיניום"
+    },
+    {
+      "color": "#000000",
+      "name": "Panel 2"
+    },
+    {
+      "color": "#dae3e0",
+      "name": "זכוכית קפיטריה"
+    },
+    {
+      "color": "#484847",
+      "name": "תמונה לובי(1)"
+    },
+    {
+      "color": "#484847",
+      "name": "תמונה לובי(2)"
+    }
+  ],
+  "files": {
+    "model": "model.glb",
+    "elements": "elements.json"
+  }
+}

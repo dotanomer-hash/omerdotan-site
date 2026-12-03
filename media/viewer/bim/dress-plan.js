@@ -279,6 +279,9 @@
       m.lightMap = own.lightMap; m.lightMapIntensity = own.lightMapIntensity; m.envMapIntensity = 0;
       var o = new T.Mesh(g, m); o.matrixAutoUpdate = false; o.matrix.copy(F.matrixWorld); o.name = 'dress-slab-ceilings'; o.userData.notPack = true; o.userData.dressPlan = true; o.frustumCulled = false; WM.scene.add(o); OV['slab-ceilings'] = o;
       rep.slabCeilings = P.length / 9; })(0); } catch (e) { console.error('[dress] slab ceilings failed', e); }
+    // THE PANORAMA LOOK (2026-12-03, dress-tm.js): plan.tm = the finish of every Revit type, read from his Twinmotion scene; plan.city = the neighbours (dress-city.js)
+    try { if (window.__dressTM && PLAN.tm) rep.tm = window.__dressTM(PLAN); } catch (e) { console.error('[dress] tm failed', e); }
+    try { if (window.__dressCity && PLAN.city) rep.city = window.__dressCity(PLAN); } catch (e) { console.error('[dress] city failed', e); }
     try { if (window.__dressMore && PLAN.more) rep.more = window.__dressMore(PLAN); } catch (e) { console.error('[dress] more failed', e); }
     try { if (window.__dressPatches && PLAN.patches) rep.patches = window.__dressPatches(PLAN); } catch (e) { console.error('[dress] patches failed', e); }
     try { if (window.__dressTVs && PLAN.screens && !PLAN.levelPlans) rep.screens = window.__dressTVs(PLAN, MATS); } catch (e) { console.error('[dress] screens failed', e); }

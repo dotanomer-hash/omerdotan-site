@@ -1,0 +1,2717 @@
+{
+ "version": 1,
+ "made": "2026-12-02",
+ "by": "plan maker: reader facts + specialists' parts",
+ "building": "Soldiers Club: a club for soldiers on leave - a sunken teak deck court under one big glass and louvre canopy, a cafe and a bar on it, a hall with a green roof, classes and offices, a round plaza and lawns outside",
+ "principles": [
+  "Realistic first: real photographed ground, real trees, people doing ordinary things (his words 12-02: \"make it realistic\").",
+  "The canopy lets the sun through: the court and the outdoor spaces under it are half shaded, never dark.",
+  "Light indoors: every room is lit by its own lamps, warm.",
+  "A place to rest between duties: warm, informal, a city cafe - not an institution.",
+  "Trees as an Israeli club garden would have them: a row along the walk, groups on the lawn, shade over the benches."
+ ],
+ "level": "קומת מרתף",
+ "levelY": -2.0,
+ "levelNames": [
+  "קומת מרתף",
+  "קרקע",
+  "קומה א"
+ ],
+ "levelYs": [
+  -2.0,
+  0.0,
+  2.0
+ ],
+ "spaces": [
+  {
+   "number": "קומת מרתף-r1",
+   "name": "space",
+   "level": "קומת מרתף",
+   "pos": [
+    -61.06,
+    -2.0,
+    -27.48
+   ]
+  },
+  {
+   "number": "קומת מרתף-r2",
+   "name": "space",
+   "level": "קומת מרתף",
+   "pos": [
+    -60.76,
+    -2.0,
+    -36.28
+   ]
+  },
+  {
+   "number": "קומת מרתף-r3",
+   "name": "space",
+   "level": "קומת מרתף",
+   "pos": [
+    -60.76,
+    -2.0,
+    -29.38
+   ]
+  },
+  {
+   "number": "קומת מרתף-r4",
+   "name": "space",
+   "level": "קומת מרתף",
+   "pos": [
+    -54.66,
+    -2.0,
+    -20.88
+   ]
+  },
+  {
+   "number": "קומת מרתף-r5",
+   "name": "dining",
+   "level": "קומת מרתף",
+   "pos": [
+    -54.06,
+    -2.0,
+    -36.18
+   ]
+  },
+  {
+   "number": "קומת מרתף-r6",
+   "name": "space",
+   "level": "קומת מרתף",
+   "pos": [
+    -53.06,
+    -2.0,
+    -29.38
+   ]
+  },
+  {
+   "number": "קומת מרתף-r7",
+   "name": "space",
+   "level": "קומת מרתף",
+   "pos": [
+    -49.16,
+    -2.0,
+    -34.68
+   ]
+  },
+  {
+   "number": "קומת מרתף-r8",
+   "name": "bathroom",
+   "level": "קומת מרתף",
+   "pos": [
+    -49.16,
+    -2.0,
+    -16.88
+   ]
+  },
+  {
+   "number": "קומת מרתף-r9",
+   "name": "space",
+   "level": "קומת מרתף",
+   "pos": [
+    -48.96,
+    -2.0,
+    -14.98
+   ]
+  },
+  {
+   "number": "קומת מרתף-r10",
+   "name": "space",
+   "level": "קומת מרתף",
+   "pos": [
+    -46.56,
+    -2.0,
+    -35.08
+   ]
+  },
+  {
+   "number": "קומת מרתף-r11",
+   "name": "space",
+   "level": "קומת מרתף",
+   "pos": [
+    -46.06,
+    -2.0,
+    -16.78
+   ]
+  },
+  {
+   "number": "קומת מרתף-r12",
+   "name": "space",
+   "level": "קומת מרתף",
+   "pos": [
+    -43.46,
+    -2.0,
+    -35.18
+   ]
+  },
+  {
+   "number": "קומת מרתף-r14",
+   "name": "space",
+   "level": "קומת מרתף",
+   "pos": [
+    -31.76,
+    -2.0,
+    -17.18
+   ]
+  },
+  {
+   "number": "קומת מרתף-r15",
+   "name": "kitchen",
+   "level": "קומת מרתף",
+   "pos": [
+    -26.86,
+    -2.0,
+    -16.68
+   ]
+  },
+  {
+   "number": "קומת מרתף-r17",
+   "name": "space",
+   "level": "קומת מרתף",
+   "pos": [
+    -18.36,
+    -2.0,
+    -17.18
+   ]
+  },
+  {
+   "number": "קומת מרתף-r18",
+   "name": "space",
+   "level": "קומת מרתף",
+   "pos": [
+    -18.16,
+    -2.0,
+    -28.88
+   ]
+  },
+  {
+   "number": "קומת מרתף-r20",
+   "name": "space",
+   "level": "קומת מרתף",
+   "pos": [
+    -9.26,
+    -2.0,
+    -40.28
+   ]
+  },
+  {
+   "number": "קומת מרתף-r21",
+   "name": "space",
+   "level": "קומת מרתף",
+   "pos": [
+    -6.46,
+    -2.0,
+    -34.08
+   ]
+  },
+  {
+   "number": "קומת מרתף-r22",
+   "name": "space",
+   "level": "קומת מרתף",
+   "pos": [
+    -6.06,
+    -2.0,
+    -39.98
+   ]
+  },
+  {
+   "number": "קומת מרתף-r23",
+   "name": "space",
+   "level": "קומת מרתף",
+   "pos": [
+    -5.86,
+    -2.0,
+    -17.78
+   ]
+  },
+  {
+   "number": "קומת מרתף-r24",
+   "name": "space",
+   "level": "קומת מרתף",
+   "pos": [
+    -5.36,
+    -2.0,
+    -24.28
+   ]
+  },
+  {
+   "number": "קומת מרתף-p25",
+   "name": "space",
+   "level": "קומת מרתף",
+   "pos": [
+    -59.96,
+    -2.0,
+    -26.68
+   ]
+  },
+  {
+   "number": "קומת מרתף-p26",
+   "name": "space",
+   "level": "קומת מרתף",
+   "pos": [
+    -58.76,
+    -2.0,
+    -25.78
+   ]
+  },
+  {
+   "number": "קומת מרתף-p27",
+   "name": "space",
+   "level": "קומת מרתף",
+   "pos": [
+    -57.56,
+    -2.0,
+    -27.38
+   ]
+  },
+  {
+   "number": "קומת מרתף-p28",
+   "name": "kitchen",
+   "level": "קומת מרתף",
+   "pos": [
+    -55.36,
+    -2.0,
+    -26.88
+   ]
+  },
+  {
+   "number": "קומת מרתף-p30",
+   "name": "space",
+   "level": "קומת מרתף",
+   "pos": [
+    -50.66,
+    -2.0,
+    -29.88
+   ]
+  },
+  {
+   "number": "קומת מרתף-p31",
+   "name": "space",
+   "level": "קומת מרתף",
+   "pos": [
+    -28.36,
+    -2.0,
+    -30.68
+   ]
+  },
+  {
+   "number": "קרקע-p1",
+   "name": "space",
+   "level": "קרקע",
+   "pos": [
+    -62.96,
+    0.0,
+    -36.28
+   ]
+  },
+  {
+   "number": "קומה א-r1",
+   "name": "space",
+   "level": "קומה א",
+   "pos": [
+    -58.26,
+    2.0,
+    -36.58
+   ]
+  },
+  {
+   "number": "קומה א-r2",
+   "name": "space",
+   "level": "קומה א",
+   "pos": [
+    -56.16,
+    2.0,
+    -27.78
+   ]
+  },
+  {
+   "number": "קומה א-r3",
+   "name": "space",
+   "level": "קומה א",
+   "pos": [
+    -55.96,
+    2.0,
+    -23.98
+   ]
+  },
+  {
+   "number": "קומה א-r4",
+   "name": "space",
+   "level": "קומה א",
+   "pos": [
+    -55.76,
+    2.0,
+    -20.18
+   ]
+  },
+  {
+   "number": "קומה א-r5",
+   "name": "space",
+   "level": "קומה א",
+   "pos": [
+    -55.06,
+    2.0,
+    -26.78
+   ]
+  },
+  {
+   "number": "קומה א-r6",
+   "name": "space",
+   "level": "קומה א",
+   "pos": [
+    -54.96,
+    2.0,
+    -24.68
+   ]
+  },
+  {
+   "number": "קומה א-r7",
+   "name": "space",
+   "level": "קומה א",
+   "pos": [
+    -54.76,
+    2.0,
+    -21.08
+   ]
+  },
+  {
+   "number": "קומה א-r8",
+   "name": "space",
+   "level": "קומה א",
+   "pos": [
+    -54.56,
+    2.0,
+    -34.48
+   ]
+  },
+  {
+   "number": "קומה א-r10",
+   "name": "space",
+   "level": "קומה א",
+   "pos": [
+    -53.76,
+    2.0,
+    -23.98
+   ]
+  },
+  {
+   "number": "קומה א-r11",
+   "name": "space",
+   "level": "קומה א",
+   "pos": [
+    -53.56,
+    2.0,
+    -20.18
+   ]
+  },
+  {
+   "number": "קומה א-r12",
+   "name": "space",
+   "level": "קומה א",
+   "pos": [
+    -52.76,
+    2.0,
+    -26.88
+   ]
+  },
+  {
+   "number": "קומה א-r13",
+   "name": "space",
+   "level": "קומה א",
+   "pos": [
+    -52.66,
+    2.0,
+    -24.78
+   ]
+  },
+  {
+   "number": "קומה א-r14",
+   "name": "space",
+   "level": "קומה א",
+   "pos": [
+    -52.46,
+    2.0,
+    -21.18
+   ]
+  },
+  {
+   "number": "קומה א-r15",
+   "name": "space",
+   "level": "קומה א",
+   "pos": [
+    -51.46,
+    2.0,
+    -24.08
+   ]
+  },
+  {
+   "number": "קומה א-r16",
+   "name": "space",
+   "level": "קומה א",
+   "pos": [
+    -51.26,
+    2.0,
+    -20.18
+   ]
+  },
+  {
+   "number": "קומה א-r17",
+   "name": "space",
+   "level": "קומה א",
+   "pos": [
+    -50.56,
+    2.0,
+    -27.58
+   ]
+  },
+  {
+   "number": "קומה א-r18",
+   "name": "space",
+   "level": "קומה א",
+   "pos": [
+    -50.46,
+    2.0,
+    -25.08
+   ]
+  },
+  {
+   "number": "קומה א-r19",
+   "name": "space",
+   "level": "קומה א",
+   "pos": [
+    -50.26,
+    2.0,
+    -21.88
+   ]
+  },
+  {
+   "number": "קומה א-r20",
+   "name": "space",
+   "level": "קומה א",
+   "pos": [
+    -47.06,
+    2.0,
+    -34.88
+   ]
+  },
+  {
+   "number": "קומה א-r21",
+   "name": "office",
+   "level": "קומה א",
+   "pos": [
+    -42.96,
+    2.0,
+    -36.78
+   ]
+  },
+  {
+   "number": "site-soil",
+   "name": "רצפת גינת נוי כניסה",
+   "level": "קומת מרתף",
+   "pos": [
+    -59.66,
+    -2.1,
+    -17.98
+   ]
+  },
+  {
+   "number": "site-paving",
+   "name": "רצפת מעבר נכים",
+   "level": "קומת מרתף",
+   "pos": [
+    -60.76,
+    0.0,
+    -29.28
+   ]
+  },
+  {
+   "number": "site-asphalt",
+   "name": "חנייה",
+   "level": "קומת מרתף",
+   "pos": [
+    -19.06,
+    -0.15,
+    -48.68
+   ]
+  },
+  {
+   "number": "site-asphalt-2",
+   "name": "מדרכה חנייה",
+   "level": "קומת מרתף",
+   "pos": [
+    -43.26,
+    0.0,
+    -43.38
+   ]
+  },
+  {
+   "number": "site-paving-2",
+   "name": "מדרכה חצר אנגלית",
+   "level": "קומת מרתף",
+   "pos": [
+    -6.26,
+    -2.0,
+    -44.48
+   ]
+  },
+  {
+   "number": "site-grass",
+   "name": "דשא חנייה",
+   "level": "קומת מרתף",
+   "pos": [
+    -69.66,
+    0.0,
+    -42.98
+   ]
+  },
+  {
+   "number": "site-paving-3",
+   "name": "רצפה רחבת כניסה לא מקורה",
+   "level": "קומת מרתף",
+   "pos": [
+    -59.76,
+    -2.02,
+    -21.68
+   ]
+  },
+  {
+   "number": "site-wood",
+   "name": "רצפת -200 פרקט",
+   "level": "קומת מרתף",
+   "pos": [
+    -38.96,
+    -2.4,
+    -26.38
+   ]
+  },
+  {
+   "number": "site-floor",
+   "name": "רצפת גפיר מעלית",
+   "level": "קומת מרתף",
+   "pos": [
+    -55.96,
+    -3.5,
+    -29.48
+   ]
+  },
+  {
+   "number": "site-paving-4",
+   "name": "רמפה",
+   "level": "קומת מרתף",
+   "pos": [
+    25.94,
+    3.69,
+    -36.98
+   ]
+  },
+  {
+   "number": "site-paving-5",
+   "name": "רמפה",
+   "level": "קומת מרתף",
+   "pos": [
+    -67.66,
+    0.35,
+    -12.78
+   ]
+  },
+  {
+   "number": "site-grass-2",
+   "name": "דשא חנייה",
+   "level": "קומת מרתף",
+   "pos": [
+    -44.36,
+    0.02,
+    -44.08
+   ]
+  },
+  {
+   "number": "site-grass-3",
+   "name": "דשא חנייה",
+   "level": "קומת מרתף",
+   "pos": [
+    -68.76,
+    0.0,
+    -33.88
+   ]
+  },
+  {
+   "number": "site-soil-2",
+   "name": "פרחים רחבה קדמית",
+   "level": "קומת מרתף",
+   "pos": [
+    -64.76,
+    -0.05,
+    -26.98
+   ]
+  },
+  {
+   "number": "site-paving-6",
+   "name": "שביל גננות",
+   "level": "קומת מרתף",
+   "pos": [
+    11.44,
+    3.65,
+    -45.38
+   ]
+  },
+  {
+   "number": "site-paving-7",
+   "name": "מדרכה מערבית",
+   "level": "קומת מרתף",
+   "pos": [
+    47.84,
+    1.04,
+    -13.78
+   ]
+  },
+  {
+   "number": "site-paving-8",
+   "name": "מדרכת יד לבנים",
+   "level": "קומת מרתף",
+   "pos": [
+    49.84,
+    1.8,
+    -66.18
+   ]
+  },
+  {
+   "number": "site-paving-9",
+   "name": "מדרכת יד לבנים",
+   "level": "קומת מרתף",
+   "pos": [
+    44.04,
+    1.57,
+    -28.98
+   ]
+  },
+  {
+   "number": "site-paving-10",
+   "name": "מדרכת יד לבנים",
+   "level": "קומת מרתף",
+   "pos": [
+    42.64,
+    1.57,
+    -34.18
+   ]
+  },
+  {
+   "number": "site-paving-11",
+   "name": "מדרכת יד לבנים",
+   "level": "קומת מרתף",
+   "pos": [
+    -1.56,
+    2.23,
+    -47.18
+   ]
+  },
+  {
+   "number": "site-soil-3",
+   "name": "קצה מדרגות גינון",
+   "level": "קומת מרתף",
+   "pos": [
+    34.74,
+    3.5,
+    -33.78
+   ]
+  },
+  {
+   "number": "site-soil-4",
+   "name": "אדמת טרסה",
+   "level": "קומת מרתף",
+   "pos": [
+    24.74,
+    4.0,
+    -39.18
+   ]
+  },
+  {
+   "number": "site-floor-2",
+   "name": "רצפת ספסל",
+   "level": "קומת מרתף",
+   "pos": [
+    5.74,
+    4.18,
+    -37.88
+   ]
+  },
+  {
+   "number": "site-floor-3",
+   "name": "רצפת ספסל",
+   "level": "קומת מרתף",
+   "pos": [
+    1.04,
+    4.4,
+    -35.08
+   ]
+  }
+ ],
+ "zones": [
+  {
+   "id": "basement",
+   "name": "Basement - cafe, bar, games, hall",
+   "test": {
+    "yMax": -0.4
+   },
+   "accent": "accent-orange",
+   "family": [
+    "wood-walnut",
+    "wood-oak-light",
+    "steel-dark",
+    "chrome",
+    "fabric-wool-sand",
+    "leather-dark-brown",
+    "stone-top-dark",
+    "felt-green",
+    "copper-aged"
+   ]
+  },
+  {
+   "id": "ground",
+   "name": "Ground - lobby, deck court, lawns",
+   "test": {
+    "yMin": -0.4,
+    "yMax": 1.6
+   },
+   "accent": "accent-sky",
+   "family": [
+    "deck-teak",
+    "stone-jerusalem",
+    "alu-brushed",
+    "glass-railing",
+    "steel-stainless",
+    "wood-ash-pale",
+    "concrete-board",
+    "copper-aged"
+   ]
+  },
+  {
+   "id": "upper",
+   "name": "Upper - offices, classes, gallery",
+   "test": {
+    "yMin": 1.6
+   },
+   "accent": "accent-sage",
+   "family": [
+    "wood-oak-light",
+    "fabric-linen-oat",
+    "alu-brushed",
+    "glass-railing",
+    "leather-brown",
+    "paint-white-warm",
+    "wood-ash-pale"
+   ]
+  },
+  {
+   "id": "rest",
+   "name": "Everything else - canopy, structure, site",
+   "test": {},
+   "accent": "accent-copper",
+   "family": [
+    "alu-brushed",
+    "glass-canopy",
+    "steel-dark",
+    "concrete-board",
+    "copper-aged",
+    "stone-jerusalem"
+   ]
+  }
+ ],
+ "woods": [
+  "wood-oak-light",
+  "wood-walnut",
+  "wood-ash-pale",
+  "deck-teak"
+ ],
+ "materials": [
+  {
+   "id": "stone-jerusalem",
+   "name": "Jerusalem limestone, sawn",
+   "color": "#cbbfa6",
+   "rough": 0.85,
+   "detail": "../bim/bakelib/tex/_made/g_stone.jpg",
+   "detailM": 0.6,
+   "detailMean": 0.5969
+  },
+  {
+   "id": "plaster-ext",
+   "name": "Exterior plaster, off-white",
+   "color": "#dcd6c9",
+   "rough": 0.9
+  },
+  {
+   "id": "concrete-board",
+   "name": "Board-formed concrete",
+   "color": "#9a948b",
+   "rough": 0.8
+  },
+  {
+   "id": "floor-terrazzo",
+   "name": "Warm grey terrazzo floor",
+   "color": "#7d7872",
+   "rough": 0.35,
+   "detail": "../bim/bakelib/tex/_made/g_paving.jpg",
+   "detailM": 1,
+   "tint": "#7d7872",
+   "detailMean": 0.6593
+  },
+  {
+   "id": "tile-wet",
+   "name": "Dark slate wet-room tile",
+   "color": "#5f6460",
+   "rough": 0.5,
+   "detail": "../bim/bakelib/tex/_made/g_paving.jpg",
+   "detailM": 0.3,
+   "detailMean": 0.6593
+  },
+  {
+   "id": "tile-pool",
+   "name": "Pale blue pool tile",
+   "color": "#7fa9b0",
+   "rough": 0.25
+  },
+  {
+   "id": "ceiling-white",
+   "name": "Warm white ceiling",
+   "color": "#e9e7e2",
+   "rough": 0.95
+  },
+  {
+   "id": "deck-teak",
+   "name": "Teak deck boards",
+   "color": "#f1d39b",
+   "rough": 0.7,
+   "detail": "../bim/bakelib/tex/_made/tm_pine.jpg",
+   "detailM": 0.9,
+   "tint": null,
+   "detailMean": 0.7802
+  },
+  {
+   "id": "wood-oak-light",
+   "name": "Light oak joinery",
+   "color": "#c49a62",
+   "rough": 0.6,
+   "detail": "../bim/bakelib/tex/_made/d_whiteoak.jpg",
+   "detailM": 0.9,
+   "detailMean": 0.7833
+  },
+  {
+   "id": "wood-walnut",
+   "name": "Dark walnut",
+   "color": "#6b4733",
+   "rough": 0.5,
+   "detail": "../bim/bakelib/tex/_made/d_walnut.jpg",
+   "detailM": 0.8,
+   "detailMean": 0.7836
+  },
+  {
+   "id": "wood-ash-pale",
+   "name": "Pale ash",
+   "color": "#d0b189",
+   "rough": 0.6,
+   "detail": "../bim/bakelib/tex/_made/d_ash.jpg",
+   "detailM": 0.8,
+   "detailMean": 0.783
+  },
+  {
+   "id": "wood-mahogany",
+   "name": "Mahogany",
+   "color": "#5a3024",
+   "rough": 0.45,
+   "detail": "../bim/bakelib/tex/_made/d_walnut.jpg",
+   "detailM": 0.6,
+   "detailMean": 0.7836
+  },
+  {
+   "id": "alu-brushed",
+   "name": "Brushed aluminium",
+   "color": "#b2b5b7",
+   "rough": 0.3
+  },
+  {
+   "id": "steel-stainless",
+   "name": "Stainless steel, brushed",
+   "color": "#b8bcbe",
+   "rough": 0.22
+  },
+  {
+   "id": "steel-dark",
+   "name": "Dark grey steel",
+   "color": "#3c3f42",
+   "rough": 0.45
+  },
+  {
+   "id": "chrome",
+   "name": "Polished chrome",
+   "color": "#d8dcdf",
+   "rough": 0.07
+  },
+  {
+   "id": "copper-aged",
+   "name": "Copper, lightly aged",
+   "color": "#b57043",
+   "rough": 0.35
+  },
+  {
+   "id": "paint-white-warm",
+   "name": "Warm white paint",
+   "color": "#ece8e0",
+   "rough": 0.85
+  },
+  {
+   "id": "paint-olive",
+   "name": "Olive green paint",
+   "color": "#5c6446",
+   "rough": 0.8
+  },
+  {
+   "id": "paint-red-fire",
+   "name": "Fire red paint",
+   "color": "#a32b23",
+   "rough": 0.6
+  },
+  {
+   "id": "plastic-black",
+   "name": "Black plastic",
+   "color": "#23262a",
+   "rough": 0.5
+  },
+  {
+   "id": "plastic-white",
+   "name": "White plastic",
+   "color": "#ecebe7",
+   "rough": 0.6
+  },
+  {
+   "id": "porcelain-white",
+   "name": "White porcelain",
+   "color": "#f1efe9",
+   "rough": 0.25
+  },
+  {
+   "id": "marble-cream",
+   "name": "Cream marble counter",
+   "color": "#d8d2c4",
+   "rough": 0.25
+  },
+  {
+   "id": "marble-rosso",
+   "name": "Reddish marble",
+   "color": "#a8695b",
+   "rough": 0.3
+  },
+  {
+   "id": "stone-top-dark",
+   "name": "Dark basalt worktop",
+   "color": "#3f4348",
+   "rough": 0.3
+  },
+  {
+   "id": "stone-boulder",
+   "name": "Garden boulder",
+   "color": "#8c8578",
+   "rough": 0.9,
+   "detail": "../bim/bakelib/tex/_made/g_stone.jpg",
+   "detailM": 0.5,
+   "detailMean": 0.5969
+  },
+  {
+   "id": "glass-railing",
+   "name": "Clear glass railing",
+   "color": "#cfe0e2",
+   "rough": 0.05
+  },
+  {
+   "id": "glass-canopy",
+   "name": "Canopy glazing",
+   "color": "#dde9ec",
+   "rough": 0.04
+  },
+  {
+   "id": "glass-louvre",
+   "name": "Louvre glass blade",
+   "color": "#cedfe1",
+   "rough": 0.08
+  },
+  {
+   "id": "glass-top-solid",
+   "name": "Smoked glass top, solid",
+   "color": "#4a5054",
+   "rough": 0.15
+  },
+  {
+   "id": "glass-green",
+   "name": "Bottle green glass",
+   "color": "#2f4a33",
+   "rough": 0.15
+  },
+  {
+   "id": "leather-brown",
+   "name": "Brown leather",
+   "color": "#6f4a33",
+   "rough": 0.45,
+   "detail": "../bim/bakelib/tex/_made/d_leather.jpg",
+   "detailM": 0.5,
+   "detailMean": 0.7551
+  },
+  {
+   "id": "leather-dark-brown",
+   "name": "Dark brown soft leather",
+   "color": "#4a3429",
+   "rough": 0.4,
+   "detail": "../bim/bakelib/tex/_made/d_leather.jpg",
+   "detailM": 0.5,
+   "detailMean": 0.7551
+  },
+  {
+   "id": "fabric-linen-oat",
+   "name": "Oat linen upholstery",
+   "color": "#c8bda8",
+   "rough": 0.9,
+   "detail": "../bim/bakelib/tex/_made/d_linen.jpg",
+   "detailM": 0.4,
+   "detailMean": 0.7591
+  },
+  {
+   "id": "fabric-wool-sand",
+   "name": "Sand wool weave",
+   "color": "#b4a68e",
+   "rough": 0.95,
+   "detail": "../bim/bakelib/tex/_made/d_wool.jpg",
+   "detailM": 0.3,
+   "detailMean": 0.7382
+  },
+  {
+   "id": "fabric-wool-charcoal",
+   "name": "Charcoal wool",
+   "color": "#4c4f55",
+   "rough": 0.95,
+   "detail": "../bim/bakelib/tex/_made/d_wool.jpg",
+   "detailM": 0.3,
+   "detailMean": 0.7382
+  },
+  {
+   "id": "acoustic-felt",
+   "name": "Grey acoustic felt",
+   "color": "#6d7169",
+   "rough": 0.95,
+   "detail": "../bim/bakelib/tex/_made/d_wool.jpg",
+   "detailM": 0.4,
+   "detailMean": 0.7382
+  },
+  {
+   "id": "felt-green",
+   "name": "Pool table felt",
+   "color": "#1f6b3f",
+   "rough": 0.95
+  },
+  {
+   "id": "tt-blue",
+   "name": "Table tennis blue",
+   "color": "#1f4f8c",
+   "rough": 0.55
+  },
+  {
+   "id": "neon-blue",
+   "name": "Blue neon sign",
+   "color": "#4fa8ff",
+   "rough": 0.3
+  },
+  {
+   "id": "light-warm",
+   "name": "Warm light lens",
+   "color": "#fff2d8",
+   "rough": 0.4
+  },
+  {
+   "id": "screen-dark",
+   "name": "Screen glass, off",
+   "color": "#15171a",
+   "rough": 0.12
+  },
+  {
+   "id": "foliage-green",
+   "name": "Plant foliage",
+   "color": "#4e6b36",
+   "rough": 0.9
+  },
+  {
+   "id": "art-mural",
+   "name": "Printed canvas artwork",
+   "color": "#9c5f3a",
+   "rough": 0.9,
+   "detail": "../bim/bakelib/tex/_made/d_linen.jpg",
+   "detailM": 0.6,
+   "detailMean": 0.7591
+  },
+  {
+   "id": "accent-orange",
+   "name": "Burnt orange upholstery",
+   "color": "#ff9340",
+   "rough": 0.9,
+   "detail": "../bim/bakelib/tex/_made/d_wool.jpg",
+   "detailM": 0.25,
+   "detailMean": 0.7382
+  },
+  {
+   "id": "accent-sky",
+   "name": "Sky blue upholstery",
+   "color": "#74b8e0",
+   "rough": 0.9,
+   "detail": "../bim/bakelib/tex/_made/d_linen.jpg",
+   "detailM": 0.3,
+   "detailMean": 0.7591
+  },
+  {
+   "id": "accent-sage",
+   "name": "Sage green upholstery",
+   "color": "#a8bf8e",
+   "rough": 0.9,
+   "detail": "../bim/bakelib/tex/_made/d_wool.jpg",
+   "detailM": 0.3,
+   "detailMean": 0.7382
+  },
+  {
+   "id": "accent-copper",
+   "name": "Copper accent",
+   "color": "#c99a5b",
+   "rough": 0.4
+  },
+  {
+   "id": "soda-brown",
+   "name": "Cola brown",
+   "color": "#4a2a18",
+   "rough": 0.2
+  },
+  {
+   "id": "g-asphalt",
+   "name": "Asphalt (photo)",
+   "color": "#ffffff",
+   "rough": 0.9,
+   "detail": "../bim/bakelib/tex/_made/p_asphalt.jpg",
+   "detailM": 6.0,
+   "detailMean": 1.0
+  },
+  {
+   "id": "g-grass",
+   "name": "Lawn (photo: leafy grass, greened, dry patches)",
+   "color": "#ffffff",
+   "rough": 1,
+   "detail": "../bim/bakelib/tex/_made/p_grass.jpg",
+   "detailM": 8.0,
+   "detailMean": 1.0
+  },
+  {
+   "id": "g-paving",
+   "name": "Interlocking concrete pavers (photo)",
+   "color": "#ffffff",
+   "rough": 0.8,
+   "detail": "../bim/bakelib/tex/_made/p_pavers.jpg",
+   "detailM": 3.84,
+   "detailMean": 1.0
+  },
+  {
+   "id": "g-soil",
+   "name": "Planting soil (photo, watered beds)",
+   "color": "#ffffff",
+   "rough": 0.95,
+   "detail": "../bim/bakelib/tex/_made/p_soil.jpg",
+   "detailM": 6.3,
+   "detailMean": 1.0
+  },
+  {
+   "id": "sc-stone-wall",
+   "name": "Wall - stone cladding (Revit: Block 225x450, Limestone Rustic)",
+   "color": "#9f9179",
+   "rough": 0.9,
+   "detail": "../bim/bakelib/tex/_made/g_revit_block.jpg",
+   "detailM": 1.8,
+   "detailMean": 0.5853
+  },
+  {
+   "id": "sc-stone-brick",
+   "name": "Wall - yellow stone (Revit: Brick 75x225)",
+   "color": "#a2a183",
+   "rough": 0.9,
+   "detail": "../bim/bakelib/tex/_made/g_revit_brick.jpg",
+   "detailM": 1.8,
+   "detailMean": 0.5479
+  },
+  {
+   "id": "ctx-facade",
+   "name": "Neighbour facade - plaster, windows, shutters (made)",
+   "color": "#ffffff",
+   "rough": 0.9,
+   "detail": "../bim/bakelib/tex/_made/p_facade.jpg",
+   "detailM": 9.6,
+   "detailMean": 1.0
+  },
+  {
+   "id": "g-slabs",
+   "name": "Large concrete slabs (photo)",
+   "color": "#ffffff",
+   "rough": 0.85,
+   "detail": "../bim/bakelib/tex/_made/p_slabs.jpg",
+   "detailM": 3.6,
+   "detailMean": 1.0
+  },
+  {
+   "id": "g-road",
+   "name": "Road (drawn fine asphalt)",
+   "color": "#ffffff",
+   "rough": 0.95,
+   "detail": "../bim/bakelib/tex/_made/tm_road2.jpg",
+   "detailM": 5.0,
+   "detailMean": 1.0
+  }
+ ],
+ "rules": [],
+ "shell": [
+  {
+   "cat": "Railings",
+   "typeMatch": "מעקה זכוכית",
+   "paint": "glass-clear",
+   "why": "the railings Revit names glass railing"
+  }
+ ],
+ "start": {
+  "pos": [
+   -40.0,
+   -0.4,
+   -31.0
+  ],
+  "floor": -2.0,
+  "look": [
+   -40.0,
+   -20.0
+  ]
+ },
+ "paintNoLevel": true,
+ "darkFill": 0.55,
+ "colourOnF": true,
+ "ground": {
+  "cats": [
+   "Topography"
+  ],
+  "finishes": [
+   {
+    "ids": [
+     4726240
+    ],
+    "finish": "g-road"
+   },
+   {
+    "match": "",
+    "finish": "g-grass"
+   }
+  ],
+  "site": [
+   {
+    "ids": [
+     286018,
+     2284409,
+     2324762,
+     2359214,
+     2359277,
+     2359312,
+     2359621,
+     2359631,
+     2359641,
+     2404059,
+     2426942,
+     2426958,
+     2426965,
+     2427002,
+     2427009,
+     2427016,
+     2427023,
+     2427030,
+     2427037,
+     2427044,
+     2427051,
+     2427058,
+     2427065,
+     2427072,
+     2427079,
+     2427086,
+     2427093,
+     2427100,
+     2427107,
+     2427114,
+     2427121
+    ],
+    "finish": "g-soil"
+   },
+   {
+    "ids": [
+     295943,
+     627914,
+     708232,
+     2232305,
+     2244609,
+     2294303,
+     2302147,
+     2302629,
+     2310706,
+     2315676,
+     2316552
+    ],
+    "finish": "g-paving"
+   },
+   {
+    "ids": [
+     623571,
+     624613
+    ],
+    "finish": "g-asphalt"
+   },
+   {
+    "ids": [
+     672822,
+     2269496,
+     2282223
+    ],
+    "finish": "g-grass"
+   }
+  ],
+  "decks": [
+   {
+    "ids": [
+     1634088
+    ],
+    "finish": "deck-teak",
+    "why": "deck דק over floor #725484",
+    "light": "court"
+   },
+   {
+    "ids": [
+     167101
+    ],
+    "finish": "g-grass",
+    "why": "the green roof of the hall (Revit roof: gag ulam)"
+   },
+   {
+    "ids": [
+     2244340
+    ],
+    "finish": "g-slabs",
+    "why": "the stone path and round plaza on the green roof"
+   },
+   {
+    "ids": [
+     3075202,
+     3417132
+    ],
+    "finish": "deck-teak",
+    "light": "gallery",
+    "lightOnly": true,
+    "why": "the upper walkway: its own picture of the canopy sun (baked 12-03)"
+   }
+  ],
+  "heightAtCell": true,
+  "steep": "g-slabs",
+  "openLight": [
+   2.6,
+   2.55,
+   2.45
+  ]
+ },
+ "floors": [],
+ "floorDefault": null,
+ "levelPlans": [
+  {
+   "level": "קומת מרתף",
+   "levelY": -2.0,
+   "name": "lower level - court cafe, cafeteria, auditorium, class, games",
+   "objects": [
+    {
+     "item": "wall_clock",
+     "how": "onWall",
+     "height": 2.2,
+     "rooms": [
+      "קומת מרתף-r14",
+      "קומת מרתף-r18",
+      "קומת מרתף-r5"
+     ],
+     "why": "a clock in the cafeteria, the auditorium and the games room"
+    },
+    {
+     "item": "painting",
+     "how": "painting",
+     "height": 1.6,
+     "maxW": 1.2,
+     "maxH": 0.9,
+     "border": 0.04,
+     "frameColor": "#1c1c1c",
+     "rooms": [
+      "קומת מרתף-r14",
+      "קומת מרתף-r5"
+     ],
+     "why": "pictures and posters on the walls of the club rooms"
+    },
+    {
+     "item": "Shelf_01",
+     "how": "byWall",
+     "off": 0.3,
+     "rooms": [
+      "קומת מרתף-r5"
+     ],
+     "why": "a shelf of games in the games room"
+    }
+   ],
+   "more": [
+    {
+     "item": "tea_set_01",
+     "node": "tea_set_01_cup_small_01",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "Seating Resturant"
+      ],
+      "part": "Table Material"
+     },
+     "grid": 4,
+     "skipCentre": true,
+     "why": "cups on the booth tables"
+    },
+    {
+     "item": "croissant",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "Seating Resturant"
+      ],
+      "part": "Table Material"
+     },
+     "every": 2,
+     "skipCentre": true,
+     "why": "a croissant"
+    },
+    {
+     "item": "carrot_cake",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "Seating Resturant"
+      ],
+      "part": "Table Material"
+     },
+     "every": 3,
+     "start": 1,
+     "skipCentre": true,
+     "max": 2,
+     "why": "cake"
+    },
+    {
+     "item": "ceramic_vase_02",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "Seating Resturant"
+      ],
+      "part": "Table Material"
+     },
+     "every": 2,
+     "start": 1,
+     "why": "a small vase"
+    },
+    {
+     "item": "tea_set_01",
+     "node": "tea_set_01_cup_small_01",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "Table - Cafe"
+      ]
+     },
+     "skipCentre": true,
+     "why": "a cup on each cafe table"
+    },
+    {
+     "item": "jug_01",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "שולחן קפיטריה"
+      ],
+      "noLevel": true
+     },
+     "why": "water jugs on the cafeteria counter"
+    },
+    {
+     "item": "wooden_bowl_01",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "שולחן קפיטריה"
+      ],
+      "noLevel": true
+     },
+     "skipCentre": true,
+     "max": 3,
+     "with": [
+      {
+       "item": "food_apple_01",
+       "dx": -0.06,
+       "dz": 0.02,
+       "dy": 0.03
+      },
+      {
+       "item": "lemon",
+       "dx": 0.05,
+       "dz": 0.06,
+       "dy": 0.03
+      },
+      {
+       "item": "food_apple_01",
+       "dx": 0.04,
+       "dz": -0.06,
+       "dy": 0.03,
+       "yaw": 120
+      }
+     ],
+     "why": "fruit bowls on the counter"
+    },
+    {
+     "item": "carrot_cake",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "שולחן קפיטריה"
+      ],
+      "noLevel": true
+     },
+     "skipCentre": true,
+     "max": 2,
+     "why": "cakes on the counter"
+    },
+    {
+     "item": "croissant",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "שולחן קפיטריה"
+      ],
+      "noLevel": true
+     },
+     "grid": 3,
+     "skipCentre": true,
+     "max": 6,
+     "why": "pastries on the counter"
+    },
+    {
+     "item": "food_pears_asian_01",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "משטח מטבח צפוני"
+      ],
+      "noLevel": true
+     },
+     "max": 2,
+     "why": "fruit on the kitchen worktop"
+    },
+    {
+     "item": "wooden_bowl_01",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "משטח מטבח צפוני"
+      ],
+      "noLevel": true
+     },
+     "max": 1,
+     "skipCentre": true,
+     "why": "a bowl on the worktop"
+    },
+    {
+     "item": "chess_set",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "0610 x 0610 x 0610mm"
+      ]
+     },
+     "max": 2,
+     "why": "board games on the small tables of the games rooms"
+    },
+    {
+     "item": "sungka_board",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "0610 x 0610 x 0610mm"
+      ]
+     },
+     "every": 2,
+     "start": 1,
+     "max": 2,
+     "why": "another board game"
+    },
+    {
+     "item": "throw_pillows_01",
+     "node": "throw_pillows_01_pillow02",
+     "scale": 0.62,
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "ספה קפיטריה"
+      ]
+     },
+     "grid": 7,
+     "maxTop": 0.7,
+     "minTop": 0.25,
+     "why": "pillows on the long cafeteria sofa"
+    }
+   ],
+   "people": [
+    {
+     "who": "Military_Male_01__sit_chair",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 95,
+     "why": "the audience in the auditorium (soldiers in uniform among them)"
+    },
+    {
+     "who": "Military_Female_01__sit_chair",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 98,
+     "why": "the audience in the auditorium (soldiers in uniform among them)"
+    },
+    {
+     "who": "Military_Male_02__sit_chair",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 48,
+     "why": "the audience in the auditorium (soldiers in uniform among them)"
+    },
+    {
+     "who": "Male_Adult_10__sit_chair",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 45,
+     "why": "the audience in the auditorium (soldiers in uniform among them)"
+    },
+    {
+     "who": "Military_Male_03__sit_chair",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 91,
+     "why": "the audience in the auditorium (soldiers in uniform among them)"
+    },
+    {
+     "who": "Female_Adult_11__sit_chair",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 94,
+     "why": "the audience in the auditorium (soldiers in uniform among them)"
+    },
+    {
+     "who": "Military_Female_02__sit_chair",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 42,
+     "why": "the audience in the auditorium (soldiers in uniform among them)"
+    },
+    {
+     "who": "Male_Adult_11__sit_chair",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 39,
+     "why": "the audience in the auditorium (soldiers in uniform among them)"
+    },
+    {
+     "who": "Military_Male_04__sit_chair",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 84,
+     "why": "the audience in the auditorium (soldiers in uniform among them)"
+    },
+    {
+     "who": "Female_Adult_09__sit_chair",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 87,
+     "why": "the audience in the auditorium (soldiers in uniform among them)"
+    },
+    {
+     "who": "Female_Adult_12__sit_chair",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 37,
+     "why": "the audience in the auditorium (soldiers in uniform among them)"
+    },
+    {
+     "who": "Male_Adult_07__sit_chair",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 34,
+     "why": "the audience in the auditorium (soldiers in uniform among them)"
+    },
+    {
+     "who": "Male_Adult_12__sit_chair",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 74,
+     "why": "the audience in the auditorium (soldiers in uniform among them)"
+    },
+    {
+     "who": "Female_Adult_13__sit_chair",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 77,
+     "why": "the audience in the auditorium (soldiers in uniform among them)"
+    },
+    {
+     "who": "Male_Adult_14__sit_chair",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 80,
+     "why": "the audience in the auditorium (soldiers in uniform among them)"
+    },
+    {
+     "who": "Business_Male_01__sit_chair",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 30,
+     "why": "the audience in the auditorium (soldiers in uniform among them)"
+    },
+    {
+     "who": "Male_Adult_18__sit_chair",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 27,
+     "why": "the audience in the auditorium (soldiers in uniform among them)"
+    },
+    {
+     "who": "Business_Female_01__sit_chair",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 24,
+     "why": "the audience in the auditorium (soldiers in uniform among them)"
+    },
+    {
+     "who": "Male_Adult_19__sit_chair",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 68,
+     "why": "the audience in the auditorium (soldiers in uniform among them)"
+    },
+    {
+     "who": "Business_Female_02__sit_chair",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 71,
+     "why": "the audience in the auditorium (soldiers in uniform among them)"
+    },
+    {
+     "who": "Business_Male_02__sit_chair",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 23,
+     "why": "the audience in the auditorium (soldiers in uniform among them)"
+    },
+    {
+     "who": "Male_Adult_20__sit_chair",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 20,
+     "why": "the audience in the auditorium (soldiers in uniform among them)"
+    },
+    {
+     "who": "Business_Female_03__sit_chair",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 17,
+     "why": "the audience in the auditorium (soldiers in uniform among them)"
+    },
+    {
+     "who": "Male_Adult_21__sit_chair",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 59,
+     "why": "the audience in the auditorium (soldiers in uniform among them)"
+    },
+    {
+     "who": "Business_Male_03__sit_chair",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 62,
+     "why": "the audience in the auditorium (soldiers in uniform among them)"
+    },
+    {
+     "who": "Business_Female_04__sit_chair",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 65,
+     "why": "the audience in the auditorium (soldiers in uniform among them)"
+    },
+    {
+     "who": "Male_Adult_16__talk",
+     "how": "standAt",
+     "role": "anyone",
+     "room": "קומת מרתף-r18",
+     "why": "the speaker in front of the stage",
+     "at": [
+      -14.66,
+      -31.51
+     ],
+     "face": [
+      -22.0,
+      -31.51
+     ]
+    },
+    {
+     "who": "Military_Male_06__talk",
+     "how": "standAt",
+     "role": "anyone",
+     "room": "קומת מרתף-r18",
+     "why": "an officer by the stage, waiting for his turn (Female_Adult_16 had no usable texture names - drew white)",
+     "at": [
+      -14.96,
+      -34.71
+     ],
+     "face": [
+      -20.0,
+      -34.71
+     ]
+    },
+    {
+     "who": "Male_Adult_15__sit_table",
+     "how": "sitAt",
+     "of": {
+      "name": "430 mm dia"
+     },
+     "set": 0,
+     "why": "at a cafe table on the court"
+    },
+    {
+     "who": "Female_Adult_15__sit_table",
+     "how": "sitAt",
+     "of": {
+      "name": "430 mm dia"
+     },
+     "set": 3,
+     "why": "at a cafe table on the court"
+    },
+    {
+     "who": "Male_Adult_02__sit_table",
+     "how": "sitAt",
+     "of": {
+      "name": "430 mm dia"
+     },
+     "set": 6,
+     "why": "at a cafe table on the court"
+    },
+    {
+     "who": "Female_Adult_02__sit_table",
+     "how": "sitAt",
+     "of": {
+      "name": "430 mm dia"
+     },
+     "set": 8,
+     "why": "at a cafe table on the court"
+    },
+    {
+     "who": "Male_Adult_13__sit_table",
+     "how": "sitAt",
+     "of": {
+      "name": "430 mm dia"
+     },
+     "set": 11,
+     "why": "at a cafe table on the court"
+    },
+    {
+     "who": "Female_Adult_06__sit_table",
+     "how": "sitAt",
+     "of": {
+      "name": "430 mm dia"
+     },
+     "set": 14,
+     "why": "at a cafe table on the court"
+    },
+    {
+     "who": "Female_Adult_01__sit_table",
+     "how": "sitAt",
+     "of": {
+      "name": "430 mm dia"
+     },
+     "set": 16,
+     "why": "at a cafe table on the court"
+    },
+    {
+     "who": "Male_Adult_04__sit_table",
+     "how": "sitAt",
+     "of": {
+      "name": "430 mm dia"
+     },
+     "set": 19,
+     "why": "at a cafe table on the court"
+    },
+    {
+     "who": "Male_Adult_08__sit_table",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 122,
+     "why": "a board game in the games room"
+    },
+    {
+     "who": "Female_Adult_05__sit_table",
+     "how": "sitAt",
+     "of": {
+      "name": "M_Chair-Breuer"
+     },
+     "set": 124,
+     "why": "her move"
+    },
+    {
+     "who": "Male_Adult_17__talk",
+     "how": "standAt",
+     "role": "anyone",
+     "room": "קומת מרתף-r14",
+     "why": "in line at the cafeteria counter",
+     "at": [
+      -38.5,
+      -17.6
+     ],
+     "face": [
+      -38.5,
+      -15.5
+     ]
+    },
+    {
+     "who": "Female_Adult_17__talk",
+     "how": "standAt",
+     "role": "anyone",
+     "room": "קומת מרתף-r14",
+     "why": "choosing at the counter",
+     "at": [
+      -40.7,
+      -17.6
+     ],
+     "face": [
+      -40.7,
+      -15.5
+     ]
+    },
+    {
+     "who": "Chef_Female_01__talk",
+     "how": "standAt",
+     "role": "anyone",
+     "room": "קומת מרתף-r15",
+     "why": "the cook at the kitchen worktop",
+     "at": [
+      -24.8,
+      -16.9
+     ],
+     "face": [
+      -24.8,
+      -15.6
+     ]
+    },
+    {
+     "who": "Male_Adult_03__talk",
+     "how": "standAt",
+     "role": "anyone",
+     "room": "קומת מרתף-r5",
+     "why": "playing pool",
+     "at": [
+      -56.3,
+      -37.37
+     ],
+     "face": [
+      -53.1,
+      -37.37
+     ]
+    },
+    {
+     "who": "Female_Adult_03__talk",
+     "how": "standAt",
+     "role": "anyone",
+     "room": "קומת מרתף-r5",
+     "why": "her turn next",
+     "at": [
+      -52.5,
+      -36.97
+     ],
+     "face": [
+      -55.7,
+      -37.37
+     ]
+    }
+   ]
+  },
+  {
+   "level": "קרקע",
+   "levelY": 0.0,
+   "name": "ground level rooms (lobby, the Revit rooms)",
+   "objects": [
+    {
+     "item": "painting",
+     "how": "painting",
+     "height": 1.5,
+     "maxW": 0.9,
+     "maxH": 0.75,
+     "border": 0.05,
+     "frameColor": "#3a2a1c",
+     "rooms": [
+      "3",
+      "19",
+      "20",
+      "2"
+     ],
+     "why": "pictures in the lobby and the rooms"
+    }
+   ],
+   "more": [],
+   "people": [
+    {
+     "who": "Female_Adult_07__talk",
+     "how": "standAt",
+     "role": "anyone",
+     "room": "3",
+     "why": "the hostess in the lobby"
+    },
+    {
+     "who": "Female_Adult_14__talk",
+     "how": "standAt",
+     "role": "anyone",
+     "room": "2",
+     "why": "table tennis",
+     "at": [
+      -40.58,
+      -38.24
+     ],
+     "face": [
+      -38.47,
+      -38.24
+     ]
+    },
+    {
+     "who": "Male_Adult_05__talk",
+     "how": "standAt",
+     "role": "anyone",
+     "room": "2",
+     "why": "his opponent",
+     "at": [
+      -36.36,
+      -38.24
+     ],
+     "face": [
+      -38.47,
+      -38.24
+     ]
+    }
+   ]
+  },
+  {
+   "level": "קומה א",
+   "levelY": 2.0,
+   "name": "upper level - lounge and office",
+   "objects": [
+    {
+     "item": "painting",
+     "how": "painting",
+     "height": 1.5,
+     "maxW": 1.0,
+     "maxH": 0.8,
+     "border": 0.04,
+     "frameColor": "#2a2a2a",
+     "rooms": [
+      "קומה א-r21",
+      "קומה א-r1"
+     ],
+     "why": "pictures in the office and the lounge"
+    }
+   ],
+   "more": [
+    {
+     "item": "throw_pillows_01",
+     "node": "throw_pillows_01_pillow02",
+     "scale": 0.62,
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "Sylvester"
+      ]
+     },
+     "grid": 5,
+     "maxTop": 0.75,
+     "minTop": 0.25,
+     "why": "a pillow on each sofa"
+    },
+    {
+     "item": "ceramic_vase_04",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "Stylish_Retro_Coffee_Table_16720",
+       "15-3/4H 50W 36D",
+       "0915 x 1830 x 0457mm"
+      ]
+     },
+     "why": "a vase on the coffee tables"
+    },
+    {
+     "item": "book_encyclopedia_set_01",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "1220 x 457 x 356mm 3",
+       "1220 x 457 x 356mm"
+      ]
+     },
+     "max": 2,
+     "why": "books in the lounge"
+    },
+    {
+     "item": "desk_lamp_arm_01",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "1525 x 762mm",
+       "1830mm",
+       "1372mm"
+      ]
+     },
+     "why": "a lamp on each desk"
+    },
+    {
+     "item": "office_notepads",
+     "node": "office_notepads_a4_stack",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "1525 x 762mm",
+       "1830mm",
+       "1372mm"
+      ]
+     },
+     "skipCentre": true,
+     "why": "papers"
+    },
+    {
+     "item": "stationery_supplies",
+     "node": "stationery_supplies_pencilcup",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "1525 x 762mm",
+       "1830mm",
+       "1372mm"
+      ]
+     },
+     "skipCentre": true,
+     "why": "a pencil cup"
+    },
+    {
+     "item": "binder_notebook",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "1830mm",
+       "1372mm"
+      ]
+     },
+     "skipCentre": true,
+     "max": 3,
+     "why": "binders on the office desks"
+    }
+   ],
+   "people": []
+  }
+ ],
+ "roles": {
+  "anyone": [
+   ""
+  ]
+ },
+ "peopleMove": true,
+ "shine": {
+  "maxRough": 0.5,
+  "env": 1.0,
+  "metalEnv": 1.2,
+  "delay": 7500,
+  "glassRoom": 0.35,
+  "probe": [
+   -18.16,
+   -0.4,
+   -28.88
+  ]
+ },
+ "outdoor": [
+  {
+   "item": "island_tree_01",
+   "at": [
+    [
+     -55,
+     -7.7
+    ],
+    [
+     -25,
+     -8.9
+    ],
+    [
+     5,
+     -10.1
+    ],
+    [
+     -8,
+     8
+    ],
+    [
+     30,
+     6
+    ]
+   ],
+   "on": [
+    "g-grass"
+   ],
+   "scaleMin": 1.65,
+   "scaleMax": 1.85,
+   "foot": 0.05,
+   "sink": 0.06,
+   "keep": 0.3,
+   "apart": -9,
+   "seed": 1,
+   "why": "the big shade trees, 8-9 m (run 2: the jacaranda model is sparse shards - it read as a dead tree)"
+  },
+  {
+   "item": "island_tree_01",
+   "at": [
+    [
+     -45,
+     -8.1
+    ],
+    [
+     -35,
+     -8.5
+    ],
+    [
+     -15,
+     -9.3
+    ],
+    [
+     -5,
+     -9.7
+    ],
+    [
+     15,
+     -10.5
+    ],
+    [
+     -62,
+     4
+    ],
+    [
+     -55,
+     9
+    ],
+    [
+     -48,
+     3
+    ],
+    [
+     -33,
+     6
+    ],
+    [
+     -27,
+     11
+    ],
+    [
+     -15,
+     3
+    ],
+    [
+     4,
+     2
+    ],
+    [
+     10,
+     9
+    ],
+    [
+     22,
+     0
+    ],
+    [
+     -70,
+     14
+    ],
+    [
+     -40,
+     15
+    ],
+    [
+     15,
+     16
+    ]
+   ],
+   "on": [
+    "g-grass"
+   ],
+   "scaleMin": 1.15,
+   "scaleMax": 1.5,
+   "foot": 0.06,
+   "sink": 0.06,
+   "keep": 0.3,
+   "apart": -9,
+   "seed": 2,
+   "why": "the street row between the jacarandas + groups on the south lawn"
+  },
+  {
+   "item": "island_tree_02",
+   "at": [
+    [
+     -69.7,
+     -43.0
+    ],
+    [
+     -44.4,
+     -44.1
+    ],
+    [
+     -68.8,
+     -33.9
+    ],
+    [
+     -80,
+     -15
+    ],
+    [
+     -80,
+     -30
+    ],
+    [
+     -80,
+     -45
+    ]
+   ],
+   "on": [
+    "g-grass"
+   ],
+   "scaleMin": 1.2,
+   "scaleMax": 1.4,
+   "foot": 0.06,
+   "sink": 0.06,
+   "keep": 0.3,
+   "apart": -9,
+   "seed": 3,
+   "why": "shade trees on the parking lawns and along the west lawn"
+  },
+  {
+   "item": "island_tree_02",
+   "at": [
+    [
+     24,
+     -56
+    ],
+    [
+     37,
+     -52
+    ],
+    [
+     28,
+     -20
+    ],
+    [
+     18,
+     -17
+    ],
+    [
+     40,
+     -32
+    ]
+   ],
+   "on": [
+    "g-grass",
+    "g-soil"
+   ],
+   "scaleMin": 1.4,
+   "scaleMax": 1.7,
+   "foot": 0.06,
+   "sink": 0.06,
+   "keep": 0.3,
+   "apart": -9,
+   "seed": 4,
+   "why": "smaller trees in the east garden around the amphitheatre benches (island_tree_03 showed a blue root tangle - 12-02)"
+  },
+  {
+   "item": "shrub_02",
+   "nodes": [
+    "shrub_02_a",
+    "shrub_02_b",
+    "shrub_02_c",
+    "shrub_02_d"
+   ],
+   "count": 40,
+   "on": [
+    "g-grass",
+    "g-soil"
+   ],
+   "scaleMin": 0.7,
+   "scaleMax": 1.2,
+   "apart": 2.0,
+   "keep": 1.0,
+   "within": 8,
+   "seed": 6,
+   "why": "shrubs along the building: green at eye height"
+  },
+  {
+   "item": "fern_02",
+   "nodes": [
+    "fern_02_b",
+    "fern_02_c",
+    "fern_02_a"
+   ],
+   "count": 24,
+   "on": [
+    "g-grass",
+    "g-soil"
+   ],
+   "scaleMin": 0.8,
+   "scaleMax": 1.2,
+   "apart": 0.5,
+   "keep": 0.5,
+   "within": 2.5,
+   "seed": 12,
+   "why": "ferns in the shade right by the walls"
+  },
+  {
+   "item": "street_lamp_01",
+   "at": [
+    [
+     -55,
+     -3.85
+    ],
+    [
+     -40,
+     -4.9
+    ],
+    [
+     -25,
+     -5.95
+    ],
+    [
+     -10,
+     -7.0
+    ],
+    [
+     5,
+     -8.05
+    ],
+    [
+     20,
+     -9.1
+    ],
+    [
+     35,
+     -10.15
+    ]
+   ],
+   "on": [
+    "g-grass",
+    "g-paving"
+   ],
+   "scaleMin": 1,
+   "scaleMax": 1,
+   "foot": 0.2,
+   "keep": 0.3,
+   "apart": -9,
+   "seed": 16,
+   "why": "lamps along the ring walk, 15 m apart"
+  },
+  {
+   "item": "modular_street_seating",
+   "at": [
+    [
+     -47,
+     -0.61
+    ],
+    [
+     -18,
+     -2.64
+    ],
+    [
+     12,
+     -4.74
+    ]
+   ],
+   "yaw": 0,
+   "on": [
+    "g-grass"
+   ],
+   "scaleMin": 1,
+   "scaleMax": 1,
+   "foot": 0.3,
+   "keep": 0.3,
+   "apart": -9,
+   "seed": 17,
+   "why": "benches on the lawn side of the walk (12-02: the red painted bench read as a toy - modern street seating)"
+  },
+  {
+   "item": "metal_trash_can",
+   "node": "metal_trash_can",
+   "at": [
+    [
+     -50,
+     -0.9
+    ],
+    [
+     -21,
+     -2.93
+    ],
+    [
+     9,
+     -5.03
+    ]
+   ],
+   "on": [
+    "g-grass",
+    "g-paving"
+   ],
+   "scaleMin": 1,
+   "scaleMax": 1,
+   "foot": 0.5,
+   "keep": 0.15,
+   "apart": -9,
+   "seed": 18,
+   "why": "a bin by each bench"
+  }
+ ],
+ "screens": {
+  "wallTV": "42\"",
+  "monitor": "-",
+  "screenPart": "(none)",
+  "glow": 0.9,
+  "reels": [
+   "bakelib/tv/soldiers_club.mp4",
+   "bakelib/tv/site_hero.mp4"
+  ],
+  "reelRooms": [
+   ""
+  ],
+  "greeting": "Welcome to the Soldiers Club",
+  "activities": [
+   [
+    900,
+    "Coffee"
+   ],
+   [
+    1100,
+    "Lecture"
+   ],
+   [
+    1300,
+    "Lunch"
+   ],
+   [
+    1500,
+    "Games"
+   ],
+   [
+    1900,
+    "Film night"
+   ]
+  ],
+  "projectors": [
+   {
+    "level": "קומת מרתף",
+    "from": [
+     -12.07,
+     -31.51
+    ],
+    "toward": [
+     -22.0,
+     -31.51
+    ],
+    "y": 2.6,
+    "w": 4.8,
+    "h": 2.7,
+    "why": "the auditorium screen on the wall behind the stage, playing the club reel"
+   }
+  ]
+ },
+ "bareWalls": [
+  [
+   -64.5,
+   -60.1,
+   -52.65,
+   -61.14,
+   -2.0,
+   12.0
+  ],
+  [
+   -38.75,
+   -61.83,
+   -35.24,
+   -61.83,
+   -2.0,
+   9.0
+  ],
+  [
+   -35.04,
+   -60.8,
+   -30.95,
+   -60.8,
+   -2.0,
+   9.0
+  ]
+ ],
+ "tm": "bakelib/tm_soldiers.json",
+ "city": "bakelib/city_soldiers"
+}

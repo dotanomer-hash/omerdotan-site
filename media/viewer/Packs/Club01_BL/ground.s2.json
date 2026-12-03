@@ -1,0 +1,18 @@
+{
+ "file": "ground.s2.png",
+ "scale": 1.5706377089496852,
+ "exposure": 2.3,
+ "encode": "srgbK",
+ "box": [
+  -130.0,
+  -110.0,
+  90.0,
+  70.0
+ ],
+ "px": 4096,
+ "cats": [
+  "Topography"
+ ],
+ "texels": 16777216,
+ "made": "2026-12-03T01:58"
+}

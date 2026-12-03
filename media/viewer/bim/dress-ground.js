@@ -32,25 +32,29 @@
     var noTerrain = Array.isArray(G.cats) && !G.cats.length;
     if (Q && !noTerrain) { var res = Q.ask('ground_finish', { given: { has_ground: nTri, has_light: !!lm }, all: true }, {}); if (!res.ok) { Q.refuse('the ground', 'ground_finish', 'the site', 1, {}, res); out.refused = res.failed; return out; } Q.record('the ground', 'the site', res, [0, 0, 0]); }
     if (lm) { ltex = new T.TextureLoader().load(base + lm.file + '?v=' + Date.now()); ltex.flipY = false; ltex.colorSpace = T.SRGBColorSpace; ltex.channel = 1; ltex.wrapS = ltex.wrapT = T.ClampToEdgeWrapping; ltex.generateMipmaps = true; out.light = true; }
+    // G.openLight = [r, g, b]: the ground outside the baked picture takes the light of open ground (it was black to the horizon)
+    function openLight(m, c) { var ob = m.onBeforeCompile, ok = m.customProgramCacheKey; m.onBeforeCompile = function (sh, r) { if (ob) ob.call(m, sh, r); sh.fragmentShader = sh.fragmentShader.replace('#include <lights_fragment_maps>', '#include <lights_fragment_maps>\n#ifdef USE_LIGHTMAP\n { vec2 oq = abs(vLightMapUv - 0.5); float ol = max(irradiance.r, irradiance.g); float ow = max(smoothstep(0.485, 0.498, max(oq.x, oq.y)), 1.0 - smoothstep(0.02, 0.12, ol)); irradiance = mix(irradiance, vec3(' + c.map(function (v) { return (+v).toFixed(3); }).join(',') + '), ow); }\n#endif'); }; m.customProgramCacheKey = function () { return (ok ? ok.call(m) : '') + 'open'; }; }
     var H = [], HF = [];                                       // every ground triangle + its finish, for the height under a point
     (G.cats || ['Topography']).forEach(function (cat) {
       var mesh = WM.pack.meshes.get(cat); if (!mesh) return; var pos = mesh.geometry.getAttribute('position'), idx = mesh.geometry.getIndex(), by = {};
       WM.pack.elements.forEach(function (el) { if (el.mesh !== cat) return; var t = el.triStart;
-        function fin(name) { for (var i = 0; i < G.finishes.length; i++) if (new RegExp(G.finishes[i].match, 'i').test(name || '')) return G.finishes[i]; return G.finishes[G.finishes.length - 1]; }
+        function fin(name) { for (var i = 0; i < G.finishes.length; i++) if (G.finishes[i].ids && G.finishes[i].ids.indexOf(el.id) >= 0) return G.finishes[i]; for (i = 0; i < G.finishes.length; i++) if (!G.finishes[i].ids && new RegExp(G.finishes[i].match, 'i').test(name || '')) return G.finishes[i]; return G.finishes[G.finishes.length - 1]; }
         var runs = el.mats && el.mats.length ? el.mats : [[el.triCount, -1]];
         runs.forEach(function (r) { var f = fin(r[1] >= 0 ? (MATS[r[1]] || {}).name : ''), b = by[f.finish] || (by[f.finish] = { f: f, P: [], U1: [], U0: [] });
           for (var j = 0; j < r[0]; j++) { var v = [0, 1, 2].map(function (k) { var i = idx ? idx.getX((t + j) * 3 + k) : (t + j) * 3 + k; return [pos.getX(i), pos.getY(i), pos.getZ(i)]; });
             var up = (v[1][2] - v[0][2]) * (v[2][0] - v[0][0]) - (v[1][0] - v[0][0]) * (v[2][2] - v[0][2]); if (up < 0) { var s = v[1]; v[1] = v[2]; v[2] = s; }   // every ground triangle faces up
             H.push(v[0][0], v[0][1], v[0][2], v[1][0], v[1][1], v[1][2], v[2][0], v[2][1], v[2][2]); HF.push(f.finish);
+            // G.steep: the steep sides of a terrain (the edge of a raised garden) are a stone kerb, not stretched grass
+            var b = by[f.finish], stp = false; if (G.steep) { var ex = v[1][0] - v[0][0], ey = v[1][1] - v[0][1], ez = v[1][2] - v[0][2], gx = v[2][0] - v[0][0], gy2 = v[2][1] - v[0][1], gz = v[2][2] - v[0][2], nx = ey * gz - ez * gy2, ny = ez * gx - ex * gz, nz = ex * gy2 - ey * gx; stp = Math.abs(ny) / (Math.hypot(nx, ny, nz) || 1) < 0.55; if (stp) b = by[G.steep] || (by[G.steep] = { f: { finish: G.steep }, P: [], U1: [], U0: [] }); }
             v.forEach(function (p) { b.P.push(p[0], p[1] + (f.lift || 0), p[2]); var tm = f.texM || 2, a = (f.turn || 0) * Math.PI / 180, c = Math.cos(a), sn = Math.sin(a);
-              b.U0.push((p[0] * c + p[2] * sn) / tm, (-p[0] * sn + p[2] * c) / tm);
+              if (stp) b.U0.push((p[0] + p[2]) / tm, p[1] / tm); else b.U0.push((p[0] * c + p[2] * sn) / tm, (-p[0] * sn + p[2] * c) / tm);
               if (lm) b.U1.push((p[0] - lm.box[0]) / (lm.box[2] - lm.box[0]), (p[2] - lm.box[1]) / (lm.box[3] - lm.box[1])); else b.U1.push(0.5, 0.5); }); }
           t += r[0]; }); });
       Object.keys(by).forEach(function (id) { var b = by[id], pm = (PLAN.materials || []).filter(function (m) { return m.id === id; })[0] || {}, ge = new T.BufferGeometry();
         ge.setAttribute('position', new T.BufferAttribute(new Float32Array(b.P), 3)); ge.setAttribute('uv', new T.BufferAttribute(new Float32Array(b.U0), 2)); ge.setAttribute('uv1', new T.BufferAttribute(new Float32Array(b.U1), 2)); ge.computeVertexNormals();
         // the paint system's own material (the plan's colour over its detail picture, laid by the world's x / y / z); '~p' = this copy's own
         var m = window.WMPaint.materialFor(id + '~p'); m.side = T.DoubleSide;
-        if (ltex) { m.lightMap = ltex; m.lightMapIntensity = lm.scale * lm.exposure; m.envMapIntensity = 0; if ('specularIntensity' in m) m.specularIntensity = 0; } m.needsUpdate = true;
+        if (ltex) { m.lightMap = ltex; m.lightMapIntensity = lm.scale * lm.exposure; m.envMapIntensity = 0; if ('specularIntensity' in m) m.specularIntensity = 0; } m.needsUpdate = true; if (G.openLight && ltex) openLight(m, G.openLight);
         var o = new T.Mesh(ge, m); o.name = 'dress-ground:' + cat + ':' + id; o.userData.notPack = true; o.userData.dressPlan = true; o.frustumCulled = false; o.matrixAutoUpdate = false; o.matrix.copy(mesh.matrixWorld); WM.scene.add(o);
         out.made.push({ cat: cat, finish: id, tris: b.P.length / 9 }); });
       mesh.visible = false; mesh.userData.dressHidden = true;       // the copy is shown in its place (a switch, never a change of the pack)
@@ -109,8 +113,10 @@
     // DECKS (2026-12-02, the Soldiers Club court): a walking surface modelled as a Generic Model (the teak deck 'דק') lies
     // 0.4 m over the outdoor floor the reader found under it. plan.ground.decks = [{ ids, finish }] - its upward faces join the
     // ground, so a person or a plant on the court stands ON the deck, not in it. Nothing is painted here (the rules paint it).
-    window.__dressDeckIds = []; (G.decks || []).forEach(function (dk) { window.__dressDeckIds = window.__dressDeckIds.concat(dk.ids); });   // the indoor floor map takes them too (dress-questions.js)
-    (G.decks || []).forEach(function (dk) { WM.pack.elements.forEach(function (el) { if (dk.ids.indexOf(el.id) < 0) return; var mesh = WM.pack.meshes.get(el.mesh); if (!mesh) return;
+    window.__dressDeckIds = []; (G.decks || []).forEach(function (dk) { if (!dk.lightOnly) window.__dressDeckIds = window.__dressDeckIds.concat(dk.ids); });   // the indoor floor map takes them too (dress-questions.js)
+    // 12-03 (his "i stuck behind doors cant move"): the WALKER stands on a deck too and never bumps into it (engine: WM.extraFloorIds)
+    if (window.__dressDeckIds.length) { WM.extraFloorIds = new Set(window.__dressDeckIds); if (WM.__resetColliders) WM.__resetColliders(); }
+    (G.decks || []).forEach(function (dk) { if (dk.lightOnly) return; WM.pack.elements.forEach(function (el) { if (dk.ids.indexOf(el.id) < 0) return; var mesh = WM.pack.meshes.get(el.mesh); if (!mesh) return;
       var dp = mesh.geometry.getAttribute('position'), di = mesh.geometry.getIndex();
       for (var t = el.triStart; t < el.triStart + el.triCount; t++) { var v = [0, 1, 2].map(function (k) { var vi = di ? di.getX(t * 3 + k) : t * 3 + k; return [dp.getX(vi), dp.getY(vi), dp.getZ(vi)]; });
         var n0 = (v[1][1] - v[0][1]) * (v[2][2] - v[0][2]) - (v[1][2] - v[0][2]) * (v[2][1] - v[0][1]), n1 = (v[1][2] - v[0][2]) * (v[2][0] - v[0][0]) - (v[1][0] - v[0][0]) * (v[2][2] - v[0][2]), n2 = (v[1][0] - v[0][0]) * (v[2][1] - v[0][1]) - (v[1][1] - v[0][1]) * (v[2][0] - v[0][0]);

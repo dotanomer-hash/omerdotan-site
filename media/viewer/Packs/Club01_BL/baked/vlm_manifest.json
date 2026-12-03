@@ -1,0 +1,68 @@
+{
+ "Curtain Panels": {
+  "verts": 6432,
+  "file": "vlm_Curtain_Panels_s2.bin",
+  "maxIrradiance": 1.582,
+  "exp": 4.0
+ },
+ "Curtain Wall Mullions": {
+  "verts": 12362,
+  "file": "vlm_Curtain_Wall_Mullions_s2.bin",
+  "maxIrradiance": 3.645,
+  "exp": 2.3
+ },
+ "Doors": {
+  "verts": 32078,
+  "file": "vlm_Doors_s2.bin",
+  "maxIrradiance": 2.69,
+  "exp": 2.3
+ },
+ "Furniture": {
+  "verts": 716551,
+  "file": "vlm_Furniture_s2.bin",
+  "maxIrradiance": 2.434,
+  "exp": 2.3
+ },
+ "Generic Models": {
+  "verts": 386691,
+  "file": "vlm_Generic_Models_s2.bin",
+  "maxIrradiance": 4.031,
+  "exp": 2.3
+ },
+ "Plumbing Fixtures": {
+  "verts": 137926,
+  "file": "vlm_Plumbing_Fixtures_s2.bin",
+  "maxIrradiance": 1.741,
+  "exp": 2.3
+ },
+ "Railings": {
+  "verts": 3816,
+  "file": "vlm_Railings_s2.bin",
+  "maxIrradiance": 1.855,
+  "exp": 2.3
+ },
+ "Site": {
+  "verts": 29895,
+  "file": "vlm_Site_s2.bin",
+  "maxIrradiance": 2.043,
+  "exp": 2.3
+ },
+ "Specialty Equipment": {
+  "verts": 36610,
+  "file": "vlm_Specialty_Equipment_s2.bin",
+  "maxIrradiance": 1.896,
+  "exp": 2.3
+ },
+ "Topography": {
+  "verts": 4930,
+  "file": "vlm_Topography_s2.bin",
+  "maxIrradiance": 1.812,
+  "exp": 2.3
+ },
+ "Windows": {
+  "verts": 2280,
+  "file": "vlm_Windows_s2.bin",
+  "maxIrradiance": 1.694,
+  "exp": 4.0
+ }
+}
