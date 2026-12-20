@@ -46,6 +46,526 @@
   html body section.pipesec{overflow:clip}
 }
 </style>
+<style>
+
+/* The pitch clip's styles live HERE, not in oymer-pairs.css: a cached old stylesheet hid the
+   play button behind the video (2026-10-04). Page and styles now always arrive together. */
+/* The pitch clip's card is NOT cut at the corners (his call 2026-10-14): the shared .oyl-panel
+   clips 22px off two corners; on this page the clip matches the other cards - 12px round
+   corners, measured on the How-it-works shots. The DM / Viewer / Studio cards keep their cut. */
+.oylp .oyl-panel.oyl-clip{clip-path:none;border-radius:12px;overflow:hidden}
+/* ---- one wide clip panel (Family Creator pitch, 2026-10-04) - plays with controls, so no sweep over it ---- */
+.oylp .oyl-stack .oyl-panel.oyl-clip{width:min(1100px,100%)}
+.oylp .oyl-stack .oyl-clip+.oyl-clip{margin-top:56px}
+.oylp .oyl-clip:hover{transform:none}
+.oylp .oyl-clip .oyl-media{aspect-ratio:1920/1040;border-bottom:0}
+.oylp .oyl-clip .oyl-media::after{display:none}
+.oylp .oyl-clip .oyl-media video{object-fit:contain}
+.oylp .oyl-play{position:absolute;inset:0;z-index:3;display:flex;flex-direction:column;align-items:center;
+  justify-content:center;border:0;margin:0;background:transparent;cursor:pointer;
+  color:#fff;font:inherit}
+.oylp .oyl-play__ring{display:grid;place-items:center;width:92px;height:92px;border-radius:50%;
+  background:rgba(12,24,43,.72);border:2px solid #02f2ff;
+  box-shadow:0 0 26px rgba(2,242,255,.45),inset 0 0 14px rgba(2,242,255,.18);
+  transition:transform .2s ease,box-shadow .2s ease}
+.oylp .oyl-play__ring svg{width:40px;height:40px;fill:#fff;margin-inline-start:6px}
+.oylp .oyl-play:hover .oyl-play__ring,.oylp .oyl-play:focus-visible .oyl-play__ring{transform:scale(1.08);
+  box-shadow:0 0 40px rgba(2,242,255,.7),inset 0 0 14px rgba(2,242,255,.25)}
+.oylp .oyl-play:focus-visible{outline:none}
+.oylp .oyl-clip .is-playing .oyl-play{display:none}
+/* the new clip carries its caption band (the bottom 164/1040 of the frame = 8.54% of the width): the play ring sits in it */
+.oylp .oyl-clip--band .oyl-play{justify-content:flex-end;padding-bottom:calc(4.27% - 30px)}
+.oylp .oyl-clip--band .oyl-play__ring{width:60px;height:60px}
+.oylp .oyl-clip--band .oyl-play__ring svg{width:26px;height:26px;margin-inline-start:4px}
+@media (max-width:640px){.oylp .oyl-clip--band .oyl-play{padding-bottom:calc(4.27% - 20px)}.oylp .oyl-clip--band .oyl-play__ring{width:40px;height:40px}.oylp .oyl-clip--band .oyl-play__ring svg{width:18px;height:18px}}
+@media (max-width:640px){.oylp .oyl-play__ring{width:64px;height:64px}.oylp .oyl-play__ring svg{width:28px;height:28px}}
+
+/* ================= MOCKUP 2026-10-13: How it works + the catalogue (English, v2 layout) =================
+   ONE grid for every step: [rail 56] [text 5fr] [media 7fr]. Every main shot 16:9, every thumb 16:10.
+   Spacing scale: 4 8 12 16 24 32 48 64 96. Container = the site's 1180 + 28 gutter. */
+.fch{--fc:#4f7dff;--fcd:#2c52c4;--fcs:#eef2ff;--or:#c2560a;--line:#e6e2f0;--panel:#fff;
+  background:var(--ground);padding:96px 0 32px;color:var(--body)}
+/* the same box as the clips above: .inner 1180 - 2x28 gutter, clip min(1100px,100%) centred */
+.fch .wrap{max-width:1156px;margin:0 auto;padding:0 28px}
+.fch ::selection{background:#d9e3ff;color:#181329}
+
+/* section intro - left, on the text column's line */
+.fch-intro{margin-bottom:48px}
+.fch-intro>div{max-width:720px}
+.fch-intro h2{font:800 clamp(32px,3.4vw,46px)/1.12 "Rubik","Heebo",sans-serif;letter-spacing:-.02em;color:var(--ink);margin:0 0 16px;text-wrap:balance}
+.fch-intro p{font-size:18px;line-height:1.65;margin:0;max-width:62ch}
+
+
+/* one step */
+.fstep{display:grid;grid-template-columns:44px minmax(0,5fr) minmax(0,7fr);column-gap:52px;
+  padding:64px 0;scroll-margin-top:150px;position:relative}
+.frail{position:relative;display:flex;justify-content:center}
+.frail::before{content:"";position:absolute;top:0;bottom:-64px;left:50%;width:1px;background:var(--line);transform:translateX(-.5px)}
+.fstep:first-of-type .frail::before{top:22px}
+.fstep:last-of-type .frail::before{bottom:auto;height:22px}
+.frail b{position:relative;display:grid;place-items:center;width:44px;height:44px;border-radius:50%;
+  background:var(--panel);border:1.5px solid var(--fc);color:var(--fcd);font:700 16px/1 "Rubik",sans-serif;
+  font-variant-numeric:tabular-nums;box-shadow:0 0 0 6px var(--ground)}
+.ftext{min-width:0}
+.ftext h3{font:800 clamp(24px,2.3vw,30px)/1.2 "Rubik","Heebo",sans-serif;letter-spacing:-.015em;color:var(--ink);
+  margin:6px 0 12px;text-wrap:balance}
+.ftext>p{font-size:17px;line-height:1.7;margin:0 0 24px;max-width:56ch}
+.ftext>p:last-child{margin-bottom:0}
+.code{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace;font-size:.92em;color:var(--ink);
+  background:#f1eff7;border-radius:5px;padding:1px 6px}
+
+/* media column: stays in view while the text scrolls */
+.fmedia{min-width:0;position:sticky;top:160px;align-self:start;display:grid;gap:12px}
+.shot{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  box-shadow:0 1px 2px rgba(24,19,41,.04),0 18px 40px -22px rgba(24,19,41,.28)}
+.shot img,.shot video{display:block;width:100%;height:auto;background:#f1eff7}
+/* every screen is shown whole, at its own shape - never cropped to a box (his rule 10-13) */
+.shot figcaption{font-size:14px;line-height:1.45;color:var(--body);padding:10px 14px;border-top:1px solid var(--line)}
+.thumbs{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.thumbs .shot img{aspect-ratio:16/10}
+.thumbs .shot figcaption{font-size:13px;padding:8px 12px}
+
+/* the one framed list every detail block uses */
+.dlist{margin:0;padding:0;list-style:none;background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.dlist>li{padding:14px 16px;border-top:1px solid var(--line)}
+.dlist>li:first-child{border-top:0}
+.dlist h4{font:700 15px/1.3 "Rubik","Heebo",sans-serif;color:var(--ink);margin:0 0 4px}
+.dlist p{font-size:14.5px;line-height:1.55;margin:0}
+
+/* step 1 - prompt ladder */
+.ladder>li{display:grid;grid-template-columns:104px minmax(0,1fr);column-gap:16px;align-items:baseline}
+.ladder .lv{font:700 12px/1.4 "Rubik",sans-serif;letter-spacing:.04em;text-transform:uppercase;color:var(--fcd)}
+.ladder q{quotes:none;font:500 14px/1.55 ui-monospace,"Cascadia Mono",Consolas,monospace;color:var(--ink)}
+.ladder small{grid-column:2;display:block;font-size:13px;line-height:1.5;color:var(--body);margin-top:4px}
+.ladder .pro{background:var(--fcs)}
+
+/* step 2 - attach list with a thumbnail */
+.attach>li{display:grid;grid-template-columns:88px minmax(0,1fr);column-gap:14px;align-items:center}
+.attach img,.attach .rfa{width:88px;aspect-ratio:4/3;border-radius:8px;object-fit:cover;object-position:top;border:1px solid var(--line);display:block}
+.attach .rfa{display:grid;place-items:center;background:var(--fcs);color:var(--fcd);font:700 12px/1 "Rubik",sans-serif}
+
+/* step 3 - the conversation (media column) */
+.chat{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px;display:grid;gap:10px;
+  box-shadow:0 1px 2px rgba(24,19,41,.04),0 18px 40px -22px rgba(24,19,41,.28)}
+/* the conversation wears the panel prompt's look: Segoe UI, dark text on white, the orange frame (his ask 10-13) */
+.msg{max-width:82%;padding:10px 14px;border-radius:10px;font:400 15px/1.5 "Segoe UI",system-ui,sans-serif;color:#181329;background:#fff}
+.msg .who{display:block;font:700 12px/1 "Segoe UI",system-ui,sans-serif;letter-spacing:.05em;margin-bottom:6px;color:#c2560a}
+.msg.ai .who{color:#6e6785}
+.msg.me{justify-self:end;border:2px solid #c2560a;box-shadow:0 0 0 4px rgba(232,112,26,.18),0 8px 18px -12px rgba(24,19,41,.45)}
+.msg.ai{justify-self:start;border:1px solid #d6d1e4;background:#faf9fd}
+.msg.sum{max-width:100%;justify-self:stretch;background:#fff;border:2px solid #c2560a}
+.msg.sum ul{margin:6px 0 0;padding-inline-start:20px;list-style:disc}
+.chat-note{font-size:14px;line-height:1.5;color:var(--body);margin:0}
+
+/* step 4 - cost and time */
+.meter{background:#0f1730;color:#c9d4f7;border-radius:12px;padding:18px 20px;
+  font:500 13.5px/1.55 ui-monospace,"Cascadia Mono",Consolas,monospace;box-shadow:0 18px 40px -22px rgba(15,23,48,.55)}
+.meter .mrow{display:grid;grid-template-columns:1fr 64px 96px;gap:16px;align-items:center;padding:9px 0;border-bottom:1px solid rgba(255,255,255,.09)}
+.meter .mrow b{font:600 14px/1 "Rubik",sans-serif;color:#fff}
+.meter .t,.meter .c{text-align:right;font-variant-numeric:tabular-nums}
+.meter .ok{color:#6fe3ad}.meter .run{color:#ffb86b}
+.meter .log{margin-top:12px;height:132px;overflow:hidden;color:#93a5df;-webkit-mask-image:linear-gradient(#000 55%,transparent);mask-image:linear-gradient(#000 55%,transparent)}
+.meter.in-text{margin-top:16px}
+.meter .tot{margin-top:6px;color:#fff;font:500 13px/1.4 "Rubik",sans-serif}
+
+/* step 5 - the four previews */
+.feats>li{display:grid;grid-template-columns:36px minmax(0,1fr);column-gap:14px;align-items:start}
+.feats svg{width:36px;height:36px;padding:8px;border-radius:9px;background:var(--fcs);stroke:var(--fcd);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* step 6 - the three buttons */
+.opts>li{display:grid;grid-template-columns:104px minmax(0,1fr);column-gap:16px;align-items:center}
+.opts .btn{text-align:center;font:700 14px/1 "Rubik",sans-serif;border-radius:8px;padding:10px 8px;border:1px solid var(--rule2);color:var(--ink);background:var(--panel)}
+.opts .btn.go{background:var(--or);border-color:var(--or);color:#fff}
+.note{margin-top:16px;font-size:15px;line-height:1.55;color:var(--ink);background:var(--fcs);border-radius:10px;padding:12px 16px}
+
+/* step 7 - the Revit commands */
+.chain{counter-reset:c}
+.chain>li{counter-increment:c;display:grid;grid-template-columns:28px minmax(0,1fr);column-gap:12px;align-items:baseline;padding:10px 16px;font-size:14.5px;line-height:1.5}
+.chain>li::before{content:counter(c);font:700 12px/1 "Rubik",sans-serif;font-variant-numeric:tabular-nums;color:var(--fcd)}
+.chain b{color:var(--ink);font-weight:700}
+.wall{display:grid;grid-template-columns:24px minmax(0,1fr);column-gap:12px;align-items:start;margin-top:16px;
+  font-size:14.5px;line-height:1.55;background:#181329;color:#e9e6f3;border-radius:12px;padding:14px 16px}
+.wall svg{width:22px;height:22px;stroke:#ffb86b;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;margin-top:1px}
+
+/* step 8 - QC */
+.qcrow{display:grid;grid-template-columns:repeat(3,1fr);background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;margin-bottom:16px}
+.qcrow div{padding:14px 16px;border-inline-start:1px solid var(--line)}
+.qcrow div:first-child{border-inline-start:0}
+.qcrow b{display:block;font:800 16px/1.2 "Rubik",sans-serif;color:var(--ink);margin-bottom:4px}
+.qcrow small{font-size:13px;line-height:1.4;color:var(--body)}
+.verdict{display:flex;justify-content:space-between;align-items:center;gap:16px;background:#0f1730;color:#c9d4f7;border-radius:12px;
+  padding:13px 16px;font:600 14px/1 "Rubik",sans-serif;margin-top:16px}
+.verdict .pass{display:inline-flex;align-items:center;gap:8px;color:#6fe3ad}
+.verdict svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}
+
+/* step 9 - where it is saved */
+.tree{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:16px;
+  font:500 13.5px/1.85 ui-monospace,"Cascadia Mono",Consolas,monospace;color:var(--ink);white-space:pre;overflow-x:auto}
+.tree .d{color:var(--fcd);font-weight:700}.tree .n{color:#6e6785}
+
+/* the catalogue */
+.fcat{padding:96px 0 32px;margin-top:32px;border-top:1px solid var(--line)}
+.cat{background:var(--panel);border:1px solid var(--line);border-radius:12px;overflow:hidden;
+  box-shadow:0 1px 2px rgba(24,19,41,.04),0 18px 40px -22px rgba(24,19,41,.28)}
+.cat-top{display:flex;gap:8px;align-items:center;flex-wrap:wrap;padding:12px 16px;border-bottom:1px solid var(--line);background:#faf9fd}
+.cat-top .search{flex:1 1 240px;display:flex;align-items:center;gap:8px;border:1px solid var(--rule2);border-radius:8px;padding:8px 12px;font:500 14px/1 "Rubik",sans-serif;color:#6e6785;background:var(--panel)}
+.cat-top .search svg{width:16px;height:16px;stroke:#6e6785;fill:none;stroke-width:2}
+.cat-top .chip{font:600 13px/1 "Rubik",sans-serif;padding:8px 12px;border-radius:99px;border:1px solid var(--rule2);color:var(--body);background:var(--panel)}
+.cat-top .chip.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.cat-scroll{overflow-x:auto}
+.cat-table{width:100%;border-collapse:collapse;font:500 14px/1.4 "Rubik",sans-serif;font-variant-numeric:tabular-nums}
+.cat-table th{text-align:left;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#6e6785;padding:12px 16px;border-bottom:1px solid var(--line)}
+.cat-table td{padding:14px 16px;border-bottom:1px solid var(--line);color:var(--ink);vertical-align:middle}
+.cat-table tr:last-child td{border-bottom:0}
+.cat-table tbody tr:hover td{background:#faf9fd}
+.cat-table td:first-child{font-weight:600;white-space:nowrap}
+.cat-table .drv span{display:inline-block;font-size:12.5px;background:#f1eff7;border-radius:6px;padding:3px 8px;margin:2px 4px 2px 0;color:var(--body)}
+.cat-table .qc svg{width:18px;height:18px;stroke:#1f9d63;fill:none;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round;display:block}
+.cat-table .acts{white-space:nowrap;text-align:right}
+.cat-table .acts span{display:inline-block;font-size:13px;font-weight:600;color:var(--fcd);border:1px solid #c9d6ff;border-radius:8px;padding:6px 10px;margin-left:6px}
+.catfeats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:32px;border-top:1px solid var(--line)}
+.catfeats div{padding:20px 24px 0 0}
+.catfeats h3{font:700 16px/1.3 "Rubik","Heebo",sans-serif;color:var(--ink);margin:0 0 6px}
+.catfeats p{font-size:14.5px;line-height:1.55;margin:0}
+
+.mock-flag{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);z-index:99;background:#181329;color:#fff;font:700 12px/1 "Rubik",sans-serif;
+  letter-spacing:.12em;padding:9px 12px;border-radius:8px;opacity:.85}
+
+@media (max-width:1100px){
+}
+@media (max-width:900px){
+  .fch{padding-top:64px}
+  .fstep{grid-template-columns:44px minmax(0,1fr);column-gap:16px;row-gap:24px;padding:48px 0}
+  .frail b{width:36px;height:36px;font-size:14px}
+  .frail::before{bottom:-48px}
+  .fmedia{position:static}
+  .catfeats{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  .fch .wrap{padding:0 16px}
+  .fstep{grid-template-columns:1fr}
+  .frail{justify-content:flex-start}
+  .frail::before{display:none}
+  .ladder>li,.opts>li{grid-template-columns:1fr;row-gap:6px}
+  .ladder small{grid-column:1}
+  .opts .btn{justify-self:start;min-width:104px}
+  .qcrow{grid-template-columns:1fr}
+  .qcrow div{border-inline-start:0;border-top:1px solid var(--line)}
+  .qcrow div:first-child{border-top:0}
+  .catfeats{grid-template-columns:1fr}
+  .catfeats div{padding:16px 0 0}
+  .meter .mrow{grid-template-columns:1fr 52px 84px;gap:8px}
+}
+
+/* step 1 - what an expert can define */
+.expert{margin-top:16px;background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+.expert h4{font:700 15px/1.3 "Rubik","Heebo",sans-serif;color:var(--ink);margin:0 0 8px}
+.expert ul{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:6px 16px}
+.expert li{position:relative;padding-inline-start:16px;font-size:14.5px;line-height:1.5}
+.expert li::before{content:"";position:absolute;left:0;top:.6em;width:6px;height:6px;border-radius:50%;background:var(--fc)}
+.expert li:last-child{color:#6e6785}
+/* step 3 - the three family kinds */
+.ftypes{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.ftype{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px 12px 14px;text-align:center;
+  box-shadow:0 1px 2px rgba(24,19,41,.04),0 18px 40px -22px rgba(24,19,41,.28)}
+.ftype svg{display:block;width:100%;height:auto;max-width:150px;margin:0 auto 10px;fill:none;stroke:#181329;stroke-width:1.6;stroke-linejoin:round;stroke-linecap:round}
+.ftype svg .lt{stroke:#9b95ad;stroke-width:1.2}
+.ftype svg .mask{fill:#eef2ff;stroke:none}
+.ftype svg text{fill:#181329;stroke:none;font:600 11px "Rubik",sans-serif}
+.ftype b{display:block;font:800 18px/1.2 "Rubik",sans-serif;color:var(--ink)}
+.ftype small{display:block;font-size:13px;line-height:1.4;color:var(--body);margin-top:2px}
+.ftype.on{border-color:var(--or);box-shadow:0 0 0 1px var(--or),0 18px 40px -22px rgba(24,19,41,.28)}
+.ftype.on b{color:var(--or)}
+@media (max-width:560px){.expert ul{grid-template-columns:1fr}.ftypes{gap:8px}.ftype{padding:12px 6px}.ftype small{font-size:12px}}
+
+/* the step ribbon - a full-width band, sticky under the 80px header.
+   Its inner box is the same 1100 box as the clips and the steps, so the 10 stops line up with the page. */
+.fch-ribbon{position:sticky;top:80px;z-index:30;margin:0 0 24px;
+  background:linear-gradient(180deg,#0d1b45 0%,#0a1536 100%);
+  border-top:1px solid rgba(255,255,255,.06);box-shadow:0 14px 30px -18px rgba(8,18,48,.55)}
+.fch-ribbon .rb-in{position:relative;max-width:1156px;margin:0 auto;padding:14px 28px 12px}
+.rb-steps{position:relative;display:grid;grid-template-columns:repeat(10,1fr)}
+.rb-steps a{position:relative;z-index:1;display:flex;flex-direction:column;align-items:center;gap:8px;padding:0 4px;color:#9fb0e0!important;text-align:center;
+  border-radius:8px;transition:color .25s}
+.rb-steps a i{font-style:normal;display:grid;place-items:center;width:30px;height:30px;border-radius:50%;
+  font:700 13px/1 "Rubik",sans-serif;font-variant-numeric:tabular-nums;color:#c7d3f5;background:#0a1536;
+  border:1.5px solid #3a4f8f;transition:background .25s,border-color .25s,color .25s,box-shadow .25s,transform .25s}
+.rb-steps a span{font:600 13px/1.2 "Heebo",sans-serif;white-space:nowrap}
+.rb-steps a:hover{color:#fff!important}
+.rb-steps a:hover i{border-color:#7f9cff;color:#fff}
+.rb-steps a.done i{background:#2c52c4;border-color:#2c52c4;color:#fff}
+.rb-steps a.done{color:#c7d3f5!important}
+.rb-steps a.on{color:#fff!important}
+.rb-steps a.on i{background:#4f7dff;border-color:#9db5ff;color:#fff;transform:scale(1.12);box-shadow:0 0 0 5px rgba(79,125,255,.25)}
+.rb-steps a:focus-visible{outline:2px solid #9db5ff;outline-offset:3px}
+/* the track runs through the circle centres: from the 1st centre (5%) to the 10th (95%) */
+.rb-track{position:absolute;left:5%;right:5%;top:14px;height:2px;background:#26386e;border-radius:2px}
+.rb-fill{display:block;height:100%;width:var(--p,0%);background:linear-gradient(90deg,#2c52c4,#4f7dff);border-radius:2px;transition:width .35s cubic-bezier(.2,.7,.2,1)}
+@media (max-width:1100px){
+  .fch-ribbon .rb-in{overflow-x:auto;scrollbar-width:none}
+  .fch-ribbon .rb-in::-webkit-scrollbar{display:none}
+  .rb-steps{grid-template-columns:repeat(10,96px)}
+  .rb-track{left:48px;right:auto;width:864px}
+}
+@media (max-width:560px){.fch-ribbon .rb-in{padding:12px 16px 10px}}
+
+/* step 2 - a tile is a button: it lights its own explanation */
+button.ftype{font:inherit;color:inherit;cursor:pointer;width:100%;transition:border-color .2s,box-shadow .2s,transform .2s}
+button.ftype:hover{transform:translateY(-2px);border-color:#c9d6ff}
+button.ftype:focus-visible{outline:2px solid var(--fc);outline-offset:3px}
+.ftype.on svg{stroke:var(--or)}
+.ftx{transition:background .25s}
+.ftx h4{transition:color .25s}
+.ftx.hl{background:#fff4ec}
+.ftx.hl h4{color:var(--or)}
+
+/* the step grid with areas: wide = text left (head over detail), picture right;
+   stacked = head, then the picture, then the detail - the picture never falls under the lists */
+.fstep{grid-template-areas:"rail head media" "rail detail media";grid-template-rows:auto 1fr}
+.fstep>.frail{grid-area:rail}
+.fstep>.fhead{grid-area:head;min-width:0}
+.fstep>.fdetail{grid-area:detail;min-width:0}
+.fstep>.fmedia{grid-area:media}
+.fhead h3{font:800 clamp(24px,2.3vw,30px)/1.2 "Rubik","Heebo",sans-serif;letter-spacing:-.015em;color:var(--ink);margin:6px 0 12px;text-wrap:balance}
+.fhead>p{font-size:17px;line-height:1.7;margin:0 0 24px;max-width:56ch}
+.fdetail>p{font-size:17px;line-height:1.7;margin:0 0 24px;max-width:56ch}
+.fdetail>:last-child{margin-bottom:0}
+@media (max-width:900px){
+  .fstep{grid-template-areas:"rail head" "rail media" "rail detail";grid-template-rows:auto auto auto}
+  .fhead>p:last-child{margin-bottom:0}
+}
+@media (max-width:560px){
+  .fstep{grid-template-areas:"rail" "head" "media" "detail"}
+}
+
+/* step 7 - the choice tiles sit in the text column, above their explanations */
+.ftypes-sm{margin-bottom:16px}
+.ftypes-sm .ftype{padding:12px 8px 10px;box-shadow:0 1px 2px rgba(24,19,41,.04)}
+.ftypes-sm .ftype svg{max-width:64px;margin-bottom:6px;stroke-width:2.2}
+.ftypes-sm .ftype b{font-size:16px}
+.opts2 h4{margin-bottom:2px}
+
+/* step 3 - four file tiles */
+.ftypes-4{grid-template-columns:repeat(4,1fr);gap:8px}
+.ftypes-4 .ftype{padding:10px 4px 9px}
+.ftypes-4 .ftype b{font-size:14.5px}
+.ftypes-4 .ftype small{font-size:12px;white-space:nowrap}
+@media (max-width:560px){.ftypes-4{grid-template-columns:1fr 1fr}}
+
+/* steps 2 + 3 - the real panel screen, its buttons enlarged and pressable over their real row */
+.shotov{position:relative;container-type:inline-size}
+.shotov .sbox{position:relative}
+.shotov>img{position:relative}
+.pbtns{position:absolute;left:var(--x,1.2%);width:var(--w);top:var(--y);transform:translateY(-50%);display:grid;grid-template-columns:repeat(3,1fr);gap:1.4cqw}
+.pbtn{font:600 clamp(10px,1.85cqw,16px)/1.15 "Rubik",sans-serif;padding:1.4cqw .6cqw;border-radius:1.1cqw;border:2px solid #c2560a;
+  background:#fff;color:#181329;cursor:pointer;transition:background .2s,color .2s,transform .15s,box-shadow .2s;
+  box-shadow:0 0 0 .6cqw rgba(232,112,26,.22),0 12px 26px -12px rgba(24,19,41,.55)}
+.pbtn:hover{transform:translateY(-1px);box-shadow:0 0 0 .8cqw rgba(232,112,26,.3),0 12px 26px -12px rgba(24,19,41,.55)}
+.pbtn.on{background:var(--or);border-color:var(--or);color:#fff}
+.pbtn:focus-visible{outline:2px solid var(--fc);outline-offset:2px}
+.shotov .inset{position:absolute;aspect-ratio:16/9;background:#fff;border:1px solid #ddd8ea;border-radius:1.2cqw;overflow:hidden;
+  box-shadow:0 14px 34px -14px rgba(24,19,41,.55)}
+.shotov .inset img,.shotov .inset video{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:auto}
+.shotov .inset [hidden]{display:none}
+
+
+/* step 2 - the real buttons stay as they are, only outlined; their enlarged copy works in the empty 3D view */
+.porig{position:absolute;border:2px solid #c2560a;border-radius:1cqw;box-shadow:0 0 0 .6cqw rgba(232,112,26,.22);pointer-events:none}
+
+/* step 2 - the enlarged buttons sit under the picture (his drawing 10-13), the real ones stay outlined on the screen */
+.pbtns.pbtns-out{position:static;transform:none;width:100%;gap:12px;margin-top:4px}
+.pbtns-out .pbtn{font-size:17px;padding:14px 8px;border-radius:12px;box-shadow:0 0 0 4px rgba(232,112,26,.18),0 10px 22px -12px rgba(24,19,41,.45)}
+.pbtns-out .pbtn:hover{box-shadow:0 0 0 6px rgba(232,112,26,.26),0 10px 22px -12px rgba(24,19,41,.45)}
+
+/* step 3 - each real button has its own outline; the pressed one is lit. Arrows run from each real button to its big copy. */
+.porig{border-color:rgba(194,86,10,.45);box-shadow:none;transition:border-color .2s,box-shadow .2s,background .2s}
+.porig.on{border-color:#c2560a;background:rgba(232,112,26,.14);box-shadow:0 0 0 .6cqw rgba(232,112,26,.25)}
+.inset.inset-fc{border:2px solid #c2560a;box-shadow:0 0 0 .6cqw rgba(232,112,26,.18),0 18px 40px -14px rgba(24,19,41,.55)}
+#s3 .fmedia{position:sticky}
+.parrows{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible;z-index:3}
+.parrows path.ar{fill:none;stroke:rgba(194,86,10,.38);stroke-width:2;stroke-dasharray:5 5;transition:stroke .2s}
+.parrows path.ar.on{stroke:#c2560a;stroke-dasharray:none;stroke-width:2.5}
+.parrows marker path{fill:#c2560a}
+@media (max-width:900px){#s3 .fmedia{position:relative}}
+
+/* who is it for - one row, four columns divided by rules, no boxes */
+.fwho{margin-bottom:96px}
+.who-row{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.who-row li{padding:28px 28px 0 0;margin-right:28px;border-right:1px solid var(--line)}
+.who-row li:last-child{border-right:0;margin-right:0;padding-right:0}
+.who-row svg{width:40px;height:40px;padding:9px;border-radius:10px;background:var(--fcs);stroke:var(--fcd);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:16px}
+.who-row h3{font:800 20px/1.25 "Rubik","Heebo",sans-serif;color:var(--ink);margin:0 0 8px}
+.who-row p{font-size:15.5px;line-height:1.6;margin:0}
+@media (max-width:900px){.who-row{grid-template-columns:1fr 1fr}.who-row li{margin-right:0;padding:24px 24px 24px 0;border-right:0;border-bottom:1px solid var(--line)}.who-row li:nth-child(odd){padding-right:24px;margin-right:24px;border-right:1px solid var(--line)}}
+@media (max-width:560px){.who-row{grid-template-columns:1fr}.who-row li,.who-row li:nth-child(odd){margin-right:0;padding-right:0;border-right:0}}
+
+/* who is it for - a bubble chart: the product in the centre, who it serves around it */
+.bubbles{position:relative;aspect-ratio:16/10.5;margin-top:8px}
+.bub-lines{position:absolute;inset:0;width:100%;height:100%}
+.bub-lines line{stroke:#c9d6ff;stroke-width:.25;stroke-dasharray:1 1}
+.bub-core{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:23%;aspect-ratio:1;border-radius:50%;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+  background:radial-gradient(circle at 35% 30%,#1d3a8f,#0a1536 70%);color:#fff;
+  box-shadow:0 0 0 8px rgba(79,125,255,.14),0 0 0 2px #c2560a inset,0 26px 50px -20px rgba(8,18,48,.6)}
+.bc-o{font:800 clamp(18px,2.2vw,28px)/1 "Rubik",sans-serif}
+.bc-o b{color:#ff8a2a}
+.bc-n{font:800 clamp(16px,2vw,26px)/1.1 "Rubik",sans-serif;margin-top:6px}
+.bub-ring{list-style:none;margin:0;padding:0}
+.bub{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-50%);aspect-ratio:1;border-radius:50%;
+  background:#fff;border:1.5px solid #c9d6ff;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+  padding:0 2.2%;box-shadow:0 14px 30px -18px rgba(24,19,41,.4);transition:transform .25s,border-color .25s,box-shadow .25s}
+.bub-l{width:19%}
+.bub-m{width:16%}
+.bub:hover{transform:translate(-50%,-50%) scale(1.05);border-color:#4f7dff;box-shadow:0 0 0 6px rgba(79,125,255,.12),0 18px 34px -18px rgba(24,19,41,.45)}
+.bub svg{width:32px;height:32px;padding:7px;border-radius:9px;background:var(--fcs);stroke:var(--fcd);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-bottom:8px;flex:0 0 auto}
+.bub h3{font:800 clamp(13px,1.35vw,17px)/1.2 "Rubik","Heebo",sans-serif;color:var(--ink);margin:0 0 5px}
+.bub p{font-size:clamp(11.5px,1.05vw,13.5px);line-height:1.4;margin:0;color:var(--body)}
+.bub-m h3{font-size:clamp(12.5px,1.2vw,15px)}
+.bub-m p{font-size:clamp(11px,.95vw,12.5px)}
+@media (max-width:860px){
+  .bubbles{aspect-ratio:auto}
+  .bub-lines{display:none}
+  .bub-core{position:relative;left:auto;top:auto;transform:none;width:200px;margin:8px auto 28px}
+  .bub-ring{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .bub{position:static;transform:none;width:auto;aspect-ratio:auto;border-radius:16px;padding:16px;align-items:flex-start;text-align:left}
+  .bub:hover{transform:none}
+}
+@media (max-width:520px){.bub-ring{grid-template-columns:1fr}}
+
+/* step 7 - the human approval stamp from the clip: it slams onto the order form */
+.shotov .sbox img.hstamp{position:absolute;left:3%;top:50%;width:26%;height:auto;aspect-ratio:auto;background:none;pointer-events:none;
+  filter:drop-shadow(0 6px 10px rgba(194,86,10,.25));opacity:0;transform:scale(1.8) rotate(-8deg)}
+.shotov .sbox img.hstamp.slam{animation:slam .55s cubic-bezier(.2,.8,.2,1) forwards}
+@keyframes slam{0%{opacity:0;transform:scale(1.8) rotate(-8deg)}60%{opacity:1;transform:scale(.94) rotate(0)}100%{opacity:1;transform:scale(1) rotate(0)}}
+@media (prefers-reduced-motion:reduce){.shotov .sbox img.hstamp.slam{opacity:1;transform:none}.shotov .sbox img.hstamp.slam{animation:none}}
+
+/* an explanation row presses its button */
+.ftx-click{cursor:pointer}
+.ftx-click:hover:not(.hl){background:#faf9fd}
+.ftx-click:focus-visible{outline:2px solid var(--fc);outline-offset:-2px}
+
+</style>
+<style>
+    .oylp .oyl-walk{margin-top:56px}
+    .oylp .oyl-walk__head{margin-bottom:18px}
+    .oylp .oyl-walk__kick{display:block;font:800 11.5px/1 "Rubik",sans-serif;letter-spacing:.2em;color:rgb(var(--cd))}
+    .oylp .oyl-walk__head h3{margin:10px 0 8px;font:800 clamp(22px,2.4vw,30px)/1.15 "Rubik","Heebo",sans-serif;letter-spacing:-.02em;color:var(--ink)}
+    .oylp .oyl-walk__head p{margin:0;font-size:15.5px;line-height:1.75;color:var(--body)}
+    .oylp .oyl-walk__win{position:relative;width:100%;aspect-ratio:16/9;max-height:82vh;overflow:hidden;
+      border:1px solid rgba(255,255,255,.12);border-radius:18px;background:#04060f}
+    .oylp .oyl-walk__win iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
+    .oylp .oyl-walk__go{position:absolute;inset:0;width:100%;height:100%;padding:0;border:0;background:none;cursor:pointer}
+    .oylp .oyl-walk__go img{width:100%;height:100%;object-fit:cover;display:block}
+    .oylp .oyl-walk__btn{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);padding:16px 34px;border-radius:99px;
+      background:rgba(255,122,0,.22);border:1.5px solid #ffb066;color:#fff;font:700 1.15rem/1 "Rubik","Heebo",sans-serif;
+      -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);text-shadow:0 1px 8px rgba(0,0,0,.55);transition:background .25s}
+    .oylp .oyl-walk__go:hover .oyl-walk__btn{background:rgba(255,122,0,.34)}
+    .oylp .oyl-walk__win .oyl-id{z-index:3}
+    .oylp .oyl-walk__win:fullscreen{max-height:none;aspect-ratio:auto;width:100vw;height:100vh;border-radius:0}
+    .oylp .oyl-walk__win:-webkit-full-screen{max-height:none;width:100vw;height:100vh;border-radius:0}
+    .oylp .oyl-walk__win iframe{z-index:4}
+    /* the way OUT of full screen - a headset has no Esc key (his report 2026-11-07: "i stuck in full window mode") */
+    .oylp .oyl-walk__out{position:absolute;top:14px;right:14px;z-index:6;display:none;align-items:center;gap:8px;padding:12px 20px;
+      border:0;border-radius:99px;background:rgba(20,22,28,.82);color:#fff;font:600 17px/1 -apple-system,Segoe UI,Roboto,sans-serif;cursor:pointer}
+    .oylp .oyl-walk__out:hover{background:rgba(40,44,54,.92)}
+    .oylp .oyl-walk__win:fullscreen .oyl-walk__out,.oylp .oyl-walk__win:-webkit-full-screen .oyl-walk__out{display:flex}
+    /* the page heading centered, and a thin black line between WALK_01 and WALK_02 (the PreRecordedTours divider) */
+    .oylp .phead{text-align:center}
+    .oylp .phead .lead{margin-left:auto;margin-right:auto;font-size:clamp(19px,2vw,24px);font-weight:500}
+    .oylp .oyl-walk + .oyl-walk{margin-top:64px;padding-top:40px;border-top:1.6px solid #000}
+    /* the feature list under WALK_01 (2026-11-24), and the same black line before the splat walk */
+    .oylp .oyl-feats{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:12px}
+    .oylp .oyl-feats li{position:relative;padding:15px 20px 15px 46px;border-radius:14px;background:rgba(var(--c),.09);font:500 17px/1.55 "Rubik","Heebo",sans-serif;color:var(--ink)}
+    .oylp .oyl-feats li b{font-weight:800}
+    .oylp .oyl-feats li::before{content:"";position:absolute;left:20px;top:50%;width:12px;height:12px;margin-top:-6px;border-radius:50%;background:rgb(var(--c))}
+    .oylp .oyl-feats + .oyl-walk{margin-top:64px;padding-top:40px;border-top:1.6px solid #000}
+    /* the blinking pill (his ask 2026-11-07: the "jump in" pill, blinking) - the orange glows up and down; still for reduced motion */
+    .oylp .oyl-walk__btn--blink{animation:oyl-blink 1.4s ease-in-out infinite}
+    @keyframes oyl-blink{
+      0%,100%{background:rgba(255,122,0,.22);box-shadow:0 0 0 0 rgba(255,122,0,0)}
+      50%{background:rgba(255,122,0,.62);box-shadow:0 0 26px 4px rgba(255,122,0,.55)}}
+    @media (prefers-reduced-motion:reduce){.oylp .oyl-walk__btn--blink{animation:none}}
+  </style>
+<style>
+    /* ===== THE WALK CARDS - HI-TECH (his asks 2026-11-24: "more professional - the font, the borders", then "something more
+       stylish, rounded corners, not blue, not the tours palette - a hi-tech one", then "give me all three versions").
+       Three looks on one set of rules: ?look=lime (default) | violet | titanium sets data-look on the section.
+       Copy, order, click behaviour and the WALK ids are unchanged - only the look. ===== */
+    .oylp{--wk-bg:#f7f7f9;--wk-bg2:#e2e2e7;--wk-line:rgba(17,17,19,.07);--wk-line-hi:rgba(17,17,19,.2);--wk-title:#111113;--wk-text:#4c4c53;
+      --wk-label:#d1271d;--wk-dot:#ff3b30;--wk-btn:#111113;--wk-btn-hi:#2a2a2e;--wk-btn-ink:#ffffff;--wk-chip:rgba(255,255,255,.86);--wk-chip-ink:#111113;
+      --wk-win:#d9d9de;
+      /* THE 3D: a lit top edge, a shaded bottom edge, then three stacked drop shadows (contact, near, far) - his "much more
+         shadowed on the frame, more 3d" (2026-11-24) */
+      --wk-shadow:inset 0 1px 0 rgba(255,255,255,.95),inset 0 -3px 0 rgba(17,17,40,.07),
+        0 1px 2px rgba(17,17,40,.10),0 10px 22px -8px rgba(17,17,40,.22),0 34px 70px -26px rgba(17,17,40,.45);
+      --wk-shadow-hi:inset 0 1px 0 rgba(255,255,255,.95),inset 0 -3px 0 rgba(17,17,40,.07),
+        0 2px 4px rgba(17,17,40,.12),0 18px 34px -10px rgba(17,17,40,.28),0 52px 96px -30px rgba(17,17,40,.55)}
+
+    .oylp .oyl-walk,.oylp .oyl-feats + .oyl-walk,.oylp .oyl-walk + .oyl-walk{position:relative;isolation:isolate;margin-top:40px;
+      padding:30px 30px 30px;border:1px solid var(--wk-line);border-radius:28px;
+      background:linear-gradient(180deg,var(--wk-bg) 0%,var(--wk-bg2) 100%);box-shadow:var(--wk-shadow);
+      transition:border-color .5s cubic-bezier(.16,1,.3,1),transform .5s cubic-bezier(.16,1,.3,1)}
+    /* a hairline of light along the top edge */
+    .oylp .oyl-walk::before{content:"";position:absolute;left:28px;right:28px;top:-1px;height:1px;pointer-events:none;
+      background:linear-gradient(90deg,transparent,var(--wk-line-hi),transparent)}
+    .oylp .oyl-walk:hover{border-color:var(--wk-line-hi);transform:translateY(-4px);box-shadow:var(--wk-shadow-hi)}
+    .oylp .oyl-walk{transition:border-color .5s cubic-bezier(.16,1,.3,1),transform .5s cubic-bezier(.16,1,.3,1),box-shadow .5s cubic-bezier(.16,1,.3,1)}
+
+    /* the label: a small lit dot, the words in a precise grotesk */
+    .oylp .oyl-walk__head{margin-bottom:22px;padding:0 4px}
+    .oylp .oyl-walk__kick{display:inline-flex;align-items:center;gap:10px;font:500 13px/1 "Space Grotesk","Rubik",sans-serif;letter-spacing:.16em;
+      text-transform:uppercase;color:var(--wk-label)}
+    .oylp .oyl-walk__kick::before{content:"";flex:none;width:7px;height:7px;border-radius:50%;background:var(--wk-dot);
+      box-shadow:0 0 0 4px color-mix(in srgb,var(--wk-dot) 18%,transparent)}
+    /* the separation line before the splat walk (the last card) */
+    .oylp .oyl-sep{height:0;margin:64px 0 0;border:0;border-top:1.5px solid rgba(17,17,19,.55)}
+    .oylp .oyl-sep + .oyl-walk{margin-top:56px}
+    .oylp .oyl-walk__head h3{margin:14px 0 10px;font:700 clamp(24px,2.6vw,34px)/1.14 "Rubik","Heebo",sans-serif;letter-spacing:-.03em;color:var(--wk-title);text-wrap:balance}
+    .oylp .oyl-new{display:inline-block;margin-inline-start:12px;padding:7px 12px 6px;border-radius:99px;vertical-align:.32em;
+      font:600 13px/1 "Space Grotesk",sans-serif;letter-spacing:.12em;text-transform:uppercase;color:#fff;background:#ff3b30;
+      box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 6px 14px -4px rgba(255,59,48,.55)}
+    .oylp .oyl-walk__head p.oyl-walk__sub{margin:-2px 0 0;margin-inline-end:auto;font:500 clamp(17px,1.6vw,20px)/1.45 "Rubik","Heebo",sans-serif;color:#3a3a41;letter-spacing:-.01em}
+    .oylp .oyl-walk__head p{max-width:70ch;margin-inline-end:auto;font-size:16px;line-height:1.7;color:var(--wk-text)}
+
+    /* the window: rounded inside the rounded card, no frame noise - the picture is the hero */
+    .oylp .oyl-walk__win{border:0;border-radius:18px;background:var(--wk-win);
+      box-shadow:0 0 0 6px #fbfbfc,0 0 0 7px rgba(17,17,40,.09),0 3px 6px 6px rgba(17,17,40,.06),0 22px 40px -12px rgba(17,17,40,.42)}
+    .oylp .oyl-walk__win{width:calc(100% - 14px);margin:0 7px 7px}
+    .oylp .oyl-walk__go img,.oylp .oyl-walk__go video{transition:transform 1s cubic-bezier(.16,1,.3,1)}
+    .oylp .oyl-walk__go:hover img,.oylp .oyl-walk__go:hover video{transform:scale(1.03)}
+    .oylp .oyl-walk__go::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;
+      background:linear-gradient(180deg,rgba(0,0,0,0) 55%,rgba(0,0,0,.28) 100%)}
+    .oylp .oyl-walk__go:focus-visible{outline:2px solid var(--wk-dot);outline-offset:-4px;border-radius:18px}
+    .oylp .oyl-walk__win .oyl-id{top:16px;right:16px;left:auto;z-index:3;padding:7px 12px 6px;border:0;border-radius:99px;
+      font:500 12px/1 "Space Grotesk",sans-serif;letter-spacing:.14em;color:var(--wk-chip-ink);background:var(--wk-chip);
+      -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+
+    /* the start button: a solid pill with a drawn play mark; it lifts on hover, a soft ring breathes around it */
+    .oylp .oyl-walk__btn{z-index:3;display:inline-flex;align-items:center;gap:12px;padding:16px 30px 16px 26px;border:0;border-radius:99px;
+      background:var(--wk-btn);color:var(--wk-btn-ink);text-shadow:none;font:600 1.12rem/1 "Rubik","Heebo",sans-serif;letter-spacing:0;
+      -webkit-backdrop-filter:none;backdrop-filter:none;clip-path:none;
+      box-shadow:0 14px 30px -12px rgba(0,0,0,.55);transition:transform .35s cubic-bezier(.16,1,.3,1),background .35s}
+    .oylp .oyl-walk__btn::before{content:"";flex:none;width:11px;height:13px;background:currentColor;clip-path:polygon(0 0,100% 50%,0 100%)}
+    .oylp .oyl-walk__go:hover .oyl-walk__btn{background:var(--wk-btn-hi);transform:translate(-50%,-50%) scale(1.04)}
+    .oylp .oyl-walk__btn--blink{animation:wk-ring 2.4s cubic-bezier(.16,1,.3,1) infinite}
+    @keyframes wk-ring{0%{box-shadow:0 14px 30px -12px rgba(0,0,0,.55),0 0 0 0 color-mix(in srgb,var(--wk-btn) 55%,transparent)}
+      70%,100%{box-shadow:0 14px 30px -12px rgba(0,0,0,.55),0 0 0 16px color-mix(in srgb,var(--wk-btn) 0%,transparent)}}
+    @media (prefers-reduced-motion:reduce){.oylp .oyl-walk__btn--blink{animation:none}.oylp .oyl-walk,.oylp .oyl-walk:hover{transform:none}}
+
+    /* the feature line under the first walk: the same card language, smaller */
+    .oylp .oyl-feats li{border-radius:18px;background:var(--wk-bg);border:1px solid var(--wk-line);color:var(--wk-title)}
+    .oylp .oyl-feats li::before{width:7px;height:7px;margin-top:-3.5px;border-radius:50%;transform:none;background:var(--wk-dot);
+      box-shadow:0 0 0 4px color-mix(in srgb,var(--wk-dot) 18%,transparent)}
+    .oylp .oyl-feats li b{color:var(--wk-title)}
+
+    @media (max-width:640px){
+      .oylp .oyl-walk,.oylp .oyl-feats + .oyl-walk,.oylp .oyl-walk + .oyl-walk{padding:18px 14px 14px;margin-top:26px;border-radius:22px}
+      .oylp .oyl-walk__head h3{font-size:23px}
+      .oylp .oyl-walk__win{border-radius:14px}
+      .oylp .oyl-walk__btn{padding:13px 22px 13px 20px;font-size:1rem}
+      .oylp .oyl-walk__win .oyl-id{top:10px;right:10px;font-size:11px}
+    }
+  </style>
 <link rel="alternate" hreflang="he" href="https://omerdotan.com/suite-decisionmaker.html"><link rel="alternate" hreflang="en" href="https://omerdotan.com/en/suite-decisionmaker.html"><link rel="alternate" hreflang="x-default" href="https://omerdotan.com/suite-decisionmaker.html"><style id="oymer-lang-css">.oymer-lang-group{display:flex;align-items:center;gap:.6rem}.oymer-lang{display:inline-flex;align-items:center;justify-content:center;min-width:2.6rem;height:2.25rem;padding:0 .7rem;border:1px solid #cbd5e1;border-radius:.65rem;font:600 .85rem/1 "Rubik","Heebo",sans-serif;letter-spacing:.04em;color:#334155;background:#fff;text-decoration:none;transition:background .2s,border-color .2s}.oymer-lang:hover{background:#f1f5f9;border-color:#94a3b8}@media(max-width:479px){.oymer-lang-group>.oymer-lang{display:none}}.oymer-lang-row{display:block;padding:11px 8px;color:#0369a1;font-size:16px;font-weight:700;text-decoration:none;border-bottom:1px solid #f1f5f9}</style><script>(function(){var HERE='he',TWIN='en/suite-decisionmaker.html',KEY='oymer-lang';try{if(HERE==='he'&&localStorage.getItem(KEY)==='en'){location.replace(TWIN+location.search+location.hash);return}}catch(e){}document.addEventListener('click',function(e){var a=e.target&&e.target.closest&&e.target.closest('.oymer-lang,.oymer-lang-row');if(a){try{localStorage.setItem(KEY,a.lang)}catch(x){}}},true);function add(){var m=document.querySelector('.oymer-mobile'),b=document.querySelector('.oymer-lang');if(!m||!b||m.querySelector('.oymer-lang-row'))return;var a=document.createElement('a');a.className='oymer-lang-row';a.href=b.getAttribute('href');a.lang=b.lang;a.textContent=b.getAttribute('aria-label');m.insertBefore(a,m.firstChild)}document.addEventListener('DOMContentLoaded',function(){setTimeout(add,0)})})();</script></head>
 <body>
 <div class="min-h-screen" dir="rtl">
@@ -57,7 +577,7 @@
   <div class="inner">
     <a class="bs-suitetag rev" href="bimsuite.html">o<span class="y">Y</span>mer <b>BIM VR</b> Suite<sup class="oyc">&#169;</sup></a>
     <h1 class="rev"><span class="oy">o<span class="yflash">Y</span>mer</span> DecisionMaker<sup class="oyc">&#169;</sup></h1>
-    <p class="sub rev">פגישת אישור בקנה מידה 1:1.</p>
+    <p class="sub rev">שינויים בזמן אמת, שנכתבים חזרה ל-BIM</p>
   </div>
 </section>
 
@@ -96,113 +616,110 @@
       </svg>
     </div>
     <div class="inner oylp">
-      <div class="phead rev">
-        <span class="no ltr">// DECISION MAKER</span>
-        <h2>מהמודל, אל הפגישה, ובחזרה אל המודל</h2>
-        <p class="lead">החלטות בתוך החלל הוירטואלי - אין &quot;לא הבנתי&quot; ואין &quot;לא ראיתי&quot;. אישור לקוח ב-1:1</p>
-      </div>
-      <div class="oyl-pairs">
-
-      <div class="oyl-pair">
-        <article class="oyl-panel">
-          <div class="oyl-media">
-            <span class="oyl-id oyl-mono">REVIT_01</span>
-            <video src="media/dm-revit-before.mp4?v=8" poster="media/dm-revit-before.jpg?v=8" autoplay muted loop playsinline></video>
-          </div>
-          <div class="oyl-body">
-            <span class="oyl-kick oyl-mono">IN REVIT</span>
-            <div class="oyl-hud oyl-mono"><b>.RVT</b><b>WHITE MODEL</b><b class="on">EXPORT</b></div>
-            <h3>הפרויקט ברוויט</h3>
-            <p>המודל כפי שהוא במשרד - אותו חלל בדיוק שהלקוח עומד לראות ב-VR.</p>
-          </div>
-        </article>
-
-        <div class="oyl-flow oyl-dmflow oyl-mono" aria-hidden="true">
-          <span>VIEWER</span>
-          <svg class="oyl-arw" viewBox="0 0 150 34" preserveAspectRatio="xMidYMid meet" focusable="false"><path class="oyl-arw__boltGlow" d="M146 17 L136 12.5 L126 21 L116 13.5 L106 20 L96 12.5 L86 21 L76 13.5 L66 20 L56 12.5 L46 20.5 L36 14 L26 19.5 L16 15.5 L6 17"/><path class="oyl-arw__bolt" d="M146 17 L136 12.5 L126 21 L116 13.5 L106 20 L96 12.5 L86 21 L76 13.5 L66 20 L56 12.5 L46 20.5 L36 14 L26 19.5 L16 15.5 L6 17"/><path class="oyl-arw__core" d="M146 17 L136 12.5 L126 21 L116 13.5 L106 20 L96 12.5 L86 21 L76 13.5 L66 20 L56 12.5 L46 20.5 L36 14 L26 19.5 L16 15.5 L6 17"/><path class="oyl-arw__wall" d="M4 4 L4 30"/><circle class="oyl-arw__flash" cx="7" cy="17" r="3.4"/></svg>
+      <div class="oyl-walk rev">
+        <div class="oyl-walk__win" dir="ltr">
+          <span class="oyl-id oyl-mono">DM_01</span>
+          <video src="media/dm/dm-browser.mp4?v=2" poster="media/dm/dm-poster.jpg?v=2" autoplay muted loop playsinline preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block"></video>
         </div>
-
-        <article class="oyl-panel">
-          <div class="oyl-media">
-            <span class="oyl-id oyl-mono">VR_01</span>
-            <!-- a real headset walkthrough at 1:1 - no menu, just the space. ⛔ Not reel-1.mp4:
-                 that file is shared with bimsuite.html, all-mockup.html and BIMViewer.html, so it
-                 stays where it is instead of being overwritten under those pages. -->
-            <video src="media/viewer/dm-info.mp4?v=1" poster="media/viewer/dm-info.jpg?v=1" autoplay muted loop playsinline preload="metadata"></video>
-          </div>
-          <div class="oyl-body">
-            <span class="oyl-kick oyl-mono">IN VR 1:1</span>
-            <div class="oyl-hud oyl-mono"><b>1:1</b><b>WALK</b><b class="on">SAME SPACE</b></div>
-            <h3>אותו חלל, בקנה מידה 1:1</h3>
-            <p>הלקוח נכנס לאותו חלל בגודל אמיתי. לא מצגת - הוא עומד בפנים.</p>
-          </div>
-        </article>
       </div>
+    </div>
+  </section>
 
-      <!-- the round trip is ONE process: pair 1 ends bottom-left (standing in VR),
-           pair 2 begins top-right (deciding). Same lightning as the in-pair connector,
-           run diagonally so the eye is carried from one row into the next. -->
-      <div class="oyl-link" aria-hidden="true">
-        <svg class="oyl-arw oyl-link__diag" viewBox="0 0 252 34" preserveAspectRatio="xMidYMid meet" focusable="false"><path class="oyl-arw__boltGlow" d="M246 17 L236 12.5 L226 21 L216 13.5 L206 20 L196 12.5 L186 21 L176 13.5 L166 20 L156 12.5 L146 20.5 L136 14 L126 19.5 L116 15.5 L106 12.5 L96 21 L86 13.5 L76 20 L66 12.5 L56 21 L46 13.5 L36 20 L26 12.5 L16 20.5 L6 17"/><path class="oyl-arw__bolt" d="M246 17 L236 12.5 L226 21 L216 13.5 L206 20 L196 12.5 L186 21 L176 13.5 L166 20 L156 12.5 L146 20.5 L136 14 L126 19.5 L116 15.5 L106 12.5 L96 21 L86 13.5 L76 20 L66 12.5 L56 21 L46 13.5 L36 20 L26 12.5 L16 20.5 L6 17"/><path class="oyl-arw__core" d="M246 17 L236 12.5 L226 21 L216 13.5 L206 20 L196 12.5 L186 21 L176 13.5 L166 20 L156 12.5 L146 20.5 L136 14 L126 19.5 L116 15.5 L106 12.5 L96 21 L86 13.5 L76 20 L66 12.5 L56 21 L46 13.5 L36 20 L26 12.5 L16 20.5 L6 17"/><path class="oyl-arw__wall" d="M4 4 L4 30"/><circle class="oyl-arw__flash" cx="7" cy="17" r="3.4"/></svg>
-        <svg class="oyl-arw oyl-link__down" viewBox="0 0 150 34" preserveAspectRatio="xMidYMid meet" focusable="false"><path class="oyl-arw__boltGlow" d="M146 17 L136 12.5 L126 21 L116 13.5 L106 20 L96 12.5 L86 21 L76 13.5 L66 20 L56 12.5 L46 20.5 L36 14 L26 19.5 L16 15.5 L6 17"/><path class="oyl-arw__bolt" d="M146 17 L136 12.5 L126 21 L116 13.5 L106 20 L96 12.5 L86 21 L76 13.5 L66 20 L56 12.5 L46 20.5 L36 14 L26 19.5 L16 15.5 L6 17"/><path class="oyl-arw__core" d="M146 17 L136 12.5 L126 21 L116 13.5 L106 20 L96 12.5 L86 21 L76 13.5 L66 20 L56 12.5 L46 20.5 L36 14 L26 19.5 L16 15.5 L6 17"/><path class="oyl-arw__wall" d="M4 4 L4 30"/><circle class="oyl-arw__flash" cx="7" cy="17" r="3.4"/></svg>
-      </div>
-
-      <div class="oyl-pair">
-
-        <article class="oyl-panel">
-          <div class="oyl-media">
-            <span class="oyl-id oyl-mono">VR_02</span>
-            <!-- a real headset recording of the DecisionMaker: the ribbon, the element info, the
-                 window being moved. ⛔ Not reel-2.mp4 any more - that file is shared with
-                 BIMViewer.html and suite-viewer.body.html, so it is left alone rather than
-                 overwritten. First 2s trimmed (they were a wall info-panel, not the decision). -->
-            <video class="dm-hold" src="media/viewer/dm-window.mp4?v=1" poster="media/viewer/dm-window.jpg?v=1" muted loop playsinline preload="metadata"></video>
-          </div>
-          <div class="oyl-body">
-            <span class="oyl-kick oyl-mono">DECIDING IN VR</span>
-            <div class="oyl-hud oyl-mono"><b>גימורים</b><b>אובייקטים</b><b class="on">הזזת אלמנטים</b></div>
-            <h3>מחליטים מתוך ה-VR</h3>
-            <p>מחליפים גימור, מחליפים ריהוט, מזיזים חלון - הכל בתוך החלל עצמו.</p>
-          </div>
-        </article>
-
-        <div class="oyl-flow oyl-dmflow oyl-mono" aria-hidden="true">
-          <span>MODEL</span>
-          <svg class="oyl-arw" viewBox="0 0 150 34" preserveAspectRatio="xMidYMid meet" focusable="false"><path class="oyl-arw__boltGlow" d="M146 17 L136 12.5 L126 21 L116 13.5 L106 20 L96 12.5 L86 21 L76 13.5 L66 20 L56 12.5 L46 20.5 L36 14 L26 19.5 L16 15.5 L6 17"/><path class="oyl-arw__bolt" d="M146 17 L136 12.5 L126 21 L116 13.5 L106 20 L96 12.5 L86 21 L76 13.5 L66 20 L56 12.5 L46 20.5 L36 14 L26 19.5 L16 15.5 L6 17"/><path class="oyl-arw__core" d="M146 17 L136 12.5 L126 21 L116 13.5 L106 20 L96 12.5 L86 21 L76 13.5 L66 20 L56 12.5 L46 20.5 L36 14 L26 19.5 L16 15.5 L6 17"/><path class="oyl-arw__wall" d="M4 4 L4 30"/><circle class="oyl-arw__flash" cx="7" cy="17" r="3.4"/></svg>
+  <section class="fch" id="how" aria-label="השלבים" style="--fc:#ff7a00;--fcd:#c45800;--fcs:#fff3e6">
+    <style>
+      #how .fch-ribbon{background:linear-gradient(180deg,#2b1704 0%,#1f1003 100%);box-shadow:0 14px 30px -18px rgba(48,22,4,.55)}
+      #how .fsub .frail b{font-size:.62em;white-space:nowrap}
+#how .rb-steps{grid-template-columns:repeat(5,1fr)}
+      #how .rb-steps a{color:#e3c3a0!important}
+      #how .rb-steps a i{color:#f3dcc4;background:#1f1003;border-color:#8a5a2c}
+      #how .rb-steps a:hover i{border-color:#ffb066;color:#fff}
+      #how .rb-steps a.done{color:#f3dcc4!important}
+      #how .rb-steps a.done i{background:#c45800;border-color:#c45800;color:#fff}
+      #how .rb-steps a.on{color:#fff!important}
+      #how .rb-steps a.on i{background:#ff7a00;border-color:#ffc27a;color:#fff;box-shadow:0 0 0 5px rgba(255,122,0,.25)}
+      #how .rb-steps a:focus-visible{outline-color:#ffc27a}
+      #how .rb-track{background:#5c3a17;left:10%;right:10%;width:auto}
+      #how .rb-fill{background:linear-gradient(90deg,#c45800,#ff7a00)}
+      #how #s3 .fmedia{position:sticky}
+      @media (max-width:560px){#how .rb-steps a span{font-size:11px;white-space:normal}}
+      @media (max-width:900px){#how #s3 .fmedia{position:static}}
+    </style>
+    <div class="wrap">
+      <div class="fch-intro"><div>
+        <h2>השלבים</h2>
+      </div></div>
+    </div>
+    <nav class="fch-ribbon" aria-label="סרגל השלבים">
+      <div class="rb-in">
+        <div class="rb-steps">
+          <div class="rb-track" aria-hidden="true"><span class="rb-fill"></span></div>
+          <a href="#s1"><i>1</i><span>מודל ברוויט</span></a>
+          <a href="#s2"><i>2</i><span>לוחצים על הכפתור</span></a>
+          <a href="#s3"><i>3</i><span>משנים</span></a>
+          <a href="#s4"><i>4</i><span>כתיבה לרוויט</span></a>
+          <a href="#s5"><i>5</i><span>רוויט משתנה</span></a>
         </div>
-
-        <article class="oyl-panel">
-          <div class="oyl-media">
-            <span class="oyl-id oyl-mono">REVIT_02</span>
-            <video class="dm-capvid dm-hold" src="media/dm-revit-after.mp4?v=8" poster="media/dm-revit-after.jpg?v=8" muted loop playsinline preload="metadata"></video>
-            <!-- the caption follows the SELECTION inside the clip: the RED demolished element is
-                 selected first, the GREEN moved one from 8.85s on.
-                 ⛔ Do not re-derive this from the window's colour - BOTH windows carry permanent
-                 graphic overrides, so the pixels are red or green regardless of what is selected.
-                 It was read off the Properties panel instead: at t=4 it shows Mark 3144 and
-                 "Phase Demolished: Phase 2", which is the red copy (the real window is Mark 2673
-                 and is not demolished). Re-read the panel, not the colour, if the clip is re-cut. -->
-            <span class="dm-cap oyl-mono is-on" dir="ltr" data-from="0"><b>Revit comments</b>Window 80/200 - id 7808969 - WAS HERE</span>
-            <span class="dm-cap oyl-mono" dir="ltr" data-from="8.85"><b>Revit comments</b>Window 80/200 - id 7808969 - moved 15cm along the wall, 10cm up - host EXT 25-CN 2-XP 5-TRM 2-IP id 11157067 - approved 11/08/2026 by <i class="dm-client" dir="rtl">אלי כהן</i></span>
-            </div>
-          <div class="oyl-body">
-            <span class="oyl-kick oyl-mono">BACK IN REVIT</span>
-            <div class="oyl-hud oyl-mono"><b>CHANGE-SET</b><b>SAVE AS</b><b class="on">WRITE-BACK</b></div>
-            <h3>המודל חוזר עם ההחלטות</h3>
-            <p>עותק חדש של הקובץ: הקיר נסגר, החלון זז, ורשומת האישור נשמרת. ההחלטות חוזרות אל קובץ הרוויט שלך - לא לענן של אף אחד.</p>
-          </div>
-        </article>
-        <!-- the floating approval card lived here until 2026-08-11. Removed by Omer's call:
-             the REVIT_02 clip now shows the real Revit Comments on the moved window, so the
-             card was a second, hand-typed copy of the same record sitting on top of the
-             genuine one. ⛔ Do not re-add it - the proof is that Revit itself says it.
-             Its styling is still in oymer-pairs.css (.dm-approval) if it ever comes back. -->
       </div>
-
-      </div>
-
+    </nav>
+    <div class="wrap">
+      <article class="fstep" id="s1">
+        <div class="frail"><b>1</b></div>
+        <div class="fhead"><h3>מודל ברוויט</h3><p>הפרויקט שלך, כמו שהוא ברוויט.</p></div>
+        <div class="fmedia"><figure class="shot"><video src="media/dm/steps/s1-revit.mp4?v=1" poster="media/dm/steps/s1-revit.jpg?v=1" autoplay muted loop playsinline preload="metadata"></video><figcaption>חדר האוכל ברוויט, לפני כל שינוי.</figcaption></figure></div>
+      </article>
+      <article class="fstep" id="s2">
+        <div class="frail"><b>2</b></div>
+        <div class="fhead"><h3>לוחצים על הכפתור</h3><p>כפתור אחד בלשונית BIM VR ברוויט פותח את המודל בדפדפן.</p></div>
+        <div class="fmedia"><figure class="shot"><video src="media/dm/steps/s2-button.mp4?v=2" poster="media/dm/steps/s2-button.jpg?v=2" autoplay muted loop playsinline preload="metadata"></video><figcaption>כפתור DecisionMaker ברצועת הכלים של רוויט.</figcaption></figure></div>
+      </article>
+      <article class="fstep" id="s3">
+        <div class="frail"><b>3</b></div>
+        <div class="fhead"><h3>מנווטים, רואים ומשנים</h3><p>הולכים בתוך הבניין. אומרים מה לשנות, בשורה אחת.</p></div>
+        <div class="fmedia"><figure class="shot"><video src="media/dm/steps/s3-nav.mp4?v=3" poster="media/dm/steps/s3-nav.jpg?v=2" autoplay muted loop playsinline preload="metadata"></video><figcaption>מהכניסה עד חדר האוכל.</figcaption></figure></div>
+      </article>
+      <article class="fstep fsub" id="s3-1">
+        <div class="frail"><b>3.1</b></div>
+        <div class="fhead"><h3>מידע</h3><p>שואלים על כל אלמנט ורואים את המאפיינים האמיתיים שלו ברוויט.</p></div>
+        <div class="fmedia"><figure class="shot"><video src="media/dm/steps/s3-info.mp4?v=2" poster="media/dm/steps/s3-info.jpg?v=2" autoplay muted loop playsinline preload="metadata"></video><figcaption>הקיר, עם המאפיינים האמיתיים שלו מרוויט.</figcaption></figure></div>
+      </article>
+      <article class="fstep fsub" id="s3-2">
+        <div class="frail"><b>3.2</b></div>
+        <div class="fhead"><h3>צביעה</h3><p>מחליפים גימור.</p></div>
+        <div class="fmedia"><figure class="shot"><video src="media/dm/steps/s3-paint.mp4?v=2" poster="media/dm/steps/s3-paint.jpg?v=2" autoplay muted loop playsinline preload="metadata"></video><figcaption>רצפת העץ הופכת לאריחים.</figcaption></figure></div>
+      </article>
+      <article class="fstep fsub" id="s3-3">
+        <div class="frail"><b>3.3</b></div>
+        <div class="fhead"><h3>הזזה</h3><p>מזיזים אובייקט למרחק מדויק.</p></div>
+        <div class="fmedia"><figure class="shot"><video src="media/dm/steps/s3-move.mp4?v=2" poster="media/dm/steps/s3-move.jpg?v=2" autoplay muted loop playsinline preload="metadata"></video><figcaption>המסך זז 50 ס״מ שמאלה.</figcaption></figure></div>
+      </article>
+      <article class="fstep fsub" id="s3-4">
+        <div class="frail"><b>3.4</b></div>
+        <div class="fhead"><h3>החלפה</h3><p>מחליפים אובייקט באובייקט אחר.</p></div>
+        <div class="fmedia"><figure class="shot"><video src="media/dm/steps/s3-swap.mp4?v=2" poster="media/dm/steps/s3-swap.jpg?v=2" autoplay muted loop playsinline preload="metadata"></video><figcaption>שני חלונות הופכים לחלונות עגולים.</figcaption></figure></div>
+      </article>
+      <article class="fstep" id="s4">
+        <div class="frail"><b>4</b></div>
+        <div class="fhead"><h3>כתיבה לרוויט</h3><p>שורה אחת כותבת את כל השינויים חזרה לרוויט.</p></div>
+        <div class="fmedia"><figure class="shot"><video src="media/dm/steps/s4-write.mp4?v=1" poster="media/dm/steps/s4-write.jpg?v=1" autoplay muted loop playsinline preload="metadata"></video><figcaption>4 שינויים נכתבו לרוויט.</figcaption></figure></div>
+      </article>
+      <article class="fstep" id="s5">
+        <div class="frail"><b>5</b></div>
+        <div class="fhead"><h3>השינויים בתוך האלמנטים ברוויט</h3><p>השינויים נמצאים באלמנטים עצמם ברוויט.</p></div>
+        <div class="fmedia"><figure class="shot"><video src="media/dm/steps/s5-revit.mp4?v=1" poster="media/dm/steps/s5-revit.jpg?v=1" autoplay muted loop playsinline preload="metadata"></video><figcaption>החלון החדש ברוויט. ההחלטה כתובה בשדה Comments שלו.</figcaption></figure></div>
+      </article>
     </div>
-    </div>
+    <script>
+      (function () {
+        var links = [].slice.call(document.querySelectorAll("#how .rb-steps a")), fill = document.querySelector("#how .rb-fill");
+        if (!links.length || !("IntersectionObserver" in window)) return;
+        var ids = links.map(function (a) { return a.getAttribute("href").slice(1); });
+        function set(id) { var k = ids.indexOf(id); if (k < 0) return;
+          links.forEach(function (a, i) { a.classList.toggle("on", i === k); a.classList.toggle("done", i < k); });
+          if (fill) fill.style.setProperty("--p", (k / (ids.length - 1) * 100) + "%"); }
+        var io = new IntersectionObserver(function (ents) { ents.forEach(function (en) { if (en.isIntersecting) set(en.target.id); }); }, { rootMargin: "-45% 0px -50% 0px" });
+        document.querySelectorAll("#how .fstep").forEach(function (s) { io.observe(s); });
+      })();
+    </script>
   </section>
 
   <section class="backsuite c1" aria-label="חזרה לחבילה">
