@@ -18,7 +18,7 @@
   var GROUP = ["BIM VR Suite", "bimsuite.html"];
   var SUITE = [
     ["DecisionMaker",  "suite-decisionmaker.html"],
-    ["Viewer",         "suite-viewer.html"],
+    ["BIM AiLive",     "suite-viewer.html", true],
     ["Family Creator", "suite-familycreator.html"],
     ["Type Studio",    "suite-typestudio.html"]
   ];
@@ -31,6 +31,11 @@
   var OY = "font-size:max(11.5px,.68em)";
   var CMARK = "font-size:.62em;font-weight:700;vertical-align:super;line-height:0;" +
               "margin-inline-start:.12em;opacity:.72;direction:ltr;unicode-bidi:isolate";
+
+  /* the small orange New tag after a product name */
+  var NEWTAG = ' <span style="display:inline-block;margin-right:.45em;padding:.22em .55em;border-radius:999px;' +
+               'background:#ff7a00;color:#fff;font-size:10px;font-weight:700;line-height:1;letter-spacing:.06em;' +
+               'text-transform:uppercase;vertical-align:middle">New</span>';
 
   /* "oYmer <name>(c)" - prefix smaller, orange Y, mark trailing on the right */
   function wordmark(name, isSuite) {
@@ -52,7 +57,7 @@
     opts = opts || {};
     var a = document.createElement("a");
     a.href = l[1];
-    a.innerHTML = wordmark(l[0], !!opts.head);
+    a.innerHTML = wordmark(l[0], !!opts.head) + (l[2] ? NEWTAG : "");
     a.style.cssText = ROW +
       (opts.head ? "padding:9px 12px 6px;font-weight:800;color:#4c2fa8;"
                  : "padding:10px 14px;color:" + (opts.plain ? "#334155;" : "#4a3f6b;")) +

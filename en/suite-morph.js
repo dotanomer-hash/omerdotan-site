@@ -20,7 +20,7 @@
 
   var PRODUCTS = {
     "suite-viewer.html": {
-      hue: "c2", name: 'Viewer', sub: 'The BIM model inside virtual reality.',
+      hue: "c2", name: 'BIM AiLive', isNew: true, sub: 'Your Revit model, brought to life by AI - lights, people, decoration, geometry fixes!!',
       ix: '02', video: '../media/viewer/reel-1.mp4', poster: '../media/viewer/reel-1.jpg',
       oneline: 'Your BIM model inside VR'
     },
@@ -36,7 +36,7 @@
     "suite-familycreator.html": {
       hue: "c3",
       name: 'Family Creator',
-      sub: 'Dynamic Revit families from text and/or a file.',
+      sub: 'Create and edit dynamic Revit families from text or an image.',
       /* what the window looks like back in the suite grid - the back face of the return flip */
       ix: '03',
       video: 'media/lab/fc-plan-loop.mp4?v=1',
@@ -195,7 +195,7 @@
           '<span class="bs-suitetag mh-suite">o<span class="y">Y</span>mer ' +
             '<b>BIM VR</b> Suite<sup class="oyc">&#169;</sup></span>' +
           '<h1 class="mh-prod"><span class="oy">o<span class="yflash">Y</span>mer</span> ' +
-            p.name + '<sup class="oyc">&#169;</sup></h1>' +
+            p.name + '<sup class="oyc">&#169;</sup>' + (p.isNew ? '<span class="oynew">New</span>' : '') + '</h1>' +
           '<p class="sub mh-sub">' + p.sub + '</p>' +
         '</div>' +
       '</section>';
@@ -222,7 +222,7 @@
         '<span class="glow" aria-hidden="true"></span>' +
         '<span class="win">' +
           '<span class="wtop"><span class="rname ltr"><span class="oy">oYmer</span> ' +
-            p.name + '<sup class="oyc">&#169;</sup></span></span>' +
+            p.name + '<sup class="oyc">&#169;</sup>' + (p.isNew ? '<span class="oynew">New</span>' : '') + '</span></span>' +
           '<span class="bezel"><span class="screen">' +
             '<video src="' + p.video + '" poster="' + p.poster + '" muted loop playsinline ' +
               'autoplay preload="metadata" aria-hidden="true"></video>' +

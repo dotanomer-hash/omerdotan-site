@@ -107,6 +107,11 @@
    at a 14-16px base .68em was too small to read */
 .oy{font-size:max(11.5px,.68em)}
 .bs-suitetag .oyc{font-size:.55em;opacity:.72}
+/* the small orange New tag after a product name (BIM AiLive) */
+.oynew{display:inline-block;margin-inline-start:.5em;padding:.24em .6em;border-radius:999px;
+  background:#ff7a00;color:#fff;font-family:"Rubik",sans-serif;font-weight:700;font-size:max(10px,.36em);
+  line-height:1;letter-spacing:.06em;text-transform:uppercase;vertical-align:middle;position:relative;top:-.5em;
+  opacity:1;direction:ltr;unicode-bidi:isolate;text-shadow:none}
 
 .yflash{color:var(--orange);animation:yfl 3.4s ease-in-out infinite}
 @keyframes yfl{0%,100%{color:#ff7a00}50%{color:#ffb266}}

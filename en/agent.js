@@ -184,7 +184,7 @@
     if (has(["service", "offer", "services", "what do you do"]))
       return "We offer: VR implementation for offices, guided VR tours, ready-made tours and VR for existing buildings - and design tools like live multi-user tours. Which one would you like to hear about? (demo)";
     if (has(["product", "products", "software", "app", "decisionmaker", "bim"]))
-      return "The oYmer suite includes: DecisionMaker (a 1:1 approval meeting in VR), VR Tours (tour editor), BIM Viewer (model viewing) and 3D Lab. What would you like to focus on? (demo)";
+      return "The oYmer suite includes: DecisionMaker (a 1:1 approval meeting in VR), VR Tours (tour editor), BIM AiLive (model viewing) and 3D Lab. What would you like to focus on? (demo)";
     if (has(["Omer", "contact", "talk", "phone", "Contact", "meeting"]))
       return "Gladly! You can call or WhatsApp Omer: 054-466-8800, email dotanomer@gmail.com, or leave your details on the \"Contact\" page and Omer will get back to you. (demo)";
     if (has(["hardware", "headset", "quest", "glasses", "equipment"]))
