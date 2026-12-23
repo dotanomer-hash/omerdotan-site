@@ -51,5 +51,19 @@
   "מוצג באמצעות": "Shown with",
   "תוך עריכת שינויים בזמן אמת באמצעות AI. השינויים נכתבים בחזרה ל Revit בתוספת דו\"ח שינויים.": "while changes are made in real time by AI. The changes are written back to Revit, with a change report.",
   "פרוייקט Snowdon": "The Snowdon project",
-  "רק להגיד ל AI מה לשנות (בטקסט או בקול) והשינוי מופיע ברוויט.": "Just tell the AI what to change (in text or by voice), and the change appears in Revit."
+  "רק להגיד ל AI מה לשנות (בטקסט או בקול) והשינוי מופיע ברוויט.": "Just tell the AI what to change (in text or by voice), and the change appears in Revit.",
+  "מנווטים בתוך המבנה (במציאות מדומה או בדפדפן)": "Navigate inside the building (in virtual reality or in the browser)",
+  "מאפייני אובייקט": "Object properties",
+  "שואלים על כל אלמנט ורואים את המאפיינים האמיתיים מתוך ה BIM.": "Ask about any element and see its real properties from the BIM.",
+  "חומרים": "Materials",
+  "מחליפים חומרים של אובייקטים.": "Replace the materials of objects.",
+  "הזזת אובייקטים": "Moving objects",
+  "מזיזים אובייקט למקום הרצוי.": "Move an object to where you want it.",
+  "החלפת אובייקטים": "Swapping objects",
+  "מחיקת אובייקט": "Deleting an object",
+  "מחיקת אובייקט מוחקת אותו מקובץ הרוויט (השינוי נרשם בדו\"ח השינויים).": "Deleting an object deletes it from the Revit file (the change is recorded in the change report).",
+  "השינויים נכתבים לרוויט": "The changes are written to Revit",
+  "השינויים נכנסים לאלמנטים ברוויט ודו\"ח שינויים מונפק מיידית.": "The changes go into the elements in Revit, and a change report is issued at once.",
+  "עריכת שינויים בזמן אמת באמצעות AI. השינויים נכתבים בחזרה ל Revit בתוספת דו\"ח שינויים.": "Changes are made in real time by AI. The changes are written back to Revit, with a change report.",
+  "השולחן הקרוב ו-6 הכיסאות שלו נמחקו.": "The near table and its 6 chairs are deleted."
 }
