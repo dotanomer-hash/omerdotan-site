@@ -46,5 +46,10 @@
   "4 שינויים נכתבו לרוויט.": "4 changes written to Revit.",
   "השינויים בתוך האלמנטים ברוויט": "Revit changes inside the elements",
   "השינויים נמצאים באלמנטים עצמם ברוויט.": "The changes are in the Revit elements themselves.",
-  "החלון החדש ברוויט. ההחלטה כתובה בשדה Comments שלו.": "The new window in Revit. The decision is written in its Comments field."
+  "החלון החדש ברוויט. ההחלטה כתובה בשדה Comments שלו.": "The new window in Revit. The decision is written in its Comments field.",
+  "פרוייקט דיר אל אסד": "The Dir El Asad project",
+  "מוצג באמצעות": "Shown with",
+  "תוך עריכת שינויים בזמן אמת באמצעות AI. השינויים נכתבים בחזרה ל Revit בתוספת דו\"ח שינויים.": "while changes are made in real time by AI. The changes are written back to Revit, with a change report.",
+  "פרוייקט Snowdon": "The Snowdon project",
+  "רק להגיד ל AI מה לשנות (בטקסט או בקול) והשינוי מופיע ברוויט.": "Just tell the AI what to change (in text or by voice), and the change appears in Revit."
 }
