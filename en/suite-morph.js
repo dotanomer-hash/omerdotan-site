@@ -20,7 +20,7 @@
 
   var PRODUCTS = {
     "suite-viewer.html": {
-      hue: "c2", name: 'BIM AiLive', isNew: true, sub: 'Your Revit model, brought to life by AI - lights, people, decoration, geometry fixes!!',
+      hue: "c2", name: 'BIM AiLive', isNew: true, sub: 'Your BIM model, brought to life by AI - lights, people, decoration, geometry fixes!!',
       ix: '02', video: '../media/viewer/reel-1.mp4', poster: '../media/viewer/reel-1.jpg',
       oneline: 'Your BIM model inside VR'
     },

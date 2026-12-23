@@ -18,7 +18,7 @@ window.OYMER_FAQ = [
   "Five stages: getting to know the office (projects, team, technology, expectations) · a work plan (fitting VR to the projects, infrastructure, training plan, pilot) · training (VR + supporting software) · setting the process (an office standard) · and ongoing support. The goal: VR as a permanent, everyday work tool in the office, not a one-time demo.",
   "A VR tour of an existing building, based on filming on site with VR cameras - no 3D model needed. It suits real estate agents who want to show a property without a visit, and architects who want to study a building remotely or plan a renovation.",
   /* --- מוצרים (FAQ.html, same order as the questions there) --- */
-  "A suite of BIM products in VR that complete each other and bring virtual reality to the building world:\noYmer DecisionMaker - a 1:1 approval meeting\noYmer BIM AiLive - your BIM model inside VR\noYmer Family Creator - dynamic families for Revit\noYmer Type Studio - new types inside Revit\nAlongside them:\noYmer VR Tours - 360° tours\noYmer VR Lab - our research and development lab",
+  "A suite of BIM products in VR that complete each other and bring virtual reality to the building world:\noYmer DecisionMaker - a 1:1 approval meeting\noYmer BIM AiLive© - your BIM model inside VR\noYmer Family Creator - dynamic families for Revit\noYmer Type Studio - new types inside Revit\nAlongside them:\noYmer VR Tours - 360° tours\noYmer VR Lab - our research and development lab",
   "A 1:1 approval meeting. The client walks into the space before it is built, at real size - not a presentation, they are standing inside - and decides from within VR: change a finish, swap furniture, move a window. No more \"I didn't understand\" and no more \"I didn't see it\". The decisions go back to your Revit file together with the approval record - not to anyone's cloud.",
   "No. The decisions are written to a new copy of the file (Save As): the wall closes, the window moves and the approval record is saved - and the original stays exactly as it was. The model stays with you, in the office.",
   "Be there - see, feel, decide. Export the model from Revit and walk through it at 1:1 scale in a VR headset (or in the browser) - check the space and the materials before construction. No installation, free.",
@@ -27,8 +27,8 @@ window.OYMER_FAQ = [
   "Family Creator creates a new family from scratch - a new .rfa file from a catalogue or a description. Type Studio works on a family that already exists in the project and creates new types from it by moving sliders. One creates, the other adjusts - and both save the manual parameter work.",
   "A free 360° tour editor: create a tour from your phone or from the model, and show it in the browser or in a Quest headset at 1:1 scale. Room names inside the tour itself, navigation arrows so the client never gets lost, and a guided tour option - stop at any point and explain.",
   "The research and development lab for our virtual reality products. Every object - the wand that replaces the controller in your hand, the navigation and info points, the objects that change the room - is built and tested in the lab at every size and in every state, before it goes into the tours and the products.",
-  "BIM AiLive and VR Tours need only a browser; the full experience is with a Meta Quest 3 headset. DecisionMaker, Family Creator and Type Studio work together with Revit in the office - they start from your model and go back to it. No prior VR knowledge needed, we guide you.",
-  "BIM AiLive and VR Tours - free. The other products depend on the size and type of the project, and the right way to start is a short demo on your own project. Talk to me."
+  "BIM AiLive© and VR Tours need only a browser; the full experience is with a Meta Quest 3 headset. DecisionMaker, Family Creator and Type Studio work together with Revit in the office - they start from your model and go back to it. No prior VR knowledge needed, we guide you.",
+  "BIM AiLive© and VR Tours - free. The other products depend on the size and type of the project, and the right way to start is a short demo on your own project. Talk to me."
 ];
 
 var OYMER_SERVICES = [
@@ -161,7 +161,7 @@ var OYMER_SERVICES = [
   var OYMER_PRODUCTS = [
     ["oYmer DecisionMaker", "../DecisionMaker.html"],
     ["oYmer VR Tours", "../VRTours.html"],
-    ["oYmer BIM AiLive", "../BIMViewer.html"],
+    ["oYmer BIM AiLive©", "../BIMViewer.html"],
     ["oYmer VR Lab", "../Lab3D.html"]
   ];
 

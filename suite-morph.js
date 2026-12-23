@@ -20,7 +20,7 @@
 
   var PRODUCTS = {
     "suite-viewer.html": {
-      hue: "c2", name: 'BIM AiLive', isNew: true, sub: 'מודל הרוויט שלכם קם לחיים בעזרת AI - תאורה, אנשים, עיצוב, תיקוני גאומטריה!!',
+      hue: "c2", name: 'BIM AiLive', isNew: true, sub: 'מודל ה BIM שלכם קם לחיים בעזרת AI - תאורה, אנשים, עיצוב, תיקוני גאומטריה!!',
       ix: '02', video: 'media/viewer/reel-1.mp4', poster: 'media/viewer/reel-1.jpg',
       oneline: 'מודל ה BIM בתוך ה VR'
     },
