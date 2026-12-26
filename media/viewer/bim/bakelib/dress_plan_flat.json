@@ -396,6 +396,12 @@
    "normalScale": 1.0
   },
   {
+   "id": "fl-screen",
+   "name": "Screen",
+   "color": "#cfe0f2",
+   "rough": 0.2
+  },
+  {
    "id": "dr-floor-oak",
    "name": "Floor - long oak planks (matte)",
    "color": "#9b8063",
@@ -436,10 +442,51 @@
  "rules": [
   {
    "cat": "Doors",
-   "match": "",
+   "name": "Door",
    "what": "door",
-   "base": "fl-lacquer-white",
-   "why": "white doors (they came out black: no finish)"
+   "base": "fl-oak",
+   "parts": {
+    "Dress - Linen oat": "fl-linen-oat",
+    "Dress - Boucle cream": "fl-boucle-cream",
+    "Dress - Velvet sage": "fl-velvet-sage",
+    "Dress - Velvet rust": "fl-velvet-rust",
+    "Dress - Velvet teal": "fl-velvet-teal",
+    "Dress - Wool mustard": "fl-wool-mustard",
+    "Dress - Wool charcoal": "fl-wool-charcoal",
+    "Dress - Bedding white": "fl-bedding-white",
+    "Dress - Duvet sand": "fl-duvet-sand",
+    "Dress - Duvet sage": "fl-duvet-sage",
+    "Dress - Duvet blue": "fl-duvet-blue",
+    "Dress - Duvet blush": "fl-duvet-blush",
+    "Dress - Headboard greige": "fl-headboard-greige",
+    "Dress - Rug wool": "fl-rug-wool",
+    "Dress - Rug kilim": "fl-rug-kilim",
+    "Dress - Curtain linen": "fl-curtain-linen",
+    "Dress - Leather tan": "fl-leather-tan",
+    "Dress - Oak": "fl-oak",
+    "Dress - Walnut": "fl-walnut",
+    "Dress - Lacquer white": "fl-lacquer-white",
+    "Dress - Lacquer graphite": "fl-lacquer-graphite",
+    "Dress - Lacquer sage": "fl-lacquer-sage",
+    "Dress - Quartz": "fl-quartz",
+    "Dress - Marble": "fl-marble",
+    "Dress - Black steel": "fl-black-steel",
+    "Dress - Brass": "fl-brass",
+    "Dress - Steel brushed": "fl-steel-brushed",
+    "Dress - Ceramic white": "fl-ceramic-white",
+    "Dress - Cooktop black": "fl-cooktop-black",
+    "Dress - Mirror": "fl-mirror",
+    "Dress - Lamp shade": "fl-lamp-shade",
+    "Dress - Shower glass": "fl-shower-glass",
+    "Dress - Tile wall": "fl-tile-wall",
+    "Dress - Tile wall green": "fl-tile-wall-green",
+    "Dress - Towel": "fl-towel",
+    "תמונת טלויזיה": "fl-tv",
+    "Dress - Velvet navy": "fl-velvet-navy",
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
+   },
+   "why": "each part keeps the material it was built with"
   },
   {
    "cat": "Furniture",
@@ -484,7 +531,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -531,7 +579,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -578,7 +627,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -625,7 +675,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -672,7 +723,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -719,7 +771,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -766,7 +819,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -813,7 +867,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -860,7 +915,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -907,7 +963,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -954,7 +1011,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -1001,7 +1059,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -1048,7 +1107,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -1095,7 +1155,56 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
+   },
+   "why": "each part keeps the material it was built with"
+  },
+  {
+   "cat": "Furniture",
+   "name": "Laptop",
+   "what": "laptop",
+   "base": "fl-oak",
+   "parts": {
+    "Dress - Linen oat": "fl-linen-oat",
+    "Dress - Boucle cream": "fl-boucle-cream",
+    "Dress - Velvet sage": "fl-velvet-sage",
+    "Dress - Velvet rust": "fl-velvet-rust",
+    "Dress - Velvet teal": "fl-velvet-teal",
+    "Dress - Wool mustard": "fl-wool-mustard",
+    "Dress - Wool charcoal": "fl-wool-charcoal",
+    "Dress - Bedding white": "fl-bedding-white",
+    "Dress - Duvet sand": "fl-duvet-sand",
+    "Dress - Duvet sage": "fl-duvet-sage",
+    "Dress - Duvet blue": "fl-duvet-blue",
+    "Dress - Duvet blush": "fl-duvet-blush",
+    "Dress - Headboard greige": "fl-headboard-greige",
+    "Dress - Rug wool": "fl-rug-wool",
+    "Dress - Rug kilim": "fl-rug-kilim",
+    "Dress - Curtain linen": "fl-curtain-linen",
+    "Dress - Leather tan": "fl-leather-tan",
+    "Dress - Oak": "fl-oak",
+    "Dress - Walnut": "fl-walnut",
+    "Dress - Lacquer white": "fl-lacquer-white",
+    "Dress - Lacquer graphite": "fl-lacquer-graphite",
+    "Dress - Lacquer sage": "fl-lacquer-sage",
+    "Dress - Quartz": "fl-quartz",
+    "Dress - Marble": "fl-marble",
+    "Dress - Black steel": "fl-black-steel",
+    "Dress - Brass": "fl-brass",
+    "Dress - Steel brushed": "fl-steel-brushed",
+    "Dress - Ceramic white": "fl-ceramic-white",
+    "Dress - Cooktop black": "fl-cooktop-black",
+    "Dress - Mirror": "fl-mirror",
+    "Dress - Lamp shade": "fl-lamp-shade",
+    "Dress - Shower glass": "fl-shower-glass",
+    "Dress - Tile wall": "fl-tile-wall",
+    "Dress - Tile wall green": "fl-tile-wall-green",
+    "Dress - Towel": "fl-towel",
+    "תמונת טלויזיה": "fl-tv",
+    "Dress - Velvet navy": "fl-velvet-navy",
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -1142,7 +1251,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -1189,7 +1299,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -1236,7 +1347,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -1283,7 +1395,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -1330,7 +1443,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -1377,7 +1491,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -1424,7 +1539,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -1471,7 +1587,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -1518,7 +1635,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -1565,7 +1683,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -1612,7 +1731,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -1659,7 +1779,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -1706,7 +1827,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -1753,7 +1875,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -1800,7 +1923,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -1847,7 +1971,8 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
   },
@@ -1894,9 +2019,17 @@
     "Dress - Towel": "fl-towel",
     "תמונת טלויזיה": "fl-tv",
     "Dress - Velvet navy": "fl-velvet-navy",
-    "Dress - Leather black": "fl-leather-black"
+    "Dress - Leather black": "fl-leather-black",
+    "Dress - Screen": "fl-screen"
    },
    "why": "each part keeps the material it was built with"
+  },
+  {
+   "cat": "Doors",
+   "match": "",
+   "what": "door",
+   "base": "fl-lacquer-white",
+   "why": "white doors (they came out black: no finish)"
   }
  ],
  "start": {
@@ -2015,43 +2148,37 @@
     {
      "item": "painting",
      "how": "painting",
+     "list": "bakelib/paintings/modern.json",
+     "first": 0,
      "height": 1.55,
-     "maxW": 1.1,
-     "maxH": 0.8,
-     "border": 0.05,
-     "frameColor": "#2b2c2e",
+     "maxW": 1.2,
+     "maxH": 0.9,
+     "border": 0.025,
+     "frameColor": "#1c1d1f",
      "rooms": [
       "דירה מס 176",
       "דירה מס 161",
       "דירה מס 161"
      ],
-     "why": "pictures on the living and dining walls"
+     "why": "modern prints on the living and dining walls"
     },
     {
      "item": "painting",
      "how": "painting",
+     "list": "bakelib/paintings/modern.json",
+     "first": 3,
      "height": 1.5,
-     "maxW": 0.8,
-     "maxH": 0.7,
-     "border": 0.05,
-     "frameColor": "#c9a06a",
+     "maxW": 0.9,
+     "maxH": 0.8,
+     "border": 0.025,
+     "frameColor": "#b08a5a",
      "rooms": [
       "דירה מס 163",
       "דירה מס 165",
       "דירה מס 166",
       "דירה מס 167"
      ],
-     "why": "a picture in every bedroom"
-    },
-    {
-     "item": "potted_plant_01",
-     "how": "byWall",
-     "off": 0.45,
-     "rooms": [
-      "דירה מס 176",
-      "דירה מס 161"
-     ],
-     "why": "a tall plant in the living room and by the dining table"
+     "why": "a modern print in every bedroom"
     },
     {
      "item": "potted_plant_02",
@@ -2109,6 +2236,17 @@
      "max": 1
     },
     {
+     "item": "chess_set",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "Dining table"
+      ]
+     },
+     "why": "a chess game in the middle of the dining table: the father and a son play",
+     "max": 1
+    },
+    {
      "item": "wooden_bowl_01",
      "how": "onTopOf",
      "of": {
@@ -2116,8 +2254,82 @@
        "Dining table"
       ]
      },
-     "why": "a bowl in the middle of the dining table",
-     "max": 1
+     "why": "a bowl at the west end of the dining table",
+     "skipCentre": true,
+     "max": 1,
+     "grid": 9,
+     "near": [
+      0.13,
+      0.5
+     ]
+    },
+    {
+     "item": "food_apple_01",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "Dining table"
+      ]
+     },
+     "why": "apples beside the bowl",
+     "skipCentre": true,
+     "max": 1,
+     "grid": 9,
+     "near": [
+      0.22,
+      0.36
+     ]
+    },
+    {
+     "item": "food_pears_asian_01",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "Dining table"
+      ]
+     },
+     "why": "pears beside the bowl",
+     "skipCentre": true,
+     "max": 1,
+     "grid": 9,
+     "near": [
+      0.22,
+      0.64
+     ]
+    },
+    {
+     "item": "carrot_cake",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "Dining table"
+      ]
+     },
+     "why": "a cake",
+     "skipCentre": true,
+     "max": 1,
+     "grid": 9,
+     "near": [
+      0.31,
+      0.5
+     ]
+    },
+    {
+     "item": "tea_set_01",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "Dining table"
+      ]
+     },
+     "why": "the tea set",
+     "skipCentre": true,
+     "max": 1,
+     "grid": 9,
+     "near": [
+      0.76,
+      0.5
+     ]
     },
     {
      "item": "jug_01",
@@ -2129,20 +2341,221 @@
      },
      "why": "a water jug",
      "skipCentre": true,
-     "max": 1
+     "max": 1,
+     "grid": 9,
+     "near": [
+      0.88,
+      0.62
+     ]
     },
     {
-     "item": "tea_set_01",
+     "item": "brass_vase_01",
      "how": "onTopOf",
      "of": {
       "names": [
        "Dining table"
       ]
      },
-     "why": "a cup",
+     "why": "a brass vase at the east end",
+     "skipCentre": true,
+     "max": 1,
+     "grid": 9,
+     "near": [
+      0.93,
+      0.42
+     ]
+    },
+    {
+     "item": "wooden_cutting_board",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "Kitchen counter"
+      ],
+      "part": "Dress - Quartz"
+     },
+     "why": "a cutting board on each worktop",
+     "skipCentre": true,
+     "grid": 9,
+     "near": [
+      0.3,
+      0.6
+     ]
+    },
+    {
+     "item": "wine_bottles_01",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "Kitchen counter"
+      ],
+      "part": "Dress - Quartz"
+     },
+     "why": "wine bottles on the worktop",
+     "skipCentre": true,
+     "grid": 9,
+     "max": 1,
+     "near": [
+      0.9,
+      0.4
+     ]
+    },
+    {
+     "item": "lemon",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "Kitchen counter"
+      ],
+      "part": "Dress - Quartz"
+     },
+     "why": "lemons",
+     "skipCentre": true,
+     "grid": 9,
+     "near": [
+      0.42,
+      0.7
+     ]
+    },
+    {
+     "item": "food_lime_01",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "Kitchen counter"
+      ],
+      "part": "Dress - Quartz"
+     },
+     "why": "limes",
+     "skipCentre": true,
+     "grid": 9,
+     "max": 1,
+     "near": [
+      0.5,
+      0.7
+     ]
+    },
+    {
+     "item": "plastic_thermos",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "Kitchen counter"
+      ],
+      "part": "Dress - Quartz"
+     },
+     "why": "a thermos",
+     "skipCentre": true,
+     "grid": 9,
+     "max": 1,
+     "near": [
+      0.7,
+      0.3
+     ]
+    },
+    {
+     "item": "potted_plant_04",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "Kitchen counter"
+      ],
+      "part": "Dress - Quartz"
+     },
+     "why": "a herb pot on each worktop",
+     "skipCentre": true,
+     "grid": 9,
+     "near": [
+      0.12,
+      0.3
+     ]
+    },
+    {
+     "item": "ceramic_vase_03",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "Kitchen counter"
+      ],
+      "part": "Dress - Quartz"
+     },
+     "why": "a jar",
+     "skipCentre": true,
+     "grid": 9,
+     "max": 1,
+     "near": [
+      0.6,
+      0.3
+     ]
+    },
+    {
+     "item": "strawberry_chocolate_cake",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "Kitchen island"
+      ]
+     },
+     "why": "a cake on the island",
+     "skipCentre": true,
+     "max": 1,
+     "grid": 9,
+     "near": [
+      0.5,
+      0.1
+     ]
+    },
+    {
+     "item": "wooden_cutting_board",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "Kitchen island"
+      ]
+     },
+     "why": "a cutting board on the island",
+     "skipCentre": true,
+     "max": 1,
+     "grid": 9,
+     "near": [
+      0.55,
+      0.33
+     ]
+    },
+    {
+     "item": "food_apple_01",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "Kitchen island"
+      ]
+     },
+     "why": "apples on the island",
+     "skipCentre": true,
+     "max": 1,
+     "grid": 9,
+     "near": [
+      0.3,
+      0.24
+     ]
+    },
+    {
+     "item": "tea_set_01",
+     "how": "onTopOf",
+     "of": {
+      "names": [
+       "Kitchen island"
+      ]
+     },
+     "why": "a cup on the island",
      "node": "tea_set_01_cup_small_01",
      "skipCentre": true,
-     "max": 1
+     "max": 1,
+     "grid": 9,
+     "near": [
+      0.3,
+      0.93
+     ]
     },
     {
      "item": "wooden_lantern_01",
@@ -2178,7 +2591,12 @@
      },
      "why": "a vase on the island",
      "skipCentre": true,
-     "max": 1
+     "max": 1,
+     "grid": 9,
+     "near": [
+      0.75,
+      0.93
+     ]
     },
     {
      "item": "croissant",
@@ -2190,18 +2608,12 @@
      },
      "why": "breakfast on the island",
      "skipCentre": true,
-     "max": 1
-    },
-    {
-     "item": "book_encyclopedia_set_01",
-     "how": "onTopOf",
-     "of": {
-      "names": [
-       "Desk"
-      ]
-     },
-     "why": "books on each desk",
-     "skipCentre": true
+     "max": 1,
+     "grid": 9,
+     "near": [
+      0.7,
+      0.2
+     ]
     },
     {
      "item": "ceramic_vase_04",
@@ -2224,6 +2636,35 @@
      },
      "why": "a small plant on the side table",
      "max": 1
+    },
+    {
+     "item": "potted_plant_01",
+     "how": "at",
+     "level": 30.5,
+     "at": [
+      10.67,
+      -10.6
+     ],
+     "atAny": [
+      [
+       10.67,
+       -10.6
+      ],
+      [
+       10.9,
+       -10.62
+      ],
+      [
+       11.15,
+       -10.6
+      ],
+      [
+       10.45,
+       -10.62
+      ]
+     ],
+     "yaw": 0,
+     "why": "the tall plant by the north wall of the living room (12-27 his words: the plant is gone, only its shadow remains - the wall rule had refused it)"
     },
     {
      "item": "outdoor_table_chair_set_01",
@@ -2315,25 +2756,25 @@
    ],
    "people": [
     {
-     "who": "Male_Adult_03__sit_table",
+     "who": "Male_Adult_03__sit_table_smile",
      "how": "sitAt",
      "of": {
       "name": "Chair"
      },
      "set": 4,
-     "why": "the father at the dining table"
+     "why": "the father at the dining table, playing chess"
     },
     {
-     "who": "Male_Child_01__sit_table",
+     "who": "Male_Child_01__sit_table_smile",
      "how": "sitAt",
      "of": {
       "name": "Chair"
      },
-     "set": 1,
-     "why": "a son at the dining table, across from his father"
+     "set": 3,
+     "why": "a son across the chess board from his father"
     },
     {
-     "who": "Female_Child_01__sit_chair",
+     "who": "Female_Child_01__sit_chair_smile",
      "how": "sitAt",
      "of": {
       "name": "Armchair"
@@ -2342,14 +2783,14 @@
      "why": "the daughter in the armchair"
     },
     {
-     "who": "Male_Child_02__talk",
+     "who": "Male_Child_02__talk_smile",
      "how": "standAt",
      "role": "anyone",
-     "room": "דירה מס 176",
-     "why": "the second son in the living room"
+     "room": "דירה מס 161",
+     "why": "the second son in the kitchen with his mother"
     },
     {
-     "who": "Female_Adult_07__talk",
+     "who": "Female_Adult_07__talk_smile",
      "how": "standAt",
      "role": "anyone",
      "room": "דירה מס 161",

@@ -1,0 +1,92 @@
+[
+ {
+  "file": "modern/m01.jpg",
+  "w": 1800,
+  "h": 1250,
+  "title": "Arches and a sun",
+  "artist": "oYmer BIM AiLive",
+  "date": "2026",
+  "source": "drawn by flat/make_modern_art.py (no licence needed)"
+ },
+ {
+  "file": "modern/m02.jpg",
+  "w": 1800,
+  "h": 1200,
+  "title": "Four hills",
+  "artist": "oYmer BIM AiLive",
+  "date": "2026",
+  "source": "drawn by flat/make_modern_art.py (no licence needed)"
+ },
+ {
+  "file": "modern/m03.jpg",
+  "w": 1250,
+  "h": 1700,
+  "title": "Leaves",
+  "artist": "oYmer BIM AiLive",
+  "date": "2026",
+  "source": "drawn by flat/make_modern_art.py (no licence needed)"
+ },
+ {
+  "file": "modern/m04.jpg",
+  "w": 1800,
+  "h": 1250,
+  "title": "Two moons",
+  "artist": "oYmer BIM AiLive",
+  "date": "2026",
+  "source": "drawn by flat/make_modern_art.py (no licence needed)"
+ },
+ {
+  "file": "modern/m05.jpg",
+  "w": 1250,
+  "h": 1650,
+  "title": "Six fields",
+  "artist": "oYmer BIM AiLive",
+  "date": "2026",
+  "source": "drawn by flat/make_modern_art.py (no licence needed)"
+ },
+ {
+  "file": "modern/m06.jpg",
+  "w": 1800,
+  "h": 1200,
+  "title": "One line",
+  "artist": "oYmer BIM AiLive",
+  "date": "2026",
+  "source": "drawn by flat/make_modern_art.py (no licence needed)"
+ },
+ {
+  "file": "modern/m07.jpg",
+  "w": 1500,
+  "h": 1500,
+  "title": "Arcs",
+  "artist": "oYmer BIM AiLive",
+  "date": "2026",
+  "source": "drawn by flat/make_modern_art.py (no licence needed)"
+ },
+ {
+  "file": "modern/m08.jpg",
+  "w": 1250,
+  "h": 1650,
+  "title": "Vase",
+  "artist": "oYmer BIM AiLive",
+  "date": "2026",
+  "source": "drawn by flat/make_modern_art.py (no licence needed)"
+ },
+ {
+  "file": "modern/m09.jpg",
+  "w": 1800,
+  "h": 1200,
+  "title": "Sun over the sea",
+  "artist": "oYmer BIM AiLive",
+  "date": "2026",
+  "source": "drawn by flat/make_modern_art.py (no licence needed)"
+ },
+ {
+  "file": "modern/m10.jpg",
+  "w": 1250,
+  "h": 1650,
+  "title": "Stones",
+  "artist": "oYmer BIM AiLive",
+  "date": "2026",
+  "source": "drawn by flat/make_modern_art.py (no licence needed)"
+ }
+]

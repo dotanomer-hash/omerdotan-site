@@ -1,44 +1,44 @@
 {
  "Doors": {
-  "verts": 8232,
-  "file": "vlm_Doors_f11.bin",
-  "maxIrradiance": 1.992,
+  "verts": 27150,
+  "file": "vlm_Doors_f12.bin",
+  "maxIrradiance": 2.84,
   "exp": 2.3
  },
  "Furniture": {
-  "verts": 245537,
-  "file": "vlm_Furniture_f11.bin",
-  "maxIrradiance": 19.774,
+  "verts": 279570,
+  "file": "vlm_Furniture_f12.bin",
+  "maxIrradiance": 15.246,
   "exp": 2.3
  },
  "Generic Models": {
   "verts": 912,
-  "file": "vlm_Generic_Models_f11.bin",
+  "file": "vlm_Generic_Models_f12.bin",
   "maxIrradiance": 3.351,
   "exp": 2.3
  },
  "Lighting Fixtures": {
   "verts": 995,
-  "file": "vlm_Lighting_Fixtures_f11.bin",
+  "file": "vlm_Lighting_Fixtures_f12.bin",
   "maxIrradiance": 14.877,
   "exp": 2.3
  },
  "Plumbing Fixtures": {
   "verts": 11998,
-  "file": "vlm_Plumbing_Fixtures_f11.bin",
-  "maxIrradiance": 3.734,
+  "file": "vlm_Plumbing_Fixtures_f12.bin",
+  "maxIrradiance": 4.208,
   "exp": 2.3
  },
  "Railings": {
   "verts": 9056,
-  "file": "vlm_Railings_f11.bin",
-  "maxIrradiance": 3.148,
+  "file": "vlm_Railings_f12.bin",
+  "maxIrradiance": 3.159,
   "exp": 2.3
  },
  "Windows": {
   "verts": 3336,
-  "file": "vlm_Windows_f11.bin",
-  "maxIrradiance": 3.532,
+  "file": "vlm_Windows_f12.bin",
+  "maxIrradiance": 3.526,
   "exp": 4.0
  }
 }

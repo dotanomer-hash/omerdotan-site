@@ -48,6 +48,8 @@
         // the flat top of the furniture: its highest surface, the same height (2 cm) under the item's whole base
         each(o, function (el, ei) { var b = el.bbox, where = el.name + ' #' + el.id, tried = 0, tl = {}, last = null, top = -1e9, G = o.grid || 5;
           var pts = [[0.5, 0.5]]; for (var gz = 0; gz < G; gz++) for (var gx = 0; gx < G; gx++) pts.push([(gx + 0.5) / G, (gz + 0.5) / G]);
+          // o.near (2026-12-27): [u, v] on the top (0..1 across its box) - the spots are tried from the nearest one, so the plan can say 'at the west end', 'in the middle line'
+          if (o.near) { var c0 = pts.shift(); pts.sort(function (p, q) { return Math.hypot(p[0] - o.near[0], p[1] - o.near[1]) - Math.hypot(q[0] - o.near[0], q[1] - o.near[1]); }); pts.unshift(c0); }
           // ⛔ MEASURED 2026-11-13: (1) the 9 'Desk' elements are a slab from 0.50 to 0.70 m - their box does not start at the floor,
           // so the top's height is taken from the FLOOR. (2) the highest surface of a table set is a chair back: 'part' names the
           // Revit part that is the top.

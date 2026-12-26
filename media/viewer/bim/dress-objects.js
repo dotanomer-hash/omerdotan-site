@@ -251,7 +251,7 @@
         // PAINTINGS WITH FRAMES (his words "i want paintings with frames on the walls"; his OK for 12 public-domain paintings,
         // Art Institute of Chicago CC0). Our own frame (4 wooden bars + the canvas), sized from the picture's own proportions,
         // hung on a free flat wall by the same checks as the clock.
-        var PL = JSON.parse(window.__dressGet('bakelib/paintings/paintings.json').text), pi = 0;
+        var PL = JSON.parse(window.__dressGet(o.list || 'bakelib/paintings/paintings.json').text), pi = o.first || 0;   // o.list / o.first (2026-12-27): the plan's own picture list, and the picture it starts from
         (o.rooms || []).forEach(function (room) {
           var pc = PL[pi % PL.length], ar = pc.w / pc.h, W = ar >= 1 ? o.maxW : o.maxH * ar, Hh = ar >= 1 ? o.maxW / ar : o.maxH;
           if (Hh > o.maxH) { Hh = o.maxH; W = Hh * ar; }

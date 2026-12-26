@@ -6,8 +6,8 @@
   "units": "m",
   "up": "Y",
   "counts": {
-    "elements": 190,
-    "tris": 421860,
+    "elements": 192,
+    "tris": 637995,
     "context": 0
   },
   "scopeBox": null,
@@ -462,6 +462,10 @@
     {
       "name": "Dress - Leather black",
       "color": "#1f1e1d"
+    },
+    {
+      "name": "Dress - Screen",
+      "color": "#cfe0f2"
     }
   ],
   "files": {
