@@ -1,0 +1,471 @@
+{
+  "version": 1,
+  "packId": "Flat_L3",
+  "source": "apartment (Revit)",
+  "exported": "2026-12-24T18:13:44",
+  "units": "m",
+  "up": "Y",
+  "counts": {
+    "elements": 190,
+    "tris": 421860,
+    "context": 0
+  },
+  "scopeBox": null,
+  "bounds": {
+    "min": [
+      4.557,
+      30.1,
+      -19.323
+    ],
+    "max": [
+      30.182,
+      33.8,
+      -2.943
+    ]
+  },
+  "categories": [
+    "Walls",
+    "Floors",
+    "Doors",
+    "Railings",
+    "Generic Models",
+    "Windows",
+    "Plumbing Fixtures",
+    "Furniture",
+    "Lighting Fixtures"
+  ],
+  "levels": [
+    "3",
+    "4"
+  ],
+  "rooms": [
+    {
+      "name": "תקשורת",
+      "pos": [
+        13.642,
+        30.5,
+        -11.817
+      ],
+      "level": "3",
+      "number": "דירה מס 65"
+    },
+    {
+      "name": "הידרנט+מים",
+      "pos": [
+        14.332,
+        30.5,
+        -9.169
+      ],
+      "level": "3",
+      "number": "דירה מס 69"
+    },
+    {
+      "name": "הידרנט+מים",
+      "pos": [
+        14.332,
+        30.5,
+        -9.169
+      ],
+      "level": "3",
+      "number": "דירה מס 71"
+    },
+    {
+      "name": "דוודים",
+      "pos": [
+        21.377,
+        30.5,
+        -9.684
+      ],
+      "level": "3",
+      "number": "דירה מס 86"
+    },
+    {
+      "name": "מטבח",
+      "pos": [
+        10.409,
+        30.5,
+        -6.615
+      ],
+      "level": "3",
+      "number": "דירה מס 161"
+    },
+    {
+      "name": "ש. אורחים",
+      "pos": [
+        14.955,
+        30.5,
+        -4.528
+      ],
+      "level": "3",
+      "number": "דירה מס 162"
+    },
+    {
+      "name": "ממ\"ד/ח. שינה",
+      "pos": [
+        17.297,
+        30.5,
+        -5.584
+      ],
+      "level": "3",
+      "number": "דירה מס 163"
+    },
+    {
+      "name": "ח. רחצה",
+      "pos": [
+        19.752,
+        30.5,
+        -5.772
+      ],
+      "level": "3",
+      "number": "דירה מס 164"
+    },
+    {
+      "name": "ח. שינה",
+      "pos": [
+        22.797,
+        30.5,
+        -5.584
+      ],
+      "level": "3",
+      "number": "דירה מס 165"
+    },
+    {
+      "name": "ח. שינה",
+      "pos": [
+        26.101,
+        30.5,
+        -5.584
+      ],
+      "level": "3",
+      "number": "דירה מס 166"
+    },
+    {
+      "name": "ח. שינה הורים",
+      "pos": [
+        25.016,
+        30.5,
+        -9.11
+      ],
+      "level": "3",
+      "number": "דירה מס 167"
+    },
+    {
+      "name": "לובי קומתי",
+      "pos": [
+        16.486,
+        30.5,
+        -10.251
+      ],
+      "level": "3",
+      "number": "דירה מס 211"
+    },
+    {
+      "name": "תא מעלית טיפוס 1 לפי תקן ישראלי ת\"י 2481 חלק 70",
+      "pos": [
+        15.877,
+        30.5,
+        -11.853
+      ],
+      "level": "3",
+      "number": "דירה מס 403"
+    },
+    {
+      "name": "גז",
+      "pos": [
+        13.649,
+        30.5,
+        -11.005
+      ],
+      "level": "3",
+      "number": "דירה מס 414"
+    },
+    {
+      "name": "מ.אויר",
+      "pos": [
+        17.482,
+        30.5,
+        -10.663
+      ],
+      "level": "3",
+      "number": "דירה מס 423"
+    },
+    {
+      "name": "מ. אויר",
+      "pos": [
+        15.597,
+        30.5,
+        -9.21
+      ],
+      "level": "3",
+      "number": "דירה מס 426"
+    },
+    {
+      "name": "ח. רחצה",
+      "pos": [
+        23.175,
+        30.5,
+        -9.606
+      ],
+      "level": "3",
+      "number": "דירה מס 384"
+    },
+    {
+      "name": "מסתור כביסה",
+      "pos": [
+        19.998,
+        30.5,
+        -3.505
+      ],
+      "level": "3",
+      "number": "דירה מס 519"
+    },
+    {
+      "name": "ח. מגורים",
+      "pos": [
+        11.07,
+        30.5,
+        -8.492
+      ],
+      "level": "3",
+      "number": "דירה מס 176"
+    },
+    {
+      "name": "מרפסת",
+      "pos": [
+        5.558,
+        30.5,
+        -9.092
+      ],
+      "level": "3",
+      "number": "דירה מס 551"
+    },
+    {
+      "name": "מרפסת",
+      "pos": [
+        29.543,
+        30.5,
+        -10.233
+      ],
+      "level": "3",
+      "number": "דירה מס 571"
+    }
+  ],
+  "materials": [
+    {
+      "name": "RvZ_Concrete",
+      "color": "#ffffff"
+    },
+    {
+      "name": "RvZ_Exterior Plaster",
+      "color": "#ffffff"
+    },
+    {
+      "name": "RvZ_Block",
+      "color": "#ffffff"
+    },
+    {
+      "name": "RvZ_Wood Dark",
+      "color": "#e3aa80"
+    },
+    {
+      "name": "RvZ_Basic Wall Solid",
+      "color": "#ffffff"
+    },
+    {
+      "name": "RvZ_Steel",
+      "color": "#808080"
+    },
+    {
+      "name": "RvZ_Wood Bright",
+      "color": "#e3aa80"
+    },
+    {
+      "name": "RvZ_Aluminum Grey",
+      "color": "#6b6b6b"
+    },
+    {
+      "name": "RvZ_Glass",
+      "color": "#c8daec"
+    },
+    {
+      "name": "RvZ_Aluminum White",
+      "color": "#ffffff"
+    },
+    {
+      "name": "RvZ_Stone Sill",
+      "color": "#ffffff"
+    },
+    {
+      "name": "Default",
+      "color": "#ffffff"
+    },
+    {
+      "name": "RvZ_Flooring",
+      "color": "#e8e8e8"
+    },
+    {
+      "name": "פלדה",
+      "color": "#464547"
+    },
+    {
+      "name": "RvZ_Tiles Yellow",
+      "color": "#e8d66b"
+    },
+    {
+      "name": "Dress - Linen oat",
+      "color": "#d6cbb6"
+    },
+    {
+      "name": "Dress - Boucle cream",
+      "color": "#e7e0d2"
+    },
+    {
+      "name": "Dress - Velvet sage",
+      "color": "#8c9a78"
+    },
+    {
+      "name": "Dress - Velvet rust",
+      "color": "#b4623f"
+    },
+    {
+      "name": "Dress - Velvet teal",
+      "color": "#3f6c70"
+    },
+    {
+      "name": "Dress - Wool mustard",
+      "color": "#c99a3a"
+    },
+    {
+      "name": "Dress - Wool charcoal",
+      "color": "#4a4c50"
+    },
+    {
+      "name": "Dress - Bedding white",
+      "color": "#f1eee7"
+    },
+    {
+      "name": "Dress - Duvet sand",
+      "color": "#d3c3a8"
+    },
+    {
+      "name": "Dress - Duvet sage",
+      "color": "#a9b494"
+    },
+    {
+      "name": "Dress - Duvet blue",
+      "color": "#8fa7bd"
+    },
+    {
+      "name": "Dress - Duvet blush",
+      "color": "#dcb3a4"
+    },
+    {
+      "name": "Dress - Headboard greige",
+      "color": "#b9afa0"
+    },
+    {
+      "name": "Dress - Rug wool",
+      "color": "#cdbfa6"
+    },
+    {
+      "name": "Dress - Rug kilim",
+      "color": "#a8684a"
+    },
+    {
+      "name": "Dress - Curtain linen",
+      "color": "#ece7dc"
+    },
+    {
+      "name": "Dress - Leather tan",
+      "color": "#a8713f"
+    },
+    {
+      "name": "Dress - Oak",
+      "color": "#c79f6b"
+    },
+    {
+      "name": "Dress - Walnut",
+      "color": "#70492d"
+    },
+    {
+      "name": "Dress - Lacquer white",
+      "color": "#f1eee8"
+    },
+    {
+      "name": "Dress - Lacquer graphite",
+      "color": "#3a3e44"
+    },
+    {
+      "name": "Dress - Lacquer sage",
+      "color": "#9aa58b"
+    },
+    {
+      "name": "Dress - Quartz",
+      "color": "#e8e4dc"
+    },
+    {
+      "name": "Dress - Marble",
+      "color": "#dedad3"
+    },
+    {
+      "name": "Dress - Black steel",
+      "color": "#2a2b2d"
+    },
+    {
+      "name": "Dress - Brass",
+      "color": "#b38f55"
+    },
+    {
+      "name": "Dress - Steel brushed",
+      "color": "#b7bbbe"
+    },
+    {
+      "name": "Dress - Ceramic white",
+      "color": "#f5f4f0"
+    },
+    {
+      "name": "Dress - Cooktop black",
+      "color": "#17181a"
+    },
+    {
+      "name": "Dress - Mirror",
+      "color": "#e6ecee"
+    },
+    {
+      "name": "Dress - Lamp shade",
+      "color": "#fff2d8"
+    },
+    {
+      "name": "Dress - Shower glass",
+      "color": "#dfeaea"
+    },
+    {
+      "name": "Dress - Tile wall",
+      "color": "#d9d4c8"
+    },
+    {
+      "name": "Dress - Tile wall green",
+      "color": "#7f9484"
+    },
+    {
+      "name": "Dress - Towel",
+      "color": "#e9e2d2"
+    },
+    {
+      "name": "תמונת טלויזיה",
+      "color": "#0c0d10"
+    },
+    {
+      "name": "Dress - Velvet navy",
+      "color": "#1d3a70"
+    },
+    {
+      "name": "Dress - Leather black",
+      "color": "#1f1e1d"
+    }
+  ],
+  "files": {
+    "model": "model.glb",
+    "elements": "elements.json"
+  }
+}

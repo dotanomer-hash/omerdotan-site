@@ -23,8 +23,8 @@
     ['', '~p', '~f', '~c'].forEach(function (sfx) {                // '~c' = objects that carry NO baked light of their own (the casework)
                  // '~f' = the floor-per-room layer                 // '~p' = the copy used for parts on top (its own material: its own light)
       // REAL SURFACES (2026-11-13): 'detail' = the light-and-dark of a real fabric / leather / veneer; the plan's colour goes over it
-      window.TM_ENTRIES.push({ id: m.id + sfx, name: m.name, nameEn: m.name, color: m.color, maps: m.detail ? { albedo: m.detail } : src ? JSON.parse(JSON.stringify(src.maps || {})) : {},
-        scaleM: m.detail ? m.detailM : src ? src.scaleM : 1, rough: m.rough, metal: 0, finish: 'matte', tags: ['dress'] });
+      window.TM_ENTRIES.push({ id: m.id + sfx, name: m.name, nameEn: m.name, color: m.color, maps: m.detail ? (function () { var o = { albedo: m.detail }; if (m.normal) o.normal = m.normal; if (m.roughMap) o.rough = m.roughMap; return o; })() /* 12-25: the surface's own bumps and shine, when the plan names them */ : src ? JSON.parse(JSON.stringify(src.maps || {})) : {},
+        scaleM: m.detail ? m.detailM : src ? src.scaleM : 1, rough: m.rough, metal: 0, finish: 'matte', tags: ['dress'], normalScale: m.normalScale });
     });
   });
   var OBJ = { 'Furniture': 1, 'Casework': 1, 'Plumbing Fixtures': 1, 'Generic Models': 1, 'Specialty Equipment': 1 };
@@ -157,7 +157,9 @@
       // 'alsoPaint' (2026-11-13): the model's own furniture that stands in the patio garden, one level down, is dressed too
       var inLevel = (PLAN.levelNames || [PLAN.level]).some(function (nm) { return String(el.level || '').indexOf(nm) >= 0; }) || (PLAN.paintNoLevel && !el.level) /* the second building's wood deck carries no level in Revit */ || (PLAN.alsoPaint || []).some(function (a) { var b = el.bbox; if (!b || String(el.level || '').indexOf(a.level) < 0) return false;
         var x = (b.min[0] + b.max[0]) / 2, z = (b.min[2] + b.max[2]) / 2; return x > a.box[0] && x < a.box[1] && z > a.box[2] && z < a.box[3]; });
-      if (!OBJ[el.cat] || !inLevel) return;
+      // 'paintCats' (2026-12-25, the flat: his words "change all the doors to bright"): more categories the rules run on, named by the plan.
+      // Without it (every other building) only the furniture-like categories are painted, as before.
+      if (!(OBJ[el.cat] || (PLAN.paintCats || []).indexOf(el.cat) >= 0) || !inLevel) return;
       var rule = ruleOf(el); if (!rule) { rep.noRule++; return; }
       var zone = zoneOf(el), mesh = WM.pack.meshes.get(el.mesh); if (!mesh) return;
       // VARIATIONS (his words "some with dif color"): '$accentv' = one colour of the wing's family, '$wood' = one of the plan's
@@ -286,6 +288,7 @@
     try { if (window.__dressPatches && PLAN.patches) rep.patches = window.__dressPatches(PLAN); } catch (e) { console.error('[dress] patches failed', e); }
     try { if (window.__dressTVs && PLAN.screens && !PLAN.levelPlans) rep.screens = window.__dressTVs(PLAN, MATS); } catch (e) { console.error('[dress] screens failed', e); }
     try { if (window.__dressDoors && PLAN.doors) rep.doors = window.__dressDoors(PLAN); } catch (e) { console.error('[dress] doors failed', e); }
+    try { if (window.__dressFrames && PLAN.frames) rep.frames = window.__dressFrames(PLAN); } catch (e) { console.error('[dress] frames failed', e); }   // 12-26: window frames are solid white aluminium
     try { if (window.__dressLightFill && PLAN.lightFill) rep.lightFill = window.__dressLightFill(PLAN); } catch (e) { console.error('[dress] light fill failed', e); }
     try { if (window.__dressShine && PLAN.shine) rep.shine = window.__dressShine(PLAN); } catch (e) { console.error('[dress] shine failed', e); }
     console.log('[dress] plan applied: ' + JSON.stringify(rep));

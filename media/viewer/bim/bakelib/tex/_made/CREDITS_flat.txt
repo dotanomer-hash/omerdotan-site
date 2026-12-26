@@ -1,0 +1,4 @@
+sky_flat.jpg - made from "View of Tel Aviv from the Azrieli Center (Panorama)" by Ynhockey (Wikimedia Commons), CC BY-SA 3.0;
+  this adapted picture is shared under the same licence. https://commons.wikimedia.org/wiki/File:View_of_Tel_Aviv_from_the_Azrieli_Center_(Panorama).jpg
+The sofa in Packs/Flat01_BL/model.glb - made from the Khronos sample model GlamVelvetSofa (Wayfair), CC BY 4.0.
+The armchair, the wood, leather and fabric pictures - Poly Haven, CC0. The people - Microsoft Rocketbox, MIT.

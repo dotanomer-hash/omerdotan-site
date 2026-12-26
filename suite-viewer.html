@@ -71,12 +71,17 @@
         <div class="oyl-walk__head">
           <span class="oyl-walk__kick">FROM REVIT PLAN TO LIVE FLAT</span>
           <h3><bdi dir="ltr">BIM AiLive<sup class="oyc">&#169;</sup></bdi> בדירת מגורים</h3>
-          <p>מתוכנית הקומה ב-Revit אל הדירה החיה: גבול הדירה מסומן על התוכנית, התוכנית הופכת לדירה מרוהטת ומוארת, והמצלמה עוברת מחדר לחדר. בכל חדר, כרטיס התוכנית מסמן ומגדיל את החדר שבו אתם נמצאים.</p>
+          <p>תוכנית הקומה ב-Revit לדירה חיה מרוהטת ומוארת.</p>
           <p dir="ltr" style="margin-top:6px;font-size:12px;opacity:.7;text-align:left">City view: photo by Ynhockey, Wikimedia Commons, CC BY-SA 3.0</p>
         </div>
         <div class="oyl-walk__win" dir="ltr">
           <span class="oyl-id oyl-mono">WALK_01</span>
           <video src="media/viewer/bim/adamlib/preview_flat.mp4?v=1" poster="media/viewer/bim/poster_flat.jpg?v=1" autoplay muted loop playsinline controls preload="metadata" style="position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;background:#fff"></video>
+          <!-- his asks 2026-12-26: "add a jump in button to the live flat", "only toward the end, so it wont interfere with the clip" - the button shows in the clip's last seconds only -->
+          <button class="oyl-walk__go oyl-walk__go--late" type="button" data-title="BIM AiLive© - Apartment" data-page="apartment.html?r=1">
+            <img src="media/viewer/bim/poster_flat.jpg?v=1" alt="" hidden>
+            <span class="oyl-walk__btn oyl-walk__btn--blink">קפצו פנימה</span>
+          </button>
         </div>
       </div>
 
@@ -198,6 +203,10 @@
       background:rgba(255,122,0,.22);border:1.5px solid #ffb066;color:#fff;font:700 1.15rem/1 "Rubik","Heebo",sans-serif;
       -webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);text-shadow:0 1px 8px rgba(0,0,0,.55);transition:background .25s}
     .oylp .oyl-walk__go:hover .oyl-walk__btn{background:rgba(255,122,0,.34)}
+    /* the flat clip's jump-in button: off while the clip plays, on in its last seconds (the script below) */
+    .oylp .oyl-walk__go--late{display:none;z-index:2}
+    .oylp .oyl-walk__go--late.on{display:block}
+    .oylp .oyl-walk__go--late img{display:none}
     .oylp .oyl-walk__win .oyl-id{z-index:3}
     .oylp .oyl-walk__win:fullscreen{max-height:none;aspect-ratio:auto;width:100vw;height:100vh;border-radius:0}
     .oylp .oyl-walk__win:-webkit-full-screen{max-height:none;width:100vw;height:100vh;border-radius:0}
@@ -336,6 +345,14 @@
         document.addEventListener("fullscreenchange", out); document.addEventListener("webkitfullscreenchange", out);
       });
       });
+    })();
+  </script>
+
+  <script>
+    (function () {   // the flat clip (WALK_01): the jump-in button is there only in the last 9 seconds, and goes when the clip starts again
+      var go = document.querySelector(".oyl-walk__go--late"); if (!go) return;
+      var v = go.parentNode.querySelector("video");
+      v.addEventListener("timeupdate", function () { go.classList.toggle("on", v.duration > 0 && v.currentTime >= v.duration - 9); });
     })();
   </script>
 

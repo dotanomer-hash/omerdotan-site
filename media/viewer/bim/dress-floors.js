@@ -79,6 +79,10 @@
     var WM = window.WM, THREE = WM.THREE, pm = (PLAN.materials || []).filter(function (x) { return x.id === id; })[0] || {}, m;
     if (pm.tex) { var t = new THREE.TextureLoader().load(pm.tex + '?v=' + (pm.texV || 1)); t.wrapS = t.wrapT = THREE.RepeatWrapping; t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = Math.min(8, WM.renderer.capabilities.getMaxAnisotropy());
       m = new THREE.MeshPhysicalMaterial({ color: new THREE.Color(pm.tint || '#ffffff'), map: t, roughness: pm.rough != null ? pm.rough : 0.8, metalness: 0, side: THREE.DoubleSide, flatShading: true });
+      // BUMPS AND SHINE (2026-12-25, his ask: the splat's 'softer texture' in BIM AiLive): the plan may name the surface's own normal and roughness pictures
+      var mapOf = function (u) { var x = new THREE.TextureLoader().load(u + '?v=' + (pm.texV || 1)); x.wrapS = x.wrapT = THREE.RepeatWrapping; x.anisotropy = t.anisotropy; return x; };
+      if (pm.nor) { m.normalMap = mapOf(pm.nor); m.normalScale = new THREE.Vector2(pm.norK != null ? pm.norK : 1, pm.norK != null ? pm.norK : 1); }
+      if (pm.rgh) { m.roughnessMap = mapOf(pm.rgh); m.roughness = pm.rghK != null ? pm.rghK : 1; }
       m.userData.texM = pm.texM || 1; m.userData.tileM = pm.tileM || 0; }
     else { m = window.WMPaint.materialFor(id + '~f'); if (pm.tint) m.color.set(pm.tint); }   // the texture darkened / warmed (the paint system draws a texture white)
     if (own) { m.lightMap = own.lightMap; m.lightMapIntensity = own.lightMapIntensity; m.envMapIntensity = own.envMapIntensity; if ('specularIntensity' in m) m.specularIntensity = 0; }
