@@ -2638,35 +2638,6 @@
      "max": 1
     },
     {
-     "item": "potted_plant_01",
-     "how": "at",
-     "level": 30.5,
-     "at": [
-      10.67,
-      -10.6
-     ],
-     "atAny": [
-      [
-       10.67,
-       -10.6
-      ],
-      [
-       10.9,
-       -10.62
-      ],
-      [
-       11.15,
-       -10.6
-      ],
-      [
-       10.45,
-       -10.62
-      ]
-     ],
-     "yaw": 0,
-     "why": "the tall plant by the north wall of the living room (12-27 his words: the plant is gone, only its shadow remains - the wall rule had refused it)"
-    },
-    {
      "item": "outdoor_table_chair_set_01",
      "how": "at",
      "level": 30.5,
